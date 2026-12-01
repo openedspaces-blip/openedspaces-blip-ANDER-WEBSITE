@@ -29838,6 +29838,7 @@ const VIEW_SECTIONS = {
   dictionary: ['#vocabulary'],
   'useful-expressions': ['#usefulExpressions'],
   'technical-english': ['#technicalEnglish'],
+  'business-english': ['#technicalEnglish'],
   adjectives: ['#adjectives'],
   adverbs: ['#adverbs'],
   'teacher-curriculum': ['#teacherCurriculum'],
@@ -30191,6 +30192,7 @@ const VIEW_TITLE_SELECTORS = {
   dictionary: '#vocabulary-search-title',
   'useful-expressions': '#usefulExpressions h2',
   'technical-english': '#technicalEnglish h2',
+  'business-english': '#technicalEnglish h2',
   adjectives: '#adjectives .level-tab[data-tab="adjectives"]',
   adverbs: '#adverbs .level-tab[data-tab="adverbs"]',
   'teacher-curriculum': '#teacherCurriculum h2'
@@ -30599,7 +30601,14 @@ function showView(viewId) {
     };
     renderUsefulExpressionsView();
   }
-  if (resolved === 'technical-english') renderTechnicalEnglishView();
+  if (resolved === 'business-english') {
+    technicalEnglishActiveTopic = TECHNICAL_ENGLISH_TOPICS.findIndex(
+      ([, , topic]) => topic === 'business'
+    );
+  }
+  if (resolved === 'technical-english' || resolved === 'business-english') {
+    renderTechnicalEnglishView();
+  }
   if (resolved === 'progress' || resolved === 'goals') loadDashboard();
   if (resolved === 'teacher-curriculum') loadTeacherCurriculumPanel();
   if (resolved === 'verbs') {
