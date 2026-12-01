@@ -41105,3 +41105,8 @@ body.tutor-robot-speaking #tutor .tutor-mentor-lips {
   background: #edf5ee;
   color: #1d704b;
 }
+
+/* Keep the current lesson focused by removing the duplicate stage strip above it. */
+.skill-view-section .unit-mission-strip {
+  display: none !important;
+}
