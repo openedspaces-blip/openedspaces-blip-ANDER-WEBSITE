@@ -40362,21 +40362,48 @@ body {
 
 @media (min-width: 1281px) and (max-width: 1480px) {
   .navbar {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    column-gap: 12px;
-    padding-inline: 18px;
+    grid-template-columns: minmax(158px, auto) minmax(0, 1fr) auto;
+    column-gap: 8px;
+    padding-inline: 14px;
   }
 
   .brand-cluster {
-    min-width: 0;
+    min-width: 158px;
   }
 
   .brand-name {
-    display: none;
+    display: block;
+    min-width: 0;
+  }
+
+  .brand {
+    gap: 7px;
+  }
+
+  .brand-logo-symbol {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+  }
+
+  .brand-heading {
+    gap: .08rem;
+    font-size: .78rem;
+    line-height: 1;
+  }
+
+  .brand-academy-name {
+    font-size: .66em;
   }
 
   .nav-actions .user-chip {
     max-width: 145px;
+  }
+
+  .menu > .nav-group > a,
+  .menu .nav-more summary {
+    padding-inline: 6px;
+    font-size: .7rem;
   }
 }
 
@@ -40961,28 +40988,60 @@ body.tutor-robot-speaking #tutor .tutor-mentor-lips {
 }
 
 /* Seasonal holiday details for the ANDERGO homepage. */
+.andergo-modern .hero {
+  background-image:
+    radial-gradient(ellipse 18rem 14rem at 0% 8%, #1a8b5010, transparent 76%),
+    radial-gradient(ellipse 20rem 15rem at 100% 0%, #c3414b0c, transparent 76%),
+    radial-gradient(ellipse 16rem 12rem at 72% 100%, #d4a63b0a, transparent 78%);
+}
 .andergo-modern .hero .holiday-pill {
   display: inline-flex;
   align-items: center;
-  gap: .5rem;
-  padding: .5rem .8rem;
-  border: 1px solid #d8e9dc;
-  border-radius: 999px;
-  background: linear-gradient(100deg, #f0f8f1, #fffaf0);
+  gap: .65rem;
+  min-height: 48px;
+  padding: .42rem .8rem .42rem .45rem;
+  border: 1px solid #d7e7d9;
+  border-radius: 16px;
+  background: linear-gradient(105deg, #f1f8f1 0%, #fffdf7 68%, #fff8ee 100%);
+  box-shadow: 0 5px 16px #264d3010;
   color: #286344;
-  font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .015em;
+  letter-spacing: .01em;
 }
-.andergo-modern .holiday-pill > span {
+.andergo-modern .holiday-pill .holiday-pill-icon {
   display: grid;
-  width: 1.55rem;
-  height: 1.55rem;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
   place-items: center;
   border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 1px 4px #173d2418;
-  font-size: .9rem;
+  background: linear-gradient(145deg, #287b50, #15583b);
+  box-shadow: 0 3px 8px #175b3c2e;
+  color: #fff;
+  font-size: 1rem;
+}
+.andergo-modern .holiday-pill-copy {
+  display: grid;
+  gap: 2px;
+  line-height: 1.2;
+}
+.andergo-modern .holiday-pill-copy strong {
+  color: #286344;
+  font-size: .69rem;
+  font-weight: 800;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+}
+.andergo-modern .holiday-pill-copy small {
+  color: #73806e;
+  font-size: .68rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.andergo-modern .holiday-pill .holiday-pill-sparkle {
+  align-self: flex-start;
+  margin: .1rem 0 0 .1rem;
+  color: #b37b25;
+  font-size: 1.05rem;
 }
 .andergo-modern .hero-buttons .primary-btn {
   background: #176b49;
