@@ -45,16 +45,18 @@
       ],
       [
         "Mission",
-        "A student shares their first day in English class."
+        "A real story at English A1 level."
       ]
     ],
     "reading": {
       "title": "English A1 Reading",
-      "text": "Next month, my family is going to travel to the mountains. The weather there is usually cool, not hot like the beach. In the mountains, it sometimes rains in the afternoon, so we need to check the weather before we go. I am already thinking about what to pack.\n\nWe are going to pack jackets and warm clothes because the nights are cold. My father is going to drive, and the trip takes about three hours. My mother is going to bring snacks and water for the journey. We are also going to bring a camera to take photos.\n\nI am very excited because it is going to be my first time in the mountains! My brother says there are beautiful views and many trails for walking. We are going to stay in a small cabin near a lake. I can't wait for our trip!\n\nThe text does not ask a beginner to say everything perfectly. It asks for one clear action at a time. Reading slowly, noticing a useful word and using it in a short answer is enough for a first practice. With each return to the topic, the learner understands a little more and can add one new detail to the conversation.",
+      "text": "Mount Everest is the highest mountain on Earth. It is located in the Himalayas, on the border between Nepal and Tibet.\n\nIn 1953, Edmund Hillary from New Zealand and Tenzing Norgay from Nepal reached the summit together. They faced cold weather, strong winds and low oxygen.\n\nTheir achievement was a major moment in the history of exploration. Today, Everest is visited by experienced climbers from many countries.",
       "questions": [
-        "Where is the family going to travel?",
-        "What is the weather like there?",
-        "How long does the trip take?"
+        "Where is Mount Everest located?",
+        "Who reached the summit in 1953?",
+        "What difficulties did the climbers face?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
       ]
     }
   },
@@ -417,130 +419,6 @@
           "Sarah and her boss",
           "Sarah and Lucy",
           "The waiter and Sarah"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-hello-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "hello",
-    "title": "Introducing Yourself",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 10,
-    "estimatedMinutes": 10,
-    "description": "A student shares their first day in English class.",
-    "intro": "A student shares their first day in English class.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Introducing Yourself",
-      "illustration": {
-        "src": "/assets/readings/english/a1/hello-class.webp",
-        "alt": "Ana meets her new classmates on the first day of English class"
-      },
-      "parts": [
-        "Hello! My name is Ana. Today is my first English class. I am a little nervous, but also excited. My teacher is Mr. Green. He says, \"Good morning, class!\" and we answer, \"Good morning, Mr. Green!\" He has a big smile and a friendly voice.",
-        "I sit next to a boy named Leo. \"Hi, I'm Leo,\" he says. \"Nice to meet you,\" I answer. We shake hands and smile. Leo is from Italy, and this is his first day too. We both feel happy to have a new friend.",
-        "Mr. Green asks us to say our names and spell them with the alphabet. I spell my name: A-N-A. Leo spells his name too: L-E-O. It is a good first day. I already have one new friend, and I want to learn more English words tomorrow."
-      ],
-      "questions": [
-        "What is the girl's name?",
-        "Who is the teacher?",
-        "What does the class say to Mr. Green?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "Ana arrives at her first English class.",
-          "Mr. Green says good morning to the class.",
-          "Ana meets Leo and they introduce themselves.",
-          "Ana and Leo spell their names with the alphabet."
-        ]
-      },
-      "text": "Hello! My name is Ana. Today is my first English class. I am a little nervous, but also excited. My teacher is Mr. Green. He says, \"Good morning, class!\" and we answer, \"Good morning, Mr. Green!\" He has a big smile and a friendly voice.\n\nI sit next to a boy named Leo. \"Hi, I'm Leo,\" he says. \"Nice to meet you,\" I answer. We shake hands and smile. Leo is from Italy, and this is his first day too. We both feel happy to have a new friend.\n\nMr. Green asks us to say our names and spell them with the alphabet. I spell my name: A-N-A. Leo spells his name too: L-E-O. It is a good first day. I already have one new friend, and I want to learn more English words tomorrow.\n\nAfter the first activity, the learner tries the new language in a real situation. They greet one person, listen to a short answer and write two useful sentences in a notebook. On the following day, they read the sentences again and say them aloud. This small routine makes the words easier to remember and gives the learner a calm way to begin speaking."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Who is the teacher?",
-        "options": [
-          "Mr. Green",
-          "Mr. Leo",
-          "Miss Ana",
-          "The class"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Who does Ana sit next to?",
-        "options": [
-          "Mr. Green",
-          "Leo",
-          "Sofia",
-          "Marco"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Where is Leo from?",
-        "options": [
-          "Spain",
-          "Italy",
-          "France",
-          "Dominican Republic"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What do they practice at the end?",
-        "options": [
-          "Numbers",
-          "Spelling their names with the alphabet",
-          "Colors",
-          "Drawing"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Ana is a little nervous on her first day.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Leo is Ana's teacher.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Ana and Leo shake hands.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: Mr. Green has a big smile and a very ___ voice.",
-        "options": [
-          "angry",
-          "friendly",
-          "sad",
-          "tired"
         ]
       }
     ]
@@ -1052,6 +930,109 @@
     ]
   },
   {
+    "slug": "english-a1-hello-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "hello",
+    "title": "Zinedine Zidane: A Football Champion",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 10,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "Zinedine Zidane: A Football Champion",
+      "illustration": {
+        "src": "/assets/readings/english/a1/hello-class.webp",
+        "alt": "Zinedine Zidane celebrates a football victory"
+      },
+      "parts": [
+        "Zinedine Zidane was born in Marseille, France, in 1972. His family came from Algeria. When he was a child, he played football in the streets of La Castellane with his friends.",
+        "Zidane became a famous football player. He played for clubs in France and Italy and then for the Spanish club Real Madrid. In 1998, he scored two goals in the World Cup final, and France became champion.",
+        "After his playing career, Zidane worked as a coach. He later managed Real Madrid and won important trophies. His story shows how practice and determination can lead to success."
+      ],
+      "questions": [
+        "Where was Zidane born?",
+        "What happened in 1998?",
+        "What did Zidane do after his playing career?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "Ana arrives at her first English class.",
+          "Mr. Green says good morning to the class.",
+          "Ana meets Leo and they introduce themselves.",
+          "Ana and Leo spell their names with the alphabet."
+        ]
+      },
+      "text": "Zinedine Zidane was born in Marseille, France, in 1972. His family came from Algeria. When he was a child, he played football in the streets of La Castellane with his friends.\n\nZidane became a famous football player. He played for clubs in France and Italy and then for the Spanish club Real Madrid. In 1998, he scored two goals in the World Cup final, and France became champion.\n\nAfter his playing career, Zidane worked as a coach. He later managed Real Madrid and won important trophies. His story shows how practice and determination can lead to success."
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Where was Zidane born?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Zinedine Zidane was born in Marseille, France, in 1972. His family came from Algeria. When he was a child, he played football in the streets of La Castellane with his friends. Zidane became a famous football player. He played for clubs in France and Italy and then for the Spanish club Real Madrid. In 1998, he scored two goals in the World Cup final, and France became champion. After his playing career, Zidane worked as a coach. He later managed Real Madrid and won important trophies. His story shows how practice and determination can lead to success."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happened in 1998?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Zinedine Zidane was born in Marseille, France, in 1972. His family came from Algeria. When he was a child, he played football in the streets of La Castellane with his friends. Zidane became a famous football player. He played for clubs in France and Italy and then for the Spanish club Real Madrid. In 1998, he scored two goals in the World Cup final, and France became champion. After his playing career, Zidane worked as a coach. He later managed Real Madrid and won important trophies. His story shows how practice and determination can lead to success."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What did Zidane do after his playing career?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Zinedine Zidane was born in Marseille, France, in 1972. His family came from Algeria. When he was a child, he played football in the streets of La Castellane with his friends. Zidane became a famous football player. He played for clubs in France and Italy and then for the Spanish club Real Madrid. In 1998, he scored two goals in the World Cup final, and France became champion. After his playing career, Zidane worked as a coach. He later managed Real Madrid and won important trophies. His story shows how practice and determination can lead to success."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Zinedine Zidane was born in Marseille, France, in 1972. His family came from Algeria. When he was a child, he played football in the streets of La Castellane with his friends. Zidane became a famous football player. He played for clubs in France and Italy and then for the Spanish club Real Madrid. In 1998, he scored two goals in the World Cup final, and France became champion. After his playing career, Zidane worked as a coach. He later managed Real Madrid and won important trophies. His story shows how practice and determination can lead to success."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Zinedine Zidane was born in Marseille, France, in 1972. His family came from Algeria. When he was a child, he played football in the streets of La Castellane with his friends. Zidane became a famous football player. He played for clubs in France and Italy and then for the Spanish club Real Madrid. In 1998, he scored two goals in the World Cup final, and France became champion. After his playing career, Zidane worked as a coach. He later managed Real Madrid and won important trophies. His story shows how practice and determination can lead to success."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-everyday-life-listening",
     "level": "A2",
     "skill": "listening",
@@ -1309,296 +1290,6 @@
           "He wakes up at six o’clock and prepares breakfast before going to work.",
           "He usually takes the train because the traffic is heavy in the morning.",
           "He usually goes to bed before eleven."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-hello-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "hello",
-    "title": "Nice to Meet You",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 11,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to Ana and Leo meeting on the first day of class. Focus on greetings, names and where they are from.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "Good morning!",
-      "What's your name?",
-      "Nice to meet you.",
-      "How are you?",
-      "Where are you from?",
-      "I'm from...",
-      "See you later!"
-    ],
-    "vocabulary": [
-      {
-        "word": "Hello",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "eighteen",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "years",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Dominican",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Republic",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Today",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "Hello! My name is Ana. I am eighteen years old, and I am from the Dominican Republic. Today is my first English class. I feel a little nervous, but I am also excited. When I enter the classroom, I meet a student named Leo. He smiles and says hello. I tell him my name, and he tells me his. Leo is from Italy. We talk about our countries and our new class. At the end, we say, “Nice to meet you” and “See you tomorrow.” It is a very good first day.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Nice to Meet You",
-      "mainTranscript": "Hello! My name is Ana. I am eighteen years old, and I am from the Dominican Republic. Today is my first English class. I feel a little nervous, but I am also excited. When I enter the classroom, I meet a student named Leo. He smiles and says hello. I tell him my name, and he tells me his. Leo is from Italy. We talk about our countries and our new class. At the end, we say, “Nice to meet you” and “See you tomorrow.” It is a very good first day.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Hello!"
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "My name is Ana."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "I am eighteen years old, and I am from the Dominican Republic."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Today is my first English class."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "I feel a little nervous, but I am also excited."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "When I enter the classroom, I meet a student named Leo."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "He smiles and says hello."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "I tell him my name, and he tells me his."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "Leo is from Italy."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "We talk about our countries and our new class."
-        },
-        {
-          "id": "segment-11",
-          "order": 11,
-          "text": "At the end, we say, “Nice to meet you” and “See you tomorrow.”"
-        },
-        {
-          "id": "segment-12",
-          "order": 12,
-          "text": "It is a very good first day."
-        }
-      ],
-      "difficulty": "A1",
-      "durationSeconds": 45,
-      "speakers": [
-        "Ana",
-        "Leo"
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "Hello",
-          "eighteen",
-          "years",
-          "Dominican",
-          "Republic",
-          "Today"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-hello-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "What is the speaker's name?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ana"
-              },
-              {
-                "id": "o2",
-                "text": "Leo"
-              },
-              {
-                "id": "o3",
-                "text": "Sofia"
-              },
-              {
-                "id": "o4",
-                "text": "Marco"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "How old is Ana?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Sixteen"
-              },
-              {
-                "id": "o2",
-                "text": "Eighteen"
-              },
-              {
-                "id": "o3",
-                "text": "Twenty"
-              },
-              {
-                "id": "o4",
-                "text": "Twenty-two"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Where is Leo from?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Spain"
-              },
-              {
-                "id": "o2",
-                "text": "Italy"
-              },
-              {
-                "id": "o3",
-                "text": "France"
-              },
-              {
-                "id": "o4",
-                "text": "The Dominican Republic"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "What do Ana and Leo say before they leave?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Good night."
-              },
-              {
-                "id": "o2",
-                "text": "See you tomorrow."
-              },
-              {
-                "id": "o3",
-                "text": "Welcome home."
-              },
-              {
-                "id": "o4",
-                "text": "Have a good trip."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What is the speaker's name?",
-        "options": [
-          "Ana",
-          "Leo",
-          "Sofia",
-          "Marco"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How old is Ana?",
-        "options": [
-          "Sixteen",
-          "Eighteen",
-          "Twenty",
-          "Twenty-two"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Where is Leo from?",
-        "options": [
-          "Spain",
-          "Italy",
-          "France",
-          "The Dominican Republic"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What do Ana and Leo say before they leave?",
-        "options": [
-          "Good night.",
-          "See you tomorrow.",
-          "Welcome home.",
-          "Have a good trip."
         ]
       }
     ]
@@ -2463,6 +2154,296 @@
     ]
   },
   {
+    "slug": "english-a1-hello-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "hello",
+    "title": "Nice to Meet You",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 11,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to Ana and Leo meeting on the first day of class. Focus on greetings, names and where they are from.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "Good morning!",
+      "What's your name?",
+      "Nice to meet you.",
+      "How are you?",
+      "Where are you from?",
+      "I'm from...",
+      "See you later!"
+    ],
+    "vocabulary": [
+      {
+        "word": "Hello",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "eighteen",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "years",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Dominican",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Republic",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Today",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "Hello! My name is Ana. I am eighteen years old, and I am from the Dominican Republic. Today is my first English class. I feel a little nervous, but I am also excited. When I enter the classroom, I meet a student named Leo. He smiles and says hello. I tell him my name, and he tells me his. Leo is from Italy. We talk about our countries and our new class. At the end, we say, “Nice to meet you” and “See you tomorrow.” It is a very good first day.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Nice to Meet You",
+      "mainTranscript": "Hello! My name is Ana. I am eighteen years old, and I am from the Dominican Republic. Today is my first English class. I feel a little nervous, but I am also excited. When I enter the classroom, I meet a student named Leo. He smiles and says hello. I tell him my name, and he tells me his. Leo is from Italy. We talk about our countries and our new class. At the end, we say, “Nice to meet you” and “See you tomorrow.” It is a very good first day.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Hello!"
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "My name is Ana."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "I am eighteen years old, and I am from the Dominican Republic."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Today is my first English class."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "I feel a little nervous, but I am also excited."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "When I enter the classroom, I meet a student named Leo."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "He smiles and says hello."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "I tell him my name, and he tells me his."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "Leo is from Italy."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "We talk about our countries and our new class."
+        },
+        {
+          "id": "segment-11",
+          "order": 11,
+          "text": "At the end, we say, “Nice to meet you” and “See you tomorrow.”"
+        },
+        {
+          "id": "segment-12",
+          "order": 12,
+          "text": "It is a very good first day."
+        }
+      ],
+      "difficulty": "A1",
+      "durationSeconds": 45,
+      "speakers": [
+        "Ana",
+        "Leo"
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "Hello",
+          "eighteen",
+          "years",
+          "Dominican",
+          "Republic",
+          "Today"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-hello-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "What is the speaker's name?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ana"
+              },
+              {
+                "id": "o2",
+                "text": "Leo"
+              },
+              {
+                "id": "o3",
+                "text": "Sofia"
+              },
+              {
+                "id": "o4",
+                "text": "Marco"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "How old is Ana?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Sixteen"
+              },
+              {
+                "id": "o2",
+                "text": "Eighteen"
+              },
+              {
+                "id": "o3",
+                "text": "Twenty"
+              },
+              {
+                "id": "o4",
+                "text": "Twenty-two"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Where is Leo from?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Spain"
+              },
+              {
+                "id": "o2",
+                "text": "Italy"
+              },
+              {
+                "id": "o3",
+                "text": "France"
+              },
+              {
+                "id": "o4",
+                "text": "The Dominican Republic"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "What do Ana and Leo say before they leave?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Good night."
+              },
+              {
+                "id": "o2",
+                "text": "See you tomorrow."
+              },
+              {
+                "id": "o3",
+                "text": "Welcome home."
+              },
+              {
+                "id": "o4",
+                "text": "Have a good trip."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What is the speaker's name?",
+        "options": [
+          "Ana",
+          "Leo",
+          "Sofia",
+          "Marco"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How old is Ana?",
+        "options": [
+          "Sixteen",
+          "Eighteen",
+          "Twenty",
+          "Twenty-two"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Where is Leo from?",
+        "options": [
+          "Spain",
+          "Italy",
+          "France",
+          "The Dominican Republic"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What do Ana and Leo say before they leave?",
+        "options": [
+          "Good night.",
+          "See you tomorrow.",
+          "Welcome home.",
+          "Have a good trip."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-everyday-life-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -2521,65 +2502,6 @@
       {
         "type": "practice",
         "prompt": "Practice the routine-vs-today dialogue with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-hello-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "hello",
-    "title": "Say Hello",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 12,
-    "estimatedMinutes": 8,
-    "description": "Practice greeting someone and introducing yourself out loud.",
-    "intro": "Practice greeting someone and introducing yourself out loud.",
-    "mission": "Say hello to a partner, introduce yourself with your name, and ask how they are.",
-    "grammar": "",
-    "phrases": [
-      "Hello! / Hi!",
-      "My name is...",
-      "Nice to meet you.",
-      "How are you?",
-      "I'm fine, thank you."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "Hello! My name is...",
-        "translation": "Hola, me llamo..."
-      },
-      {
-        "speaker": "Partner",
-        "line": "Hi! I'm... Nice to meet you.",
-        "translation": "Hola, soy... Mucho gusto."
-      },
-      {
-        "speaker": "You",
-        "line": "Nice to meet you too. How are you?",
-        "translation": "Igualmente. ¿Cómo estás?"
-      },
-      {
-        "speaker": "Partner",
-        "line": "I'm fine, thank you. And you?",
-        "translation": "Estoy bien, gracias. ¿Y tú?"
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Say out loud: \"Hello, my name is...\" and finish the sentence with your own name."
-      },
-      {
-        "type": "practice",
-        "prompt": "Practice the greeting dialogue with a partner, then switch roles."
       }
     ]
   },
@@ -2869,6 +2791,65 @@
     ]
   },
   {
+    "slug": "english-a1-hello-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "hello",
+    "title": "Say Hello",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 12,
+    "estimatedMinutes": 8,
+    "description": "Practice greeting someone and introducing yourself out loud.",
+    "intro": "Practice greeting someone and introducing yourself out loud.",
+    "mission": "Say hello to a partner, introduce yourself with your name, and ask how they are.",
+    "grammar": "",
+    "phrases": [
+      "Hello! / Hi!",
+      "My name is...",
+      "Nice to meet you.",
+      "How are you?",
+      "I'm fine, thank you."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "Hello! My name is...",
+        "translation": "Hola, me llamo..."
+      },
+      {
+        "speaker": "Partner",
+        "line": "Hi! I'm... Nice to meet you.",
+        "translation": "Hola, soy... Mucho gusto."
+      },
+      {
+        "speaker": "You",
+        "line": "Nice to meet you too. How are you?",
+        "translation": "Igualmente. ¿Cómo estás?"
+      },
+      {
+        "speaker": "Partner",
+        "line": "I'm fine, thank you. And you?",
+        "translation": "Estoy bien, gracias. ¿Y tú?"
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Say out loud: \"Hello, my name is...\" and finish the sentence with your own name."
+      },
+      {
+        "type": "practice",
+        "prompt": "Practice the greeting dialogue with a partner, then switch roles."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-everyday-life-writing",
     "level": "A2",
     "skill": "writing",
@@ -2905,44 +2886,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words in two short paragraphs: (1) your normal daily routine using the Present Simple, and (2) one special day, using sequence connectors (first, then, after that, finally)."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-hello-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "hello",
-    "title": "Write Your Introduction",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 13,
-    "estimatedMinutes": 12,
-    "description": "Write three simple sentences introducing yourself.",
-    "intro": "Write three simple sentences introducing yourself.",
-    "mission": "Write 3 sentences: your name, how you are today, and one thing you say hello with (e.g. a friend's name).",
-    "grammar": "",
-    "phrases": [
-      "My name is...",
-      "I am fine.",
-      "Hello,...!"
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "My name is Ana. I am fine today. Hello, Leo!",
-        "translation": "Me llamo Ana. Estoy bien hoy. ¡Hola, Leo!"
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write 3 short sentences to introduce yourself, using \"My name is...\", \"I am...\", and \"Hello, ...!\""
       }
     ]
   },
@@ -3166,6 +3109,44 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-hello-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "hello",
+    "title": "Write Your Introduction",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 13,
+    "estimatedMinutes": 12,
+    "description": "Write three simple sentences introducing yourself.",
+    "intro": "Write three simple sentences introducing yourself.",
+    "mission": "Write 3 sentences: your name, how you are today, and one thing you say hello with (e.g. a friend's name).",
+    "grammar": "",
+    "phrases": [
+      "My name is...",
+      "I am fine.",
+      "Hello,...!"
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "My name is Ana. I am fine today. Hello, Leo!",
+        "translation": "Me llamo Ana. Estoy bien hoy. ¡Hola, Leo!"
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write 3 short sentences to introduce yourself, using \"My name is...\", \"I am...\", and \"Hello, ...!\""
       }
     ]
   },
@@ -3577,324 +3558,6 @@
           "plays",
           "is playing",
           "are playing"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-hello-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "hello",
-    "title": "The Verb \"To Be\": am / is / are",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 14,
-    "estimatedMinutes": 8,
-    "description": "Learn how to use am, is and are with I, you, he/she/it, we, they.",
-    "intro": "Learn how to use am, is and are with I, you, he/she/it, we, they.",
-    "mission": "",
-    "grammar": "Goal: use the correct form of the verb \"to be\" (am / is / are) with every subject pronoun.\n\nRule: \"to be\" is the most important verb in English. It changes depending on the subject: I am, you are, he/she/it is, we are, they are. We use it to say names, feelings, ages, jobs and where people are from.\n\nPattern: Subject + am/is/are + (a/an) + noun or adjective.\nI / am\nYou, We, They / are\nHe, She, It / is\n\nExamples:\n1. I am Ana.\n2. You are my friend.\n3. He is the teacher.\n4. She is happy.\n5. It is a big school.\n6. We are students.\n7. They are from the Dominican Republic.\n8. My name is Leo.\n\nAffirmative: Subject + am/is/are + rest of the sentence. Example: \"She is my teacher.\"\n\nNegative: add \"not\" right after am/is/are. Example: \"I am not tired.\" \"They are not late.\" \"He is not my brother.\"\n\nQuestions: put am/is/are before the subject. Example: \"Are you a student?\" \"Is she your teacher?\" \"Am I right?\"\n\nContractions: I'm = I am. You're = you are. He's = he is. She's = she is. It's = it is. We're = we are. They're = they are. Negative contractions: isn't = is not, aren't = are not.\n\nCommon mistakes: ✗ \"I is a student\" → ✓ \"I am a student\". ✗ \"She are my friend\" → ✓ \"She is my friend\". ✗ \"They is happy\" → ✓ \"They are happy\". Remember: never use \"be\" alone in a sentence (✗ \"I be tired\").\n\nCompare: use \"is\" only with he/she/it (one person or thing); use \"are\" with you/we/they (more than one, or when talking directly to someone); use \"am\" only with \"I\".\n\nMini practice: say these out loud and check the verb. \"My mother ___ a nurse.\" (is) \"My parents ___ from Santiago.\" (are) \"I ___ ready.\" (am)\n\nSummary: am goes with I; is goes with he/she/it; are goes with you/we/they. Add \"not\" for negatives, and move the verb before the subject for questions.",
-    "phrases": [
-      "I am...",
-      "You are...",
-      "He/She is...",
-      "We are...",
-      "They are..."
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-hello-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "I ___ a student.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "am"
-              },
-              {
-                "id": "o2",
-                "text": "is"
-              },
-              {
-                "id": "o3",
-                "text": "are"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "She ___ my teacher.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "are"
-              },
-              {
-                "id": "o2",
-                "text": "is"
-              },
-              {
-                "id": "o3",
-                "text": "am"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "They ___ my classmates.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "am"
-              },
-              {
-                "id": "o2",
-                "text": "is"
-              },
-              {
-                "id": "o3",
-                "text": "are"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Choose the correct sentence.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "You is very kind."
-              },
-              {
-                "id": "o2",
-                "text": "You am very kind."
-              },
-              {
-                "id": "o3",
-                "text": "You are very kind."
-              },
-              {
-                "id": "o4",
-                "text": "You be very kind."
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "My name ___ Ana.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "are"
-              },
-              {
-                "id": "o2",
-                "text": "am"
-              },
-              {
-                "id": "o3",
-                "text": "be"
-              },
-              {
-                "id": "o4",
-                "text": "is"
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "We ___ from Santo Domingo.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "is"
-              },
-              {
-                "id": "o2",
-                "text": "am"
-              },
-              {
-                "id": "o3",
-                "text": "are"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"He are my friend.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "The subject is wrong"
-              },
-              {
-                "id": "o2",
-                "text": "\"are\" should be \"is\""
-              },
-              {
-                "id": "o3",
-                "text": "\"friend\" should be \"friends\""
-              },
-              {
-                "id": "o4",
-                "text": "There is no mistake"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "I ___ happy today. (negative)",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "isn't"
-              },
-              {
-                "id": "o2",
-                "text": "am not"
-              },
-              {
-                "id": "o3",
-                "text": "aren't"
-              },
-              {
-                "id": "o4",
-                "text": "not am"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "Which question is correct?",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "You are a student?"
-              },
-              {
-                "id": "o2",
-                "text": "Are you a student?"
-              },
-              {
-                "id": "o3",
-                "text": "Is you a student?"
-              },
-              {
-                "id": "o4",
-                "text": "Am you a student?"
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "Choose the correct order.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Is my teacher she."
-              },
-              {
-                "id": "o2",
-                "text": "My teacher is she."
-              },
-              {
-                "id": "o3",
-                "text": "She is my teacher."
-              },
-              {
-                "id": "o4",
-                "text": "She my teacher is."
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "I ___ a student.",
-        "options": [
-          "am",
-          "is",
-          "are",
-          "be"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "She ___ my teacher.",
-        "options": [
-          "am",
-          "is",
-          "are",
-          "be"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "They ___ my classmates.",
-        "options": [
-          "am",
-          "is",
-          "are",
-          "be"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "You ___ very kind.",
-        "options": [
-          "am",
-          "is",
-          "are",
-          "be"
         ]
       }
     ]
@@ -5208,6 +4871,324 @@
     ]
   },
   {
+    "slug": "english-a1-hello-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "hello",
+    "title": "The Verb \"To Be\": am / is / are",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 14,
+    "estimatedMinutes": 8,
+    "description": "Learn how to use am, is and are with I, you, he/she/it, we, they.",
+    "intro": "Learn how to use am, is and are with I, you, he/she/it, we, they.",
+    "mission": "",
+    "grammar": "Goal: use the correct form of the verb \"to be\" (am / is / are) with every subject pronoun.\n\nRule: \"to be\" is the most important verb in English. It changes depending on the subject: I am, you are, he/she/it is, we are, they are. We use it to say names, feelings, ages, jobs and where people are from.\n\nPattern: Subject + am/is/are + (a/an) + noun or adjective.\nI / am\nYou, We, They / are\nHe, She, It / is\n\nExamples:\n1. I am Ana.\n2. You are my friend.\n3. He is the teacher.\n4. She is happy.\n5. It is a big school.\n6. We are students.\n7. They are from the Dominican Republic.\n8. My name is Leo.\n\nAffirmative: Subject + am/is/are + rest of the sentence. Example: \"She is my teacher.\"\n\nNegative: add \"not\" right after am/is/are. Example: \"I am not tired.\" \"They are not late.\" \"He is not my brother.\"\n\nQuestions: put am/is/are before the subject. Example: \"Are you a student?\" \"Is she your teacher?\" \"Am I right?\"\n\nContractions: I'm = I am. You're = you are. He's = he is. She's = she is. It's = it is. We're = we are. They're = they are. Negative contractions: isn't = is not, aren't = are not.\n\nCommon mistakes: ✗ \"I is a student\" → ✓ \"I am a student\". ✗ \"She are my friend\" → ✓ \"She is my friend\". ✗ \"They is happy\" → ✓ \"They are happy\". Remember: never use \"be\" alone in a sentence (✗ \"I be tired\").\n\nCompare: use \"is\" only with he/she/it (one person or thing); use \"are\" with you/we/they (more than one, or when talking directly to someone); use \"am\" only with \"I\".\n\nMini practice: say these out loud and check the verb. \"My mother ___ a nurse.\" (is) \"My parents ___ from Santiago.\" (are) \"I ___ ready.\" (am)\n\nSummary: am goes with I; is goes with he/she/it; are goes with you/we/they. Add \"not\" for negatives, and move the verb before the subject for questions.",
+    "phrases": [
+      "I am...",
+      "You are...",
+      "He/She is...",
+      "We are...",
+      "They are..."
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-hello-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "I ___ a student.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "am"
+              },
+              {
+                "id": "o2",
+                "text": "is"
+              },
+              {
+                "id": "o3",
+                "text": "are"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "She ___ my teacher.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "are"
+              },
+              {
+                "id": "o2",
+                "text": "is"
+              },
+              {
+                "id": "o3",
+                "text": "am"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "They ___ my classmates.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "am"
+              },
+              {
+                "id": "o2",
+                "text": "is"
+              },
+              {
+                "id": "o3",
+                "text": "are"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Choose the correct sentence.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "You is very kind."
+              },
+              {
+                "id": "o2",
+                "text": "You am very kind."
+              },
+              {
+                "id": "o3",
+                "text": "You are very kind."
+              },
+              {
+                "id": "o4",
+                "text": "You be very kind."
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "My name ___ Ana.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "are"
+              },
+              {
+                "id": "o2",
+                "text": "am"
+              },
+              {
+                "id": "o3",
+                "text": "be"
+              },
+              {
+                "id": "o4",
+                "text": "is"
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "We ___ from Santo Domingo.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "is"
+              },
+              {
+                "id": "o2",
+                "text": "am"
+              },
+              {
+                "id": "o3",
+                "text": "are"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"He are my friend.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "The subject is wrong"
+              },
+              {
+                "id": "o2",
+                "text": "\"are\" should be \"is\""
+              },
+              {
+                "id": "o3",
+                "text": "\"friend\" should be \"friends\""
+              },
+              {
+                "id": "o4",
+                "text": "There is no mistake"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "I ___ happy today. (negative)",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "isn't"
+              },
+              {
+                "id": "o2",
+                "text": "am not"
+              },
+              {
+                "id": "o3",
+                "text": "aren't"
+              },
+              {
+                "id": "o4",
+                "text": "not am"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "Which question is correct?",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "You are a student?"
+              },
+              {
+                "id": "o2",
+                "text": "Are you a student?"
+              },
+              {
+                "id": "o3",
+                "text": "Is you a student?"
+              },
+              {
+                "id": "o4",
+                "text": "Am you a student?"
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "Choose the correct order.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Is my teacher she."
+              },
+              {
+                "id": "o2",
+                "text": "My teacher is she."
+              },
+              {
+                "id": "o3",
+                "text": "She is my teacher."
+              },
+              {
+                "id": "o4",
+                "text": "She my teacher is."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "I ___ a student.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "She ___ my teacher.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "They ___ my classmates.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "You ___ very kind.",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-everyday-life-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -5488,196 +5469,6 @@
           "Relax",
           "Oversleep",
           "Commute"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-hello-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "hello",
-    "title": "Greeting Words",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 15,
-    "estimatedMinutes": 6,
-    "description": "Key words for saying hello and introducing yourself.",
-    "intro": "Key words for saying hello and introducing yourself.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Hello",
-        "translation": "Hola",
-        "example": "Hello, my name is Ana.",
-        "directSupport": {
-          "definition": "A friendly word you say when you meet someone.",
-          "simpleDefinition": "A word to greet someone.",
-          "synonyms": [
-            "Hi"
-          ],
-          "opposites": [
-            "Goodbye"
-          ],
-          "usageNote": "Used at the start of a conversation.",
-          "contextExamples": [
-            "Hello, my name is Ana.",
-            "Hello! How are you?"
-          ]
-        }
-      },
-      {
-        "word": "Good morning",
-        "translation": "Buenos días",
-        "example": "Good morning, class!",
-        "directSupport": {
-          "definition": "A greeting you use early in the day, before noon.",
-          "simpleDefinition": "Hello, but only in the morning.",
-          "opposites": [
-            "Good night"
-          ],
-          "usageNote": "Used only before midday.",
-          "contextExamples": [
-            "Good morning, class!",
-            "Good morning, Mr. Green."
-          ]
-        }
-      },
-      {
-        "word": "Name",
-        "translation": "Nombre",
-        "example": "My name is Leo.",
-        "directSupport": {
-          "definition": "The word people use to call you.",
-          "simpleDefinition": "What you are called.",
-          "contextExamples": [
-            "My name is Leo.",
-            "What is your name?"
-          ]
-        }
-      },
-      {
-        "word": "Teacher",
-        "translation": "Profesor/a",
-        "example": "My teacher is Mr. Green.",
-        "directSupport": {
-          "definition": "A person who helps students learn.",
-          "simpleDefinition": "Someone who teaches you at school.",
-          "synonyms": [
-            "Instructor"
-          ],
-          "opposites": [
-            "Student"
-          ],
-          "contextExamples": [
-            "My teacher is Mr. Green.",
-            "The teacher writes on the board."
-          ]
-        }
-      },
-      {
-        "word": "Friend",
-        "translation": "Amigo/a",
-        "example": "Leo is my friend.",
-        "directSupport": {
-          "definition": "A person you like and enjoy spending time with.",
-          "simpleDefinition": "Someone you like and trust.",
-          "synonyms": [
-            "Buddy"
-          ],
-          "opposites": [
-            "Stranger"
-          ],
-          "contextExamples": [
-            "Leo is my friend.",
-            "She is my best friend."
-          ]
-        }
-      },
-      {
-        "word": "Nice to meet you",
-        "translation": "Mucho gusto",
-        "example": "Nice to meet you, Ana.",
-        "directSupport": {
-          "definition": "A polite phrase you say the first time you meet someone.",
-          "simpleDefinition": "Something polite you say when you meet someone new.",
-          "usageNote": "Said only the first time you meet someone.",
-          "contextExamples": [
-            "Nice to meet you, Ana.",
-            "Nice to meet you too!"
-          ]
-        }
-      },
-      {
-        "word": "Goodbye",
-        "translation": "Adiós",
-        "example": "Goodbye, see you tomorrow.",
-        "directSupport": {
-          "definition": "A word you say when you leave or end a conversation.",
-          "simpleDefinition": "A word to say when you leave.",
-          "synonyms": [
-            "Bye"
-          ],
-          "opposites": [
-            "Hello"
-          ],
-          "contextExamples": [
-            "Goodbye, see you tomorrow.",
-            "Goodbye! Have a nice day."
-          ]
-        }
-      },
-      {
-        "word": "Please",
-        "translation": "Por favor",
-        "example": "Repeat that, please.",
-        "directSupport": {
-          "definition": "A polite word you add when you ask for something.",
-          "simpleDefinition": "A polite word used when you ask for something.",
-          "usageNote": "Makes a request sound more polite.",
-          "contextExamples": [
-            "Repeat that, please.",
-            "Can you help me, please?"
-          ]
-        }
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Hello\" mean?",
-        "options": [
-          "Hola",
-          "Adiós",
-          "Gracias",
-          "Nombre"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Nice to meet you\" mean?",
-        "options": [
-          "Buenos días",
-          "Mucho gusto",
-          "Por favor",
-          "Amigo"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Teacher\" mean?",
-        "options": [
-          "Amigo/a",
-          "Nombre",
-          "Profesor/a",
-          "Adiós"
         ]
       }
     ]
@@ -6939,6 +6730,196 @@
     ]
   },
   {
+    "slug": "english-a1-hello-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "hello",
+    "title": "Greeting Words",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 15,
+    "estimatedMinutes": 6,
+    "description": "Key words for saying hello and introducing yourself.",
+    "intro": "Key words for saying hello and introducing yourself.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "Hello",
+        "translation": "Hola",
+        "example": "Hello, my name is Ana.",
+        "directSupport": {
+          "definition": "A friendly word you say when you meet someone.",
+          "simpleDefinition": "A word to greet someone.",
+          "synonyms": [
+            "Hi"
+          ],
+          "opposites": [
+            "Goodbye"
+          ],
+          "usageNote": "Used at the start of a conversation.",
+          "contextExamples": [
+            "Hello, my name is Ana.",
+            "Hello! How are you?"
+          ]
+        }
+      },
+      {
+        "word": "Good morning",
+        "translation": "Buenos días",
+        "example": "Good morning, class!",
+        "directSupport": {
+          "definition": "A greeting you use early in the day, before noon.",
+          "simpleDefinition": "Hello, but only in the morning.",
+          "opposites": [
+            "Good night"
+          ],
+          "usageNote": "Used only before midday.",
+          "contextExamples": [
+            "Good morning, class!",
+            "Good morning, Mr. Green."
+          ]
+        }
+      },
+      {
+        "word": "Name",
+        "translation": "Nombre",
+        "example": "My name is Leo.",
+        "directSupport": {
+          "definition": "The word people use to call you.",
+          "simpleDefinition": "What you are called.",
+          "contextExamples": [
+            "My name is Leo.",
+            "What is your name?"
+          ]
+        }
+      },
+      {
+        "word": "Teacher",
+        "translation": "Profesor/a",
+        "example": "My teacher is Mr. Green.",
+        "directSupport": {
+          "definition": "A person who helps students learn.",
+          "simpleDefinition": "Someone who teaches you at school.",
+          "synonyms": [
+            "Instructor"
+          ],
+          "opposites": [
+            "Student"
+          ],
+          "contextExamples": [
+            "My teacher is Mr. Green.",
+            "The teacher writes on the board."
+          ]
+        }
+      },
+      {
+        "word": "Friend",
+        "translation": "Amigo/a",
+        "example": "Leo is my friend.",
+        "directSupport": {
+          "definition": "A person you like and enjoy spending time with.",
+          "simpleDefinition": "Someone you like and trust.",
+          "synonyms": [
+            "Buddy"
+          ],
+          "opposites": [
+            "Stranger"
+          ],
+          "contextExamples": [
+            "Leo is my friend.",
+            "She is my best friend."
+          ]
+        }
+      },
+      {
+        "word": "Nice to meet you",
+        "translation": "Mucho gusto",
+        "example": "Nice to meet you, Ana.",
+        "directSupport": {
+          "definition": "A polite phrase you say the first time you meet someone.",
+          "simpleDefinition": "Something polite you say when you meet someone new.",
+          "usageNote": "Said only the first time you meet someone.",
+          "contextExamples": [
+            "Nice to meet you, Ana.",
+            "Nice to meet you too!"
+          ]
+        }
+      },
+      {
+        "word": "Goodbye",
+        "translation": "Adiós",
+        "example": "Goodbye, see you tomorrow.",
+        "directSupport": {
+          "definition": "A word you say when you leave or end a conversation.",
+          "simpleDefinition": "A word to say when you leave.",
+          "synonyms": [
+            "Bye"
+          ],
+          "opposites": [
+            "Hello"
+          ],
+          "contextExamples": [
+            "Goodbye, see you tomorrow.",
+            "Goodbye! Have a nice day."
+          ]
+        }
+      },
+      {
+        "word": "Please",
+        "translation": "Por favor",
+        "example": "Repeat that, please.",
+        "directSupport": {
+          "definition": "A polite word you add when you ask for something.",
+          "simpleDefinition": "A polite word used when you ask for something.",
+          "usageNote": "Makes a request sound more polite.",
+          "contextExamples": [
+            "Repeat that, please.",
+            "Can you help me, please?"
+          ]
+        }
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Hello\" mean?",
+        "options": [
+          "Hola",
+          "Adiós",
+          "Gracias",
+          "Nombre"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Nice to meet you\" mean?",
+        "options": [
+          "Buenos días",
+          "Mucho gusto",
+          "Por favor",
+          "Amigo"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Teacher\" mean?",
+        "options": [
+          "Amigo/a",
+          "Nombre",
+          "Profesor/a",
+          "Adiós"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-family-and-relationships-reading",
     "level": "A2",
     "skill": "reading",
@@ -7023,126 +7004,6 @@
           "Boring and slow",
           "Disorganized and busy",
           "Sad"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-about-me-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "about-me",
-    "title": "My Profile",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 20,
-    "estimatedMinutes": 10,
-    "description": "Meet a student from the Dominican Republic.",
-    "intro": "Meet a student from the Dominican Republic.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "My Profile",
-      "parts": [
-        "My name is Marco. I am twelve years old. I am from the Dominican Republic, and I live in Santo Domingo. My city is big and colorful, with many parks and friendly people. I go to a school near my house with my sister.",
-        "Today is a special day for me: it is my birthday! I am very happy today. I am not tired, and I am not sad at all. My friends say \"Happy birthday!\" to me at school, and I feel very lucky.",
-        "I am a student, and I am also a good friend. I like to help my classmates with their homework. My favorite color is blue, like the sky. Tonight, my family is going to have a small party for my birthday."
-      ],
-      "questions": [
-        "How old is Marco?",
-        "Where is Marco from?",
-        "Why is Marco happy today?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "Marco wakes up on his birthday.",
-          "His friends say \"Happy birthday\" at school.",
-          "Marco helps a classmate with homework.",
-          "Marco's family has a small party."
-        ]
-      },
-      "text": "My name is Marco. I am twelve years old. I am from the Dominican Republic, and I live in Santo Domingo. My city is big and colorful, with many parks and friendly people. I go to a school near my house with my sister.\n\nToday is a special day for me: it is my birthday! I am very happy today. I am not tired, and I am not sad at all. My friends say \"Happy birthday!\" to me at school, and I feel very lucky.\n\nI am a student, and I am also a good friend. I like to help my classmates with their homework. My favorite color is blue, like the sky. Tonight, my family is going to have a small party for my birthday.\n\nAfter the first activity, the learner tries the new language in a real situation. They greet one person, listen to a short answer and write two useful sentences in a notebook. On the following day, they read the sentences again and say them aloud. This small routine makes the words easier to remember and gives the learner a calm way to begin speaking."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "How old is Marco?",
-        "options": [
-          "Ten",
-          "Eleven",
-          "Twelve",
-          "Thirteen"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Where does Marco live?",
-        "options": [
-          "Santo Domingo",
-          "Madrid",
-          "New York",
-          "Santiago"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Why is Marco happy?",
-        "options": [
-          "It is his birthday",
-          "He has a new friend",
-          "He is on vacation",
-          "He got a good grade"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Who does Marco help at school?",
-        "options": [
-          "His teacher",
-          "His classmates",
-          "His sister",
-          "Mr. Green"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Marco is tired today.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Marco's favorite color is blue.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Marco's family is having a party tonight.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: My city is big and ___, with many parks.",
-        "options": [
-          "colorful",
-          "boring",
-          "empty",
-          "cold"
         ]
       }
     ]
@@ -7654,6 +7515,108 @@
     ]
   },
   {
+    "slug": "english-a1-about-me-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "about-me",
+    "title": "Greta Thunberg: A Young Activist",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 20,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "Greta Thunberg: A Young Activist",
+      "parts": [
+        "Greta Thunberg is a young environmental activist from Sweden. She was born in Stockholm in 2003. As a teenager, she began talking about the danger of climate change.",
+        "In 2018, Greta started a school strike for climate action. On Fridays, she stayed outside the Swedish parliament and held a sign. Students in many other countries soon joined her.",
+        "Greta now speaks at international meetings and asks leaders to protect the environment. Her message is clear: the planet needs immediate action."
+      ],
+      "questions": [
+        "Which country is Greta from?",
+        "What did she start in 2018?",
+        "What does Greta ask leaders to do?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "Marco wakes up on his birthday.",
+          "His friends say \"Happy birthday\" at school.",
+          "Marco helps a classmate with homework.",
+          "Marco's family has a small party."
+        ]
+      },
+      "text": "Greta Thunberg is a young environmental activist from Sweden. She was born in Stockholm in 2003. As a teenager, she began talking about the danger of climate change.\n\nIn 2018, Greta started a school strike for climate action. On Fridays, she stayed outside the Swedish parliament and held a sign. Students in many other countries soon joined her.\n\nGreta now speaks at international meetings and asks leaders to protect the environment. Her message is clear: the planet needs immediate action.",
+      "illustration": {
+        "alt": "Greta Thunberg speaking at a public climate event"
+      }
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which country is Greta from?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Greta Thunberg is a young environmental activist from Sweden. She was born in Stockholm in 2003. As a teenager, she began talking about the danger of climate change. In 2018, Greta started a school strike for climate action. On Fridays, she stayed outside the Swedish parliament and held a sign. Students in many other countries soon joined her. Greta now speaks at international meetings and asks leaders to protect the environment. Her message is clear: the planet needs immediate action."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What did she start in 2018?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Greta Thunberg is a young environmental activist from Sweden. She was born in Stockholm in 2003. As a teenager, she began talking about the danger of climate change. In 2018, Greta started a school strike for climate action. On Fridays, she stayed outside the Swedish parliament and held a sign. Students in many other countries soon joined her. Greta now speaks at international meetings and asks leaders to protect the environment. Her message is clear: the planet needs immediate action."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does Greta ask leaders to do?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Greta Thunberg is a young environmental activist from Sweden. She was born in Stockholm in 2003. As a teenager, she began talking about the danger of climate change. In 2018, Greta started a school strike for climate action. On Fridays, she stayed outside the Swedish parliament and held a sign. Students in many other countries soon joined her. Greta now speaks at international meetings and asks leaders to protect the environment. Her message is clear: the planet needs immediate action."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Greta Thunberg is a young environmental activist from Sweden. She was born in Stockholm in 2003. As a teenager, she began talking about the danger of climate change. In 2018, Greta started a school strike for climate action. On Fridays, she stayed outside the Swedish parliament and held a sign. Students in many other countries soon joined her. Greta now speaks at international meetings and asks leaders to protect the environment. Her message is clear: the planet needs immediate action."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Greta Thunberg is a young environmental activist from Sweden. She was born in Stockholm in 2003. As a teenager, she began talking about the danger of climate change. In 2018, Greta started a school strike for climate action. On Fridays, she stayed outside the Swedish parliament and held a sign. Students in many other countries soon joined her. Greta now speaks at international meetings and asks leaders to protect the environment. Her message is clear: the planet needs immediate action."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-family-and-relationships-listening",
     "level": "A2",
     "skill": "listening",
@@ -7906,272 +7869,6 @@
           "They live in a quiet town about forty minutes away.",
           "Emma’s grandmother prepares lunch, and everyone helps set the table.",
           "Emma enjoys these Sundays because they give her time to relax, listen, and feel close to the people she loves."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-about-me-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "about-me",
-    "title": "This Is Me",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 21,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to Sofia and Leo talking about where they are from and how old they are.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "Where are you from?",
-      "I am from...",
-      "How old are you?",
-      "I am ... years old."
-    ],
-    "vocabulary": [
-      {
-        "word": "Daniel",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "nineteen",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "years",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Santo",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Domingo",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "student",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "My name is Daniel. I am nineteen years old, and I live in Santo Domingo. I am a student, and I study English at a language school. I speak Spanish, and I understand a little English. I am friendly and quiet. My favorite color is blue, and my favorite food is pizza. I like music, soccer, and video games. On weekends, I visit my grandparents or play soccer with my friends. I want to improve my English because I would like to travel and meet people from different countries.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "This Is Me",
-      "mainTranscript": "My name is Daniel. I am nineteen years old, and I live in Santo Domingo. I am a student, and I study English at a language school. I speak Spanish, and I understand a little English. I am friendly and quiet. My favorite color is blue, and my favorite food is pizza. I like music, soccer, and video games. On weekends, I visit my grandparents or play soccer with my friends. I want to improve my English because I would like to travel and meet people from different countries.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "My name is Daniel."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "I am nineteen years old, and I live in Santo Domingo."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "I am a student, and I study English at a language school."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "I speak Spanish, and I understand a little English."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "I am friendly and quiet."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "My favorite color is blue, and my favorite food is pizza."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "I like music, soccer, and video games."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "On weekends, I visit my grandparents or play soccer with my friends."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "I want to improve my English because I would like to travel and meet people from different countries."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "Daniel",
-          "nineteen",
-          "years",
-          "Santo",
-          "Domingo",
-          "student"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-about-me-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "My name is Daniel."
-              },
-              {
-                "id": "o2",
-                "text": "I want to improve my English because I would like to travel and meet people from different countries."
-              },
-              {
-                "id": "o3",
-                "text": "On weekends, I visit my grandparents or play soccer with my friends."
-              },
-              {
-                "id": "o4",
-                "text": "I like music, soccer, and video games."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I want to improve my English because I would like to travel and meet people from different countries."
-              },
-              {
-                "id": "o2",
-                "text": "On weekends, I visit my grandparents or play soccer with my friends."
-              },
-              {
-                "id": "o3",
-                "text": "I like music, soccer, and video games."
-              },
-              {
-                "id": "o4",
-                "text": "I am a student, and I study English at a language school."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I am nineteen years old, and I live in Santo Domingo."
-              },
-              {
-                "id": "o2",
-                "text": "I am a student, and I study English at a language school."
-              },
-              {
-                "id": "o3",
-                "text": "My favorite color is blue, and my favorite food is pizza."
-              },
-              {
-                "id": "o4",
-                "text": "My name is Daniel."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I am a student, and I study English at a language school."
-              },
-              {
-                "id": "o2",
-                "text": "I want to improve my English because I would like to travel and meet people from different countries."
-              },
-              {
-                "id": "o3",
-                "text": "My name is Daniel."
-              },
-              {
-                "id": "o4",
-                "text": "I am nineteen years old, and I live in Santo Domingo."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which detail opens the story?",
-        "options": [
-          "My name is Daniel.",
-          "I want to improve my English because I would like to travel and meet people from different countries.",
-          "On weekends, I visit my grandparents or play soccer with my friends.",
-          "I like music, soccer, and video games."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What happens next in the story?",
-        "options": [
-          "I want to improve my English because I would like to travel and meet people from different countries.",
-          "On weekends, I visit my grandparents or play soccer with my friends.",
-          "I like music, soccer, and video games.",
-          "I am a student, and I study English at a language school."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which event happens later in the story?",
-        "options": [
-          "I am nineteen years old, and I live in Santo Domingo.",
-          "I am a student, and I study English at a language school.",
-          "My favorite color is blue, and my favorite food is pizza.",
-          "My name is Daniel."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How does the story end?",
-        "options": [
-          "I am a student, and I study English at a language school.",
-          "I want to improve my English because I would like to travel and meet people from different countries.",
-          "My name is Daniel.",
-          "I am nineteen years old, and I live in Santo Domingo."
         ]
       }
     ]
@@ -9031,6 +8728,272 @@
     ]
   },
   {
+    "slug": "english-a1-about-me-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "about-me",
+    "title": "This Is Me",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 21,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to Sofia and Leo talking about where they are from and how old they are.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "Where are you from?",
+      "I am from...",
+      "How old are you?",
+      "I am ... years old."
+    ],
+    "vocabulary": [
+      {
+        "word": "Daniel",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "nineteen",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "years",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Santo",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Domingo",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "student",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "My name is Daniel. I am nineteen years old, and I live in Santo Domingo. I am a student, and I study English at a language school. I speak Spanish, and I understand a little English. I am friendly and quiet. My favorite color is blue, and my favorite food is pizza. I like music, soccer, and video games. On weekends, I visit my grandparents or play soccer with my friends. I want to improve my English because I would like to travel and meet people from different countries.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "This Is Me",
+      "mainTranscript": "My name is Daniel. I am nineteen years old, and I live in Santo Domingo. I am a student, and I study English at a language school. I speak Spanish, and I understand a little English. I am friendly and quiet. My favorite color is blue, and my favorite food is pizza. I like music, soccer, and video games. On weekends, I visit my grandparents or play soccer with my friends. I want to improve my English because I would like to travel and meet people from different countries.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "My name is Daniel."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "I am nineteen years old, and I live in Santo Domingo."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "I am a student, and I study English at a language school."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "I speak Spanish, and I understand a little English."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "I am friendly and quiet."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "My favorite color is blue, and my favorite food is pizza."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "I like music, soccer, and video games."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "On weekends, I visit my grandparents or play soccer with my friends."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "I want to improve my English because I would like to travel and meet people from different countries."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "Daniel",
+          "nineteen",
+          "years",
+          "Santo",
+          "Domingo",
+          "student"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-about-me-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "My name is Daniel."
+              },
+              {
+                "id": "o2",
+                "text": "I want to improve my English because I would like to travel and meet people from different countries."
+              },
+              {
+                "id": "o3",
+                "text": "On weekends, I visit my grandparents or play soccer with my friends."
+              },
+              {
+                "id": "o4",
+                "text": "I like music, soccer, and video games."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I want to improve my English because I would like to travel and meet people from different countries."
+              },
+              {
+                "id": "o2",
+                "text": "On weekends, I visit my grandparents or play soccer with my friends."
+              },
+              {
+                "id": "o3",
+                "text": "I like music, soccer, and video games."
+              },
+              {
+                "id": "o4",
+                "text": "I am a student, and I study English at a language school."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I am nineteen years old, and I live in Santo Domingo."
+              },
+              {
+                "id": "o2",
+                "text": "I am a student, and I study English at a language school."
+              },
+              {
+                "id": "o3",
+                "text": "My favorite color is blue, and my favorite food is pizza."
+              },
+              {
+                "id": "o4",
+                "text": "My name is Daniel."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I am a student, and I study English at a language school."
+              },
+              {
+                "id": "o2",
+                "text": "I want to improve my English because I would like to travel and meet people from different countries."
+              },
+              {
+                "id": "o3",
+                "text": "My name is Daniel."
+              },
+              {
+                "id": "o4",
+                "text": "I am nineteen years old, and I live in Santo Domingo."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "My name is Daniel.",
+          "I want to improve my English because I would like to travel and meet people from different countries.",
+          "On weekends, I visit my grandparents or play soccer with my friends.",
+          "I like music, soccer, and video games."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "I want to improve my English because I would like to travel and meet people from different countries.",
+          "On weekends, I visit my grandparents or play soccer with my friends.",
+          "I like music, soccer, and video games.",
+          "I am a student, and I study English at a language school."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "I am nineteen years old, and I live in Santo Domingo.",
+          "I am a student, and I study English at a language school.",
+          "My favorite color is blue, and my favorite food is pizza.",
+          "My name is Daniel."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "I am a student, and I study English at a language school.",
+          "I want to improve my English because I would like to travel and meet people from different countries.",
+          "My name is Daniel.",
+          "I am nineteen years old, and I live in Santo Domingo."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-family-and-relationships-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -9089,59 +9052,6 @@
       {
         "type": "practice",
         "prompt": "Practice the dialogue about describing family with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-about-me-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "about-me",
-    "title": "Talk About Yourself",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 22,
-    "estimatedMinutes": 8,
-    "description": "Practice saying your age, country and how you feel today.",
-    "intro": "Practice saying your age, country and how you feel today.",
-    "mission": "Tell a partner your name, your age, where you are from, and how you feel today.",
-    "grammar": "",
-    "phrases": [
-      "I am ... years old.",
-      "I am from...",
-      "Today I am happy/tired/fine.",
-      "Are you...?"
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "I am ... years old and I am from...",
-        "translation": "Tengo ... años y soy de..."
-      },
-      {
-        "speaker": "Partner",
-        "line": "Nice! How do you feel today?",
-        "translation": "¡Qué bien! ¿Cómo te sientes hoy?"
-      },
-      {
-        "speaker": "You",
-        "line": "Today I am happy because...",
-        "translation": "Hoy estoy feliz porque..."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Say out loud: your age, your country, and one feeling you have today."
-      },
-      {
-        "type": "practice",
-        "prompt": "Ask a partner \"How old are you?\" and \"Where are you from?\" and answer their questions too."
       }
     ]
   },
@@ -9431,6 +9341,59 @@
     ]
   },
   {
+    "slug": "english-a1-about-me-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "about-me",
+    "title": "Talk About Yourself",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 22,
+    "estimatedMinutes": 8,
+    "description": "Practice saying your age, country and how you feel today.",
+    "intro": "Practice saying your age, country and how you feel today.",
+    "mission": "Tell a partner your name, your age, where you are from, and how you feel today.",
+    "grammar": "",
+    "phrases": [
+      "I am ... years old.",
+      "I am from...",
+      "Today I am happy/tired/fine.",
+      "Are you...?"
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "I am ... years old and I am from...",
+        "translation": "Tengo ... años y soy de..."
+      },
+      {
+        "speaker": "Partner",
+        "line": "Nice! How do you feel today?",
+        "translation": "¡Qué bien! ¿Cómo te sientes hoy?"
+      },
+      {
+        "speaker": "You",
+        "line": "Today I am happy because...",
+        "translation": "Hoy estoy feliz porque..."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Say out loud: your age, your country, and one feeling you have today."
+      },
+      {
+        "type": "practice",
+        "prompt": "Ask a partner \"How old are you?\" and \"Where are you from?\" and answer their questions too."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-family-and-relationships-writing",
     "level": "A2",
     "skill": "writing",
@@ -9466,45 +9429,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words about your family: who is in it, at least two descriptions using has got, and one family tradition or gathering."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-about-me-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "about-me",
-    "title": "Write a Mini Profile",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 23,
-    "estimatedMinutes": 12,
-    "description": "Write four sentences about yourself: name, age, country, feeling.",
-    "intro": "Write four sentences about yourself: name, age, country, feeling.",
-    "mission": "Write 4 sentences about yourself using \"My name is...\", \"I am ... years old\", \"I am from...\", and \"Today I am...\".",
-    "grammar": "",
-    "phrases": [
-      "My name is...",
-      "I am ... years old.",
-      "I am from...",
-      "Today I am..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "My name is Marco. I am twelve years old. I am from the Dominican Republic. Today I am happy.",
-        "translation": "Me llamo Marco. Tengo doce años. Soy de República Dominicana. Hoy estoy feliz."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write a 4-sentence mini profile about yourself (name, age, country, feeling today)."
       }
     ]
   },
@@ -9728,6 +9652,45 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-about-me-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "about-me",
+    "title": "Write a Mini Profile",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 23,
+    "estimatedMinutes": 12,
+    "description": "Write four sentences about yourself: name, age, country, feeling.",
+    "intro": "Write four sentences about yourself: name, age, country, feeling.",
+    "mission": "Write 4 sentences about yourself using \"My name is...\", \"I am ... years old\", \"I am from...\", and \"Today I am...\".",
+    "grammar": "",
+    "phrases": [
+      "My name is...",
+      "I am ... years old.",
+      "I am from...",
+      "Today I am..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "My name is Marco. I am twelve years old. I am from the Dominican Republic. Today I am happy.",
+        "translation": "Me llamo Marco. Tengo doce años. Soy de República Dominicana. Hoy estoy feliz."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write a 4-sentence mini profile about yourself (name, age, country, feeling today)."
       }
     ]
   },
@@ -10139,323 +10102,6 @@
           "has",
           "is",
           "does"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-about-me-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "about-me",
-    "title": "To Be: Negative and Questions",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 24,
-    "estimatedMinutes": 8,
-    "description": "Learn \"I am not...\", \"Is he...?\" and possessive adjectives my/your.",
-    "intro": "Learn \"I am not...\", \"Is he...?\" and possessive adjectives my/your.",
-    "mission": "",
-    "grammar": "Goal: make negative sentences and questions with \"to be\", and use \"my\"/\"your\" to talk about people.\n\nRule: to make \"to be\" negative, add \"not\" right after am/is/are. To ask a question, move the verb before the subject. \"My\" and \"your\" go before a noun to show who it belongs to.\n\nPattern: Negative → Subject + am/is/are + not + rest. Question → Am/Is/Are + subject + rest?\n\nExamples:\n1. I am not tired.\n2. She is not sad.\n3. They are not from Spain.\n4. Are you happy?\n5. Is he your brother?\n6. Am I late?\n7. What is your name?\n8. My name is Ana.\n\nAffirmative reminder: \"I am fine. My name is Leo.\" (see the previous lesson for the full affirmative forms).\n\nNegative: I am not / you are not / he is not / she is not / it is not / we are not / they are not. Example: \"He is not my teacher.\"\n\nQuestions: Am I...? / Are you...? / Is he/she/it...? / Are we/they...? Example: \"Is she from Italy?\" Answer short: \"Yes, she is.\" / \"No, she isn't.\"\n\nContractions: I'm not, you're not / you aren't, he's not / he isn't, she's not / she isn't, they're not / they aren't.\n\nCommon mistakes: ✗ \"She not is sad\" → ✓ \"She is not sad\" (not goes after the verb, not before). ✗ \"You is happy?\" → ✓ \"Are you happy?\" ✗ \"What is you name?\" → ✓ \"What is your name?\" (your, not you, before a noun).\n\nCompare: \"my\" = belongs to me (my name); \"your\" = belongs to you (your country). Both come before a noun, never alone.\n\nMini practice: make these negative and then a question. \"He is tired.\" → \"He is not tired.\" → \"Is he tired?\"\n\nSummary: add \"not\" after am/is/are for negatives; move am/is/are before the subject for questions; use my/your before a noun to show possession.",
-    "phrases": [
-      "I am not...",
-      "Are you...?",
-      "Is he/she...?",
-      "my name / your name"
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-about-me-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "I ___ tired today. (negative)",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "am not"
-              },
-              {
-                "id": "o2",
-                "text": "not am"
-              },
-              {
-                "id": "o3",
-                "text": "isn't"
-              },
-              {
-                "id": "o4",
-                "text": "aren't"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "___ you from Italy?",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Is"
-              },
-              {
-                "id": "o2",
-                "text": "Am"
-              },
-              {
-                "id": "o3",
-                "text": "Are"
-              },
-              {
-                "id": "o4",
-                "text": "Be"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "___ she happy today?",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Are"
-              },
-              {
-                "id": "o2",
-                "text": "Is"
-              },
-              {
-                "id": "o3",
-                "text": "Am"
-              },
-              {
-                "id": "o4",
-                "text": "Do"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "What is ___ name? (talking to a friend)",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "is"
-              },
-              {
-                "id": "o2",
-                "text": "my"
-              },
-              {
-                "id": "o3",
-                "text": "he"
-              },
-              {
-                "id": "o4",
-                "text": "your"
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "Choose the correct sentence.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "She not is sad."
-              },
-              {
-                "id": "o2",
-                "text": "She is not sad."
-              },
-              {
-                "id": "o3",
-                "text": "Not she is sad."
-              },
-              {
-                "id": "o4",
-                "text": "She isn't not sad."
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"You is happy?\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "\"happy\" should be \"happier\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"Are you happy?\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"You are happy.\""
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "He ___ my brother. (negative)",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "aren't"
-              },
-              {
-                "id": "o2",
-                "text": "is not"
-              },
-              {
-                "id": "o3",
-                "text": "not is"
-              },
-              {
-                "id": "o4",
-                "text": "am not"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "What is the short form of \"is not\"?",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "aren't"
-              },
-              {
-                "id": "o2",
-                "text": "amn't"
-              },
-              {
-                "id": "o3",
-                "text": "not's"
-              },
-              {
-                "id": "o4",
-                "text": "isn't"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "A: \"Is she your teacher?\" B: \"No, ___.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "she's"
-              },
-              {
-                "id": "o2",
-                "text": "she isn't"
-              },
-              {
-                "id": "o3",
-                "text": "she aren't"
-              },
-              {
-                "id": "o4",
-                "text": "she not"
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "Complete the dialogue: A: \"___ your name?\" B: \"My name is Leo.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Who is"
-              },
-              {
-                "id": "o2",
-                "text": "What is"
-              },
-              {
-                "id": "o3",
-                "text": "Are you"
-              },
-              {
-                "id": "o4",
-                "text": "Is your"
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "I ___ tired today. (negative)",
-        "options": [
-          "am not",
-          "not am",
-          "isn't",
-          "aren't"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ you from Italy?",
-        "options": [
-          "Is",
-          "Am",
-          "Are",
-          "Be"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ she happy today?",
-        "options": [
-          "Are",
-          "Is",
-          "Am",
-          "Do"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What is ___ name? (talking to a friend)",
-        "options": [
-          "my",
-          "your",
-          "he",
-          "is"
         ]
       }
     ]
@@ -11769,6 +11415,323 @@
     ]
   },
   {
+    "slug": "english-a1-about-me-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "about-me",
+    "title": "To Be: Negative and Questions",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 24,
+    "estimatedMinutes": 8,
+    "description": "Learn \"I am not...\", \"Is he...?\" and possessive adjectives my/your.",
+    "intro": "Learn \"I am not...\", \"Is he...?\" and possessive adjectives my/your.",
+    "mission": "",
+    "grammar": "Goal: make negative sentences and questions with \"to be\", and use \"my\"/\"your\" to talk about people.\n\nRule: to make \"to be\" negative, add \"not\" right after am/is/are. To ask a question, move the verb before the subject. \"My\" and \"your\" go before a noun to show who it belongs to.\n\nPattern: Negative → Subject + am/is/are + not + rest. Question → Am/Is/Are + subject + rest?\n\nExamples:\n1. I am not tired.\n2. She is not sad.\n3. They are not from Spain.\n4. Are you happy?\n5. Is he your brother?\n6. Am I late?\n7. What is your name?\n8. My name is Ana.\n\nAffirmative reminder: \"I am fine. My name is Leo.\" (see the previous lesson for the full affirmative forms).\n\nNegative: I am not / you are not / he is not / she is not / it is not / we are not / they are not. Example: \"He is not my teacher.\"\n\nQuestions: Am I...? / Are you...? / Is he/she/it...? / Are we/they...? Example: \"Is she from Italy?\" Answer short: \"Yes, she is.\" / \"No, she isn't.\"\n\nContractions: I'm not, you're not / you aren't, he's not / he isn't, she's not / she isn't, they're not / they aren't.\n\nCommon mistakes: ✗ \"She not is sad\" → ✓ \"She is not sad\" (not goes after the verb, not before). ✗ \"You is happy?\" → ✓ \"Are you happy?\" ✗ \"What is you name?\" → ✓ \"What is your name?\" (your, not you, before a noun).\n\nCompare: \"my\" = belongs to me (my name); \"your\" = belongs to you (your country). Both come before a noun, never alone.\n\nMini practice: make these negative and then a question. \"He is tired.\" → \"He is not tired.\" → \"Is he tired?\"\n\nSummary: add \"not\" after am/is/are for negatives; move am/is/are before the subject for questions; use my/your before a noun to show possession.",
+    "phrases": [
+      "I am not...",
+      "Are you...?",
+      "Is he/she...?",
+      "my name / your name"
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-about-me-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "I ___ tired today. (negative)",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "am not"
+              },
+              {
+                "id": "o2",
+                "text": "not am"
+              },
+              {
+                "id": "o3",
+                "text": "isn't"
+              },
+              {
+                "id": "o4",
+                "text": "aren't"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "___ you from Italy?",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Is"
+              },
+              {
+                "id": "o2",
+                "text": "Am"
+              },
+              {
+                "id": "o3",
+                "text": "Are"
+              },
+              {
+                "id": "o4",
+                "text": "Be"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "___ she happy today?",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Are"
+              },
+              {
+                "id": "o2",
+                "text": "Is"
+              },
+              {
+                "id": "o3",
+                "text": "Am"
+              },
+              {
+                "id": "o4",
+                "text": "Do"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "What is ___ name? (talking to a friend)",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "is"
+              },
+              {
+                "id": "o2",
+                "text": "my"
+              },
+              {
+                "id": "o3",
+                "text": "he"
+              },
+              {
+                "id": "o4",
+                "text": "your"
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "Choose the correct sentence.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "She not is sad."
+              },
+              {
+                "id": "o2",
+                "text": "She is not sad."
+              },
+              {
+                "id": "o3",
+                "text": "Not she is sad."
+              },
+              {
+                "id": "o4",
+                "text": "She isn't not sad."
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"You is happy?\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "\"happy\" should be \"happier\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"Are you happy?\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"You are happy.\""
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "He ___ my brother. (negative)",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "aren't"
+              },
+              {
+                "id": "o2",
+                "text": "is not"
+              },
+              {
+                "id": "o3",
+                "text": "not is"
+              },
+              {
+                "id": "o4",
+                "text": "am not"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "What is the short form of \"is not\"?",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "aren't"
+              },
+              {
+                "id": "o2",
+                "text": "amn't"
+              },
+              {
+                "id": "o3",
+                "text": "not's"
+              },
+              {
+                "id": "o4",
+                "text": "isn't"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "A: \"Is she your teacher?\" B: \"No, ___.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "she's"
+              },
+              {
+                "id": "o2",
+                "text": "she isn't"
+              },
+              {
+                "id": "o3",
+                "text": "she aren't"
+              },
+              {
+                "id": "o4",
+                "text": "she not"
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "Complete the dialogue: A: \"___ your name?\" B: \"My name is Leo.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Who is"
+              },
+              {
+                "id": "o2",
+                "text": "What is"
+              },
+              {
+                "id": "o3",
+                "text": "Are you"
+              },
+              {
+                "id": "o4",
+                "text": "Is your"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "I ___ tired today. (negative)",
+        "options": [
+          "am not",
+          "not am",
+          "isn't",
+          "aren't"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "___ you from Italy?",
+        "options": [
+          "Is",
+          "Am",
+          "Are",
+          "Be"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "___ she happy today?",
+        "options": [
+          "Are",
+          "Is",
+          "Am",
+          "Do"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is ___ name? (talking to a friend)",
+        "options": [
+          "my",
+          "your",
+          "he",
+          "is"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-family-and-relationships-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -12049,101 +12012,6 @@
           "Strict",
           "Supportive",
           "Distant"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-about-me-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "about-me",
-    "title": "Feelings and Countries",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 25,
-    "estimatedMinutes": 6,
-    "description": "Words to describe age, countries and feelings.",
-    "intro": "Words to describe age, countries and feelings.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Happy",
-        "translation": "Feliz",
-        "example": "I am happy today."
-      },
-      {
-        "word": "Sad",
-        "translation": "Triste",
-        "example": "She is a little sad."
-      },
-      {
-        "word": "Tired",
-        "translation": "Cansado/a",
-        "example": "I am not tired."
-      },
-      {
-        "word": "Country",
-        "translation": "País",
-        "example": "What country are you from?"
-      },
-      {
-        "word": "Age",
-        "translation": "Edad",
-        "example": "What is your age?"
-      },
-      {
-        "word": "Years old",
-        "translation": "Años (de edad)",
-        "example": "I am eleven years old."
-      },
-      {
-        "word": "Fine",
-        "translation": "Bien",
-        "example": "I am fine, thank you."
-      },
-      {
-        "word": "Student",
-        "translation": "Estudiante",
-        "example": "I am a student."
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Happy\" mean?",
-        "options": [
-          "Triste",
-          "Feliz",
-          "Cansado",
-          "País"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Tired\" mean?",
-        "options": [
-          "Cansado/a",
-          "Feliz",
-          "Edad",
-          "Bien"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Country\" mean?",
-        "options": [
-          "Estudiante",
-          "Edad",
-          "País",
-          "Triste"
         ]
       }
     ]
@@ -13405,6 +13273,101 @@
     ]
   },
   {
+    "slug": "english-a1-about-me-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "about-me",
+    "title": "Feelings and Countries",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 25,
+    "estimatedMinutes": 6,
+    "description": "Words to describe age, countries and feelings.",
+    "intro": "Words to describe age, countries and feelings.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "Happy",
+        "translation": "Feliz",
+        "example": "I am happy today."
+      },
+      {
+        "word": "Sad",
+        "translation": "Triste",
+        "example": "She is a little sad."
+      },
+      {
+        "word": "Tired",
+        "translation": "Cansado/a",
+        "example": "I am not tired."
+      },
+      {
+        "word": "Country",
+        "translation": "País",
+        "example": "What country are you from?"
+      },
+      {
+        "word": "Age",
+        "translation": "Edad",
+        "example": "What is your age?"
+      },
+      {
+        "word": "Years old",
+        "translation": "Años (de edad)",
+        "example": "I am eleven years old."
+      },
+      {
+        "word": "Fine",
+        "translation": "Bien",
+        "example": "I am fine, thank you."
+      },
+      {
+        "word": "Student",
+        "translation": "Estudiante",
+        "example": "I am a student."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Happy\" mean?",
+        "options": [
+          "Triste",
+          "Feliz",
+          "Cansado",
+          "País"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Tired\" mean?",
+        "options": [
+          "Cansado/a",
+          "Feliz",
+          "Edad",
+          "Bien"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Country\" mean?",
+        "options": [
+          "Estudiante",
+          "Edad",
+          "País",
+          "Triste"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-home-and-neighborhood-reading",
     "level": "A2",
     "skill": "reading",
@@ -13489,126 +13452,6 @@
           "A beginning, not yet complete",
           "A mistake",
           "A big improvement"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-family-and-friends-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "family-and-friends",
-    "title": "My Family",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 30,
-    "estimatedMinutes": 10,
-    "description": "Ana introduces the people in her family.",
-    "intro": "Ana introduces the people in her family.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "My Family",
-      "parts": [
-        "This is my family. My mother's name is Carmen, and my father's name is Julio. My parents work near our house, and they always have dinner with us. We live in a small house with a big garden.",
-        "I have one sister and one brother. My sister's name is Sofia; she is sixteen years old, and she loves music. My brother's name is Marco; he is nine, and he loves soccer. We play together every weekend.",
-        "My grandmother lives with us too. Her name is Rosa, and she is very kind. She cooks delicious food for the family. On Sundays, we all eat lunch together and talk about our week. We are a happy family."
-      ],
-      "questions": [
-        "What is the mother's name?",
-        "How many brothers and sisters does the writer have?",
-        "Who lives with the family besides the parents?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "Carmen and Julio have dinner with the family.",
-          "Sofia and Marco play together on the weekend.",
-          "Rosa cooks lunch on Sunday.",
-          "The family eats lunch together and talks."
-        ]
-      },
-      "text": "This is my family. My mother's name is Carmen, and my father's name is Julio. My parents work near our house, and they always have dinner with us. We live in a small house with a big garden.\n\nI have one sister and one brother. My sister's name is Sofia; she is sixteen years old, and she loves music. My brother's name is Marco; he is nine, and he loves soccer. We play together every weekend.\n\nMy grandmother lives with us too. Her name is Rosa, and she is very kind. She cooks delicious food for the family. On Sundays, we all eat lunch together and talk about our week. We are a happy family.\n\nThe text does not ask a beginner to say everything perfectly. It asks for one clear action at a time. Reading slowly, noticing a useful word and using it in a short answer is enough for a first practice. With each return to the topic, the learner understands a little more and can add one new detail to the conversation.\n\nAfter the first activity, the learner tries the new language in a real situation. They greet one person, listen to a short answer and write two useful sentences in a notebook. On the following day, they read the sentences again and say them aloud. This small routine makes the words easier to remember and gives the learner a calm way to begin speaking."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What is the father's name?",
-        "options": [
-          "Marco",
-          "Julio",
-          "Rosa",
-          "Sofia"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How old is the sister?",
-        "options": [
-          "Nine",
-          "Twelve",
-          "Sixteen",
-          "Twenty"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Who is Rosa?",
-        "options": [
-          "The mother",
-          "The sister",
-          "The grandmother",
-          "A friend"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does Marco love?",
-        "options": [
-          "Music",
-          "Soccer",
-          "Cooking",
-          "Reading"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Sofia loves music.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The family lives in a big city apartment.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Rosa cooks for the family.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: Rosa is very ___; she cooks delicious food for us.",
-        "options": [
-          "kind",
-          "angry",
-          "lazy",
-          "sad"
         ]
       }
     ]
@@ -14108,6 +13951,112 @@
     ]
   },
   {
+    "slug": "english-a1-family-and-friends-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "family-and-friends",
+    "title": "The Curie Family of Scientists",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 30,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "The Curie Family of Scientists",
+      "parts": [
+        "Marie Curie was born in Warsaw, Poland, in 1867. She moved to Paris to study science. She married Pierre Curie, and they worked together on radioactivity.",
+        "Marie and Pierre discovered two elements: polonium and radium. Marie later became the first woman to win a Nobel Prize. She also won a second Nobel Prize for her work in chemistry.",
+        "Marie and Pierre had two daughters. Their daughter Irene later became a scientist and won a Nobel Prize too. The Curie family helped change the history of science."
+      ],
+      "questions": [
+        "Where was Marie Curie born?",
+        "What did Marie and Pierre discover?",
+        "Who also won a Nobel Prize in the Curie family?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "Carmen and Julio have dinner with the family.",
+          "Sofia and Marco play together on the weekend.",
+          "Rosa cooks lunch on Sunday.",
+          "The family eats lunch together and talks."
+        ]
+      },
+      "text": "Marie Curie was born in Warsaw, Poland, in 1867. She moved to Paris to study science. She married Pierre Curie, and they worked together on radioactivity.\n\nMarie and Pierre discovered two elements: polonium and radium. Marie later became the first woman to win a Nobel Prize. She also won a second Nobel Prize for her work in chemistry.\n\nMarie and Pierre had two daughters. Their daughter Irene later became a scientist and won a Nobel Prize too. The Curie family helped change the history of science.",
+      "illustration": {
+        "alt": "Marie Curie working in a laboratory"
+      }
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Where was Marie Curie born?",
+        "options": [
+          "Warsaw",
+          "Paris",
+          "London",
+          "Madrid"
+        ],
+        "evidence": "Marie Curie was born in Warsaw, Poland, in 1867. She moved to Paris to study science. She married Pierre Curie, and they worked together on radioactivity. Marie and Pierre discovered two elements: polonium and radium. Marie later became the first woman to win a Nobel Prize. She also won a second Nobel Prize for her work in chemistry. Marie and Pierre had two daughters. Their daughter Irene later became a scientist and won a Nobel Prize too. The Curie family helped change the history of science."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What did Marie and Pierre discover?",
+        "options": [
+          "Polonium and radium",
+          "Gold and silver",
+          "Coal and iron",
+          "Water and salt"
+        ],
+        "evidence": "Marie Curie was born in Warsaw, Poland, in 1867. She moved to Paris to study science. She married Pierre Curie, and they worked together on radioactivity. Marie and Pierre discovered two elements: polonium and radium. Marie later became the first woman to win a Nobel Prize. She also won a second Nobel Prize for her work in chemistry. Marie and Pierre had two daughters. Their daughter Irene later became a scientist and won a Nobel Prize too. The Curie family helped change the history of science."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Who also won a Nobel Prize in the Curie family?",
+        "options": [
+          "Marie Curie",
+          "Pierre Curie",
+          "Irene Curie",
+          "Both Marie and Pierre"
+        ],
+        "evidence": "Marie Curie was born in Warsaw, Poland, in 1867. She moved to Paris to study science. She married Pierre Curie, and they worked together on radioactivity. Marie and Pierre discovered two elements: polonium and radium. Marie later became the first woman to win a Nobel Prize. She also won a second Nobel Prize for her work in chemistry. Marie and Pierre had two daughters. Their daughter Irene later became a scientist and won a Nobel Prize too. The Curie family helped change the history of science."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "evidence": "Marie Curie was born in Warsaw, Poland, in 1867. She moved to Paris to study science. She married Pierre Curie, and they worked together on radioactivity. Marie and Pierre discovered two elements: polonium and radium. Marie later became the first woman to win a Nobel Prize. She also won a second Nobel Prize for her work in chemistry. Marie and Pierre had two daughters. Their daughter Irene later became a scientist and won a Nobel Prize too. The Curie family helped change the history of science."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "The history of science",
+          "Ancient art",
+          "Modern music",
+          "Sports"
+        ],
+        "evidence": "Marie Curie was born in Warsaw, Poland, in 1867. She moved to Paris to study science. She married Pierre Curie, and they worked together on radioactivity. Marie and Pierre discovered two elements: polonium and radium. Marie later became the first woman to win a Nobel Prize. She also won a second Nobel Prize for her work in chemistry. Marie and Pierre had two daughters. Their daughter Irene later became a scientist and won a Nobel Prize too. The Curie family helped change the history of science."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-home-and-neighborhood-listening",
     "level": "A2",
     "skill": "listening",
@@ -14365,282 +14314,6 @@
           "At first, he felt nervous because he did not know anyone.",
           "The area is quieter than his old neighborhood, and there are many useful places nearby.",
           "He still misses his old friends, but he is beginning to feel comfortable in his new home."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-family-and-friends-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "family-and-friends",
-    "title": "My Family Photo",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 31,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to Ana showing a photo of her family to her friend Leo and introducing her brother.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "This is my...",
-      "Who is this?",
-      "Do you have a...?",
-      "My brother/sister is..."
-    ],
-    "vocabulary": [
-      {
-        "word": "photo",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "family",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "mother’s",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Laura",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "father’s",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Carlos",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "This is a photo of my family. My mother’s name is Laura, and my father’s name is Carlos. My mother is a nurse, and my father is a teacher. I have one brother and one sister. My brother, David, is fifteen years old. He likes soccer and science. My sister, Emma, is ten years old. She loves drawing and dancing. We also have a small dog named Coco. On Sundays, we eat lunch together at home. My family is busy, but we are very close and happy.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "My Family Photo",
-      "mainTranscript": "This is a photo of my family. My mother’s name is Laura, and my father’s name is Carlos. My mother is a nurse, and my father is a teacher. I have one brother and one sister. My brother, David, is fifteen years old. He likes soccer and science. My sister, Emma, is ten years old. She loves drawing and dancing. We also have a small dog named Coco. On Sundays, we eat lunch together at home. My family is busy, but we are very close and happy.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "This is a photo of my family."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "My mother’s name is Laura, and my father’s name is Carlos."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "My mother is a nurse, and my father is a teacher."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "I have one brother and one sister."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "My brother, David, is fifteen years old."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "He likes soccer and science."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "My sister, Emma, is ten years old."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "She loves drawing and dancing."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "We also have a small dog named Coco."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "On Sundays, we eat lunch together at home."
-        },
-        {
-          "id": "segment-11",
-          "order": 11,
-          "text": "My family is busy, but we are very close and happy."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "photo",
-          "family",
-          "mother’s",
-          "Laura",
-          "father’s",
-          "Carlos"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-family-and-friends-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "This is a photo of my family."
-              },
-              {
-                "id": "o2",
-                "text": "My family is busy, but we are very close and happy."
-              },
-              {
-                "id": "o3",
-                "text": "On Sundays, we eat lunch together at home."
-              },
-              {
-                "id": "o4",
-                "text": "We also have a small dog named Coco."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "My family is busy, but we are very close and happy."
-              },
-              {
-                "id": "o2",
-                "text": "On Sundays, we eat lunch together at home."
-              },
-              {
-                "id": "o3",
-                "text": "We also have a small dog named Coco."
-              },
-              {
-                "id": "o4",
-                "text": "I have one brother and one sister."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "My mother’s name is Laura, and my father’s name is Carlos."
-              },
-              {
-                "id": "o2",
-                "text": "My mother is a nurse, and my father is a teacher."
-              },
-              {
-                "id": "o3",
-                "text": "My sister, Emma, is ten years old."
-              },
-              {
-                "id": "o4",
-                "text": "This is a photo of my family."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "My mother is a nurse, and my father is a teacher."
-              },
-              {
-                "id": "o2",
-                "text": "My family is busy, but we are very close and happy."
-              },
-              {
-                "id": "o3",
-                "text": "This is a photo of my family."
-              },
-              {
-                "id": "o4",
-                "text": "My mother’s name is Laura, and my father’s name is Carlos."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which detail opens the story?",
-        "options": [
-          "This is a photo of my family.",
-          "My family is busy, but we are very close and happy.",
-          "On Sundays, we eat lunch together at home.",
-          "We also have a small dog named Coco."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What happens next in the story?",
-        "options": [
-          "My family is busy, but we are very close and happy.",
-          "On Sundays, we eat lunch together at home.",
-          "We also have a small dog named Coco.",
-          "I have one brother and one sister."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which event happens later in the story?",
-        "options": [
-          "My mother’s name is Laura, and my father’s name is Carlos.",
-          "My mother is a nurse, and my father is a teacher.",
-          "My sister, Emma, is ten years old.",
-          "This is a photo of my family."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How does the story end?",
-        "options": [
-          "My mother is a nurse, and my father is a teacher.",
-          "My family is busy, but we are very close and happy.",
-          "This is a photo of my family.",
-          "My mother’s name is Laura, and my father’s name is Carlos."
         ]
       }
     ]
@@ -15495,6 +15168,282 @@
     ]
   },
   {
+    "slug": "english-a1-family-and-friends-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "family-and-friends",
+    "title": "My Family Photo",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 31,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to Ana showing a photo of her family to her friend Leo and introducing her brother.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "This is my...",
+      "Who is this?",
+      "Do you have a...?",
+      "My brother/sister is..."
+    ],
+    "vocabulary": [
+      {
+        "word": "photo",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "family",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "mother’s",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Laura",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "father’s",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Carlos",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "This is a photo of my family. My mother’s name is Laura, and my father’s name is Carlos. My mother is a nurse, and my father is a teacher. I have one brother and one sister. My brother, David, is fifteen years old. He likes soccer and science. My sister, Emma, is ten years old. She loves drawing and dancing. We also have a small dog named Coco. On Sundays, we eat lunch together at home. My family is busy, but we are very close and happy.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "My Family Photo",
+      "mainTranscript": "This is a photo of my family. My mother’s name is Laura, and my father’s name is Carlos. My mother is a nurse, and my father is a teacher. I have one brother and one sister. My brother, David, is fifteen years old. He likes soccer and science. My sister, Emma, is ten years old. She loves drawing and dancing. We also have a small dog named Coco. On Sundays, we eat lunch together at home. My family is busy, but we are very close and happy.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "This is a photo of my family."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "My mother’s name is Laura, and my father’s name is Carlos."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "My mother is a nurse, and my father is a teacher."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "I have one brother and one sister."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "My brother, David, is fifteen years old."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "He likes soccer and science."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "My sister, Emma, is ten years old."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "She loves drawing and dancing."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "We also have a small dog named Coco."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "On Sundays, we eat lunch together at home."
+        },
+        {
+          "id": "segment-11",
+          "order": 11,
+          "text": "My family is busy, but we are very close and happy."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "photo",
+          "family",
+          "mother’s",
+          "Laura",
+          "father’s",
+          "Carlos"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-family-and-friends-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "This is a photo of my family."
+              },
+              {
+                "id": "o2",
+                "text": "My family is busy, but we are very close and happy."
+              },
+              {
+                "id": "o3",
+                "text": "On Sundays, we eat lunch together at home."
+              },
+              {
+                "id": "o4",
+                "text": "We also have a small dog named Coco."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "My family is busy, but we are very close and happy."
+              },
+              {
+                "id": "o2",
+                "text": "On Sundays, we eat lunch together at home."
+              },
+              {
+                "id": "o3",
+                "text": "We also have a small dog named Coco."
+              },
+              {
+                "id": "o4",
+                "text": "I have one brother and one sister."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "My mother’s name is Laura, and my father’s name is Carlos."
+              },
+              {
+                "id": "o2",
+                "text": "My mother is a nurse, and my father is a teacher."
+              },
+              {
+                "id": "o3",
+                "text": "My sister, Emma, is ten years old."
+              },
+              {
+                "id": "o4",
+                "text": "This is a photo of my family."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "My mother is a nurse, and my father is a teacher."
+              },
+              {
+                "id": "o2",
+                "text": "My family is busy, but we are very close and happy."
+              },
+              {
+                "id": "o3",
+                "text": "This is a photo of my family."
+              },
+              {
+                "id": "o4",
+                "text": "My mother’s name is Laura, and my father’s name is Carlos."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "This is a photo of my family.",
+          "My family is busy, but we are very close and happy.",
+          "On Sundays, we eat lunch together at home.",
+          "We also have a small dog named Coco."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "My family is busy, but we are very close and happy.",
+          "On Sundays, we eat lunch together at home.",
+          "We also have a small dog named Coco.",
+          "I have one brother and one sister."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "My mother’s name is Laura, and my father’s name is Carlos.",
+          "My mother is a nurse, and my father is a teacher.",
+          "My sister, Emma, is ten years old.",
+          "This is a photo of my family."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "My mother is a nurse, and my father is a teacher.",
+          "My family is busy, but we are very close and happy.",
+          "This is a photo of my family.",
+          "My mother’s name is Laura, and my father’s name is Carlos."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-home-and-neighborhood-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -15553,59 +15502,6 @@
       {
         "type": "practice",
         "prompt": "Practice the dialogue about describing a home and street with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-family-and-friends-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "family-and-friends",
-    "title": "Describe Your Family",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 32,
-    "estimatedMinutes": 8,
-    "description": "Practice talking about the people in your family.",
-    "intro": "Practice talking about the people in your family.",
-    "mission": "Tell a partner about two people in your family: who they are and one thing about them.",
-    "grammar": "",
-    "phrases": [
-      "This is my mother/father.",
-      "I have a sister/brother.",
-      "His/Her name is...",
-      "He/She is ... years old."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "I have a sister. Her name is...",
-        "translation": "Tengo una hermana. Se llama..."
-      },
-      {
-        "speaker": "Partner",
-        "line": "How old is she?",
-        "translation": "¿Cuántos años tiene?"
-      },
-      {
-        "speaker": "You",
-        "line": "She is ... years old.",
-        "translation": "Tiene ... años."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Say out loud two sentences about a family member (name and age or one detail)."
-      },
-      {
-        "type": "practice",
-        "prompt": "Ask a partner \"Do you have a sister or brother?\" and listen to their answer."
       }
     ]
   },
@@ -15895,6 +15791,59 @@
     ]
   },
   {
+    "slug": "english-a1-family-and-friends-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "family-and-friends",
+    "title": "Describe Your Family",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 32,
+    "estimatedMinutes": 8,
+    "description": "Practice talking about the people in your family.",
+    "intro": "Practice talking about the people in your family.",
+    "mission": "Tell a partner about two people in your family: who they are and one thing about them.",
+    "grammar": "",
+    "phrases": [
+      "This is my mother/father.",
+      "I have a sister/brother.",
+      "His/Her name is...",
+      "He/She is ... years old."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "I have a sister. Her name is...",
+        "translation": "Tengo una hermana. Se llama..."
+      },
+      {
+        "speaker": "Partner",
+        "line": "How old is she?",
+        "translation": "¿Cuántos años tiene?"
+      },
+      {
+        "speaker": "You",
+        "line": "She is ... years old.",
+        "translation": "Tiene ... años."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Say out loud two sentences about a family member (name and age or one detail)."
+      },
+      {
+        "type": "practice",
+        "prompt": "Ask a partner \"Do you have a sister or brother?\" and listen to their answer."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-home-and-neighborhood-writing",
     "level": "A2",
     "skill": "writing",
@@ -15930,45 +15879,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words describing your ideal home and neighborhood, using there is/there are and at least two prepositions of place."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-family-and-friends-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "family-and-friends",
-    "title": "Write About Your Family",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 33,
-    "estimatedMinutes": 12,
-    "description": "Write a short paragraph describing your family.",
-    "intro": "Write a short paragraph describing your family.",
-    "mission": "Write 3-4 sentences describing your family: who is in it and one detail about each person.",
-    "grammar": "",
-    "phrases": [
-      "This is my...",
-      "I have a...",
-      "...'s name is...",
-      "He/She is ... years old."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "This is my family. I have one sister. My sister's name is Sofia. She is sixteen years old.",
-        "translation": "Esta es mi familia. Tengo una hermana. Mi hermana se llama Sofia. Tiene dieciséis años."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write 3-4 sentences describing your family members and one detail about each."
       }
     ]
   },
@@ -16192,6 +16102,45 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-family-and-friends-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "family-and-friends",
+    "title": "Write About Your Family",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 33,
+    "estimatedMinutes": 12,
+    "description": "Write a short paragraph describing your family.",
+    "intro": "Write a short paragraph describing your family.",
+    "mission": "Write 3-4 sentences describing your family: who is in it and one detail about each person.",
+    "grammar": "",
+    "phrases": [
+      "This is my...",
+      "I have a...",
+      "...'s name is...",
+      "He/She is ... years old."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "This is my family. I have one sister. My sister's name is Sofia. She is sixteen years old.",
+        "translation": "Esta es mi familia. Tengo una hermana. Mi hermana se llama Sofia. Tiene dieciséis años."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write 3-4 sentences describing your family members and one detail about each."
       }
     ]
   },
@@ -16603,323 +16552,6 @@
           "There are",
           "Is there",
           "Are there"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-family-and-friends-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "family-and-friends",
-    "title": "Possessive 's and Plural Nouns",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 34,
-    "estimatedMinutes": 8,
-    "description": "Learn how to show who something belongs to and how to make plurals.",
-    "intro": "Learn how to show who something belongs to and how to make plurals.",
-    "mission": "",
-    "grammar": "Goal: show who something belongs to with 's, and make nouns plural correctly.\n\nRule: add 's to a name or person to show possession (the owner comes first). To make most nouns plural, add -s or -es; some nouns change completely (irregular plurals).\n\nPattern: Owner + 's + noun (Ana's brother). Noun + -s / -es for regular plurals (friend → friends, box → boxes). Irregular: child → children, man → men, woman → women.\n\nExamples:\n1. Ana's brother is nine.\n2. My sister's name is Sofia.\n3. This is my teacher's book.\n4. One brother, two brothers.\n5. One friend, three friends.\n6. One child, two children.\n7. My parents' house is big.\n8. The boy's bag is red.\n\nAffirmative use: possessive 's always attaches to the owner, not the thing owned: \"my sister's name\" (NOT \"my sister name's\").\n\nPlural nouns don't have a negative form, but remember: after a number greater than one, the noun must be plural: \"I have two brothers\" (not \"two brother\").\n\nQuestions: \"Whose book is this?\" - \"It is Ana's.\" / \"How many brothers do you have?\" - \"I have two brothers.\"\n\nContractions: 's after a singular owner (Ana's) is the same mark used for \"is\" (she's), but the meaning is different - context tells you which one it is. For plural owners ending in -s, just add an apostrophe: my parents' house.\n\nCommon mistakes: ✗ \"Ana brother\" → ✓ \"Ana's brother\" (don't forget the 's). ✗ \"two childs\" → ✓ \"two children\" (irregular plural). ✗ \"friendes\" → ✓ \"friends\" (only add -s, not -es, unless the word ends in s/sh/ch/x).\n\nCompare: 's shows possession (Ana's book = the book that belongs to Ana); plain -s on a noun just shows there is more than one (two books = quantity, no owner).\n\nMini practice: complete: \"This is my (sister) ___ book.\" → sister's. \"I have three (friend) ___.\" → friends. \"Look at the (child) ___ over there.\" → children.\n\nSummary: use 's after the owner's name to show possession; add -s/-es to most nouns for plurals; memorize irregular plurals like children, men and women.",
-    "phrases": [
-      "Ana's brother",
-      "my sister's name",
-      "two brothers",
-      "three friends"
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-family-and-friends-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "This is ___ bag. (belongs to Ana)",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ana"
-              },
-              {
-                "id": "o2",
-                "text": "Ana's"
-              },
-              {
-                "id": "o3",
-                "text": "Anas"
-              },
-              {
-                "id": "o4",
-                "text": "Ana is"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What is the plural of \"friend\"?",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "friendes"
-              },
-              {
-                "id": "o2",
-                "text": "friend"
-              },
-              {
-                "id": "o3",
-                "text": "friends"
-              },
-              {
-                "id": "o4",
-                "text": "friendies"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "What is the plural of \"child\"?",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "childs"
-              },
-              {
-                "id": "o2",
-                "text": "childes"
-              },
-              {
-                "id": "o3",
-                "text": "child"
-              },
-              {
-                "id": "o4",
-                "text": "children"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Choose the correct sentence.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "This is my sister brother."
-              },
-              {
-                "id": "o2",
-                "text": "This is my sisters brother."
-              },
-              {
-                "id": "o3",
-                "text": "This is my sister's brother."
-              },
-              {
-                "id": "o4",
-                "text": "This my sister's is brother."
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "I have two ___.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "brother"
-              },
-              {
-                "id": "o2",
-                "text": "brother's"
-              },
-              {
-                "id": "o3",
-                "text": "brothers"
-              },
-              {
-                "id": "o4",
-                "text": "brotheres"
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"I have three friendes.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "It should be \"friend\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"friends\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"friend's\""
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "What is the plural of \"woman\"?",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "womans"
-              },
-              {
-                "id": "o2",
-                "text": "women"
-              },
-              {
-                "id": "o3",
-                "text": "womens"
-              },
-              {
-                "id": "o4",
-                "text": "woman"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "A: \"Whose book is this?\" B: \"It is ___.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ana"
-              },
-              {
-                "id": "o2",
-                "text": "Ana book"
-              },
-              {
-                "id": "o3",
-                "text": "Ana's"
-              },
-              {
-                "id": "o4",
-                "text": "Anas"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "Choose the sentence with the same meaning as \"The book that belongs to my teacher.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "My teacher's book."
-              },
-              {
-                "id": "o2",
-                "text": "My teachers book."
-              },
-              {
-                "id": "o3",
-                "text": "My teacher book."
-              },
-              {
-                "id": "o4",
-                "text": "The my teacher book."
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "My ___ house is near the school. (belongs to my parents, plural)",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "parent's"
-              },
-              {
-                "id": "o2",
-                "text": "parents's"
-              },
-              {
-                "id": "o3",
-                "text": "parents'"
-              },
-              {
-                "id": "o4",
-                "text": "parents"
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "How do you say the name belonging to Ana's mother?",
-        "options": [
-          "Ana mother name",
-          "Ana's mother's name",
-          "Ana is mother name",
-          "Mother's Ana name"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What is the plural of \"friend\"?",
-        "options": [
-          "friend",
-          "friends",
-          "friendes",
-          "friendies"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What is the plural of \"child\"?",
-        "options": [
-          "childs",
-          "childes",
-          "children",
-          "child"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the correct sentence.",
-        "options": [
-          "This is my sister brother.",
-          "This is my sister's brother.",
-          "This is my sisters brother.",
-          "This my sister's is brother."
         ]
       }
     ]
@@ -18233,6 +17865,323 @@
     ]
   },
   {
+    "slug": "english-a1-family-and-friends-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "family-and-friends",
+    "title": "Possessive 's and Plural Nouns",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 34,
+    "estimatedMinutes": 8,
+    "description": "Learn how to show who something belongs to and how to make plurals.",
+    "intro": "Learn how to show who something belongs to and how to make plurals.",
+    "mission": "",
+    "grammar": "Goal: show who something belongs to with 's, and make nouns plural correctly.\n\nRule: add 's to a name or person to show possession (the owner comes first). To make most nouns plural, add -s or -es; some nouns change completely (irregular plurals).\n\nPattern: Owner + 's + noun (Ana's brother). Noun + -s / -es for regular plurals (friend → friends, box → boxes). Irregular: child → children, man → men, woman → women.\n\nExamples:\n1. Ana's brother is nine.\n2. My sister's name is Sofia.\n3. This is my teacher's book.\n4. One brother, two brothers.\n5. One friend, three friends.\n6. One child, two children.\n7. My parents' house is big.\n8. The boy's bag is red.\n\nAffirmative use: possessive 's always attaches to the owner, not the thing owned: \"my sister's name\" (NOT \"my sister name's\").\n\nPlural nouns don't have a negative form, but remember: after a number greater than one, the noun must be plural: \"I have two brothers\" (not \"two brother\").\n\nQuestions: \"Whose book is this?\" - \"It is Ana's.\" / \"How many brothers do you have?\" - \"I have two brothers.\"\n\nContractions: 's after a singular owner (Ana's) is the same mark used for \"is\" (she's), but the meaning is different - context tells you which one it is. For plural owners ending in -s, just add an apostrophe: my parents' house.\n\nCommon mistakes: ✗ \"Ana brother\" → ✓ \"Ana's brother\" (don't forget the 's). ✗ \"two childs\" → ✓ \"two children\" (irregular plural). ✗ \"friendes\" → ✓ \"friends\" (only add -s, not -es, unless the word ends in s/sh/ch/x).\n\nCompare: 's shows possession (Ana's book = the book that belongs to Ana); plain -s on a noun just shows there is more than one (two books = quantity, no owner).\n\nMini practice: complete: \"This is my (sister) ___ book.\" → sister's. \"I have three (friend) ___.\" → friends. \"Look at the (child) ___ over there.\" → children.\n\nSummary: use 's after the owner's name to show possession; add -s/-es to most nouns for plurals; memorize irregular plurals like children, men and women.",
+    "phrases": [
+      "Ana's brother",
+      "my sister's name",
+      "two brothers",
+      "three friends"
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-family-and-friends-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "This is ___ bag. (belongs to Ana)",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ana"
+              },
+              {
+                "id": "o2",
+                "text": "Ana's"
+              },
+              {
+                "id": "o3",
+                "text": "Anas"
+              },
+              {
+                "id": "o4",
+                "text": "Ana is"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What is the plural of \"friend\"?",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "friendes"
+              },
+              {
+                "id": "o2",
+                "text": "friend"
+              },
+              {
+                "id": "o3",
+                "text": "friends"
+              },
+              {
+                "id": "o4",
+                "text": "friendies"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "What is the plural of \"child\"?",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "childs"
+              },
+              {
+                "id": "o2",
+                "text": "childes"
+              },
+              {
+                "id": "o3",
+                "text": "child"
+              },
+              {
+                "id": "o4",
+                "text": "children"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Choose the correct sentence.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "This is my sister brother."
+              },
+              {
+                "id": "o2",
+                "text": "This is my sisters brother."
+              },
+              {
+                "id": "o3",
+                "text": "This is my sister's brother."
+              },
+              {
+                "id": "o4",
+                "text": "This my sister's is brother."
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "I have two ___.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "brother"
+              },
+              {
+                "id": "o2",
+                "text": "brother's"
+              },
+              {
+                "id": "o3",
+                "text": "brothers"
+              },
+              {
+                "id": "o4",
+                "text": "brotheres"
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"I have three friendes.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "It should be \"friend\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"friends\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"friend's\""
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "What is the plural of \"woman\"?",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "womans"
+              },
+              {
+                "id": "o2",
+                "text": "women"
+              },
+              {
+                "id": "o3",
+                "text": "womens"
+              },
+              {
+                "id": "o4",
+                "text": "woman"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "A: \"Whose book is this?\" B: \"It is ___.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ana"
+              },
+              {
+                "id": "o2",
+                "text": "Ana book"
+              },
+              {
+                "id": "o3",
+                "text": "Ana's"
+              },
+              {
+                "id": "o4",
+                "text": "Anas"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "Choose the sentence with the same meaning as \"The book that belongs to my teacher.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "My teacher's book."
+              },
+              {
+                "id": "o2",
+                "text": "My teachers book."
+              },
+              {
+                "id": "o3",
+                "text": "My teacher book."
+              },
+              {
+                "id": "o4",
+                "text": "The my teacher book."
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "My ___ house is near the school. (belongs to my parents, plural)",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "parent's"
+              },
+              {
+                "id": "o2",
+                "text": "parents's"
+              },
+              {
+                "id": "o3",
+                "text": "parents'"
+              },
+              {
+                "id": "o4",
+                "text": "parents"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "How do you say the name belonging to Ana's mother?",
+        "options": [
+          "Ana mother name",
+          "Ana's mother's name",
+          "Ana is mother name",
+          "Mother's Ana name"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the plural of \"friend\"?",
+        "options": [
+          "friend",
+          "friends",
+          "friendes",
+          "friendies"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the plural of \"child\"?",
+        "options": [
+          "childs",
+          "childes",
+          "children",
+          "child"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "This is my sister brother.",
+          "This is my sister's brother.",
+          "This is my sisters brother.",
+          "This my sister's is brother."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-home-and-neighborhood-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -18513,101 +18462,6 @@
           "ground floor",
           "balcony",
           "wardrobe"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-family-and-friends-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "family-and-friends",
-    "title": "Family Members",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 35,
-    "estimatedMinutes": 6,
-    "description": "Words for the people in your family.",
-    "intro": "Words for the people in your family.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Mother",
-        "translation": "Madre",
-        "example": "My mother's name is Carmen."
-      },
-      {
-        "word": "Father",
-        "translation": "Padre",
-        "example": "My father works at a school."
-      },
-      {
-        "word": "Sister",
-        "translation": "Hermana",
-        "example": "My sister is sixteen years old."
-      },
-      {
-        "word": "Brother",
-        "translation": "Hermano",
-        "example": "My brother is nine."
-      },
-      {
-        "word": "Grandmother",
-        "translation": "Abuela",
-        "example": "My grandmother is very kind."
-      },
-      {
-        "word": "Grandfather",
-        "translation": "Abuelo",
-        "example": "My grandfather tells great stories."
-      },
-      {
-        "word": "Cousin",
-        "translation": "Primo/a",
-        "example": "My cousin lives in Santiago."
-      },
-      {
-        "word": "Family",
-        "translation": "Familia",
-        "example": "We are a happy family."
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Brother\" mean?",
-        "options": [
-          "Hermana",
-          "Hermano",
-          "Padre",
-          "Primo"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Grandmother\" mean?",
-        "options": [
-          "Abuelo",
-          "Madre",
-          "Abuela",
-          "Prima"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Cousin\" mean?",
-        "options": [
-          "Primo/a",
-          "Hermano",
-          "Padre",
-          "Familia"
         ]
       }
     ]
@@ -19869,6 +19723,101 @@
     ]
   },
   {
+    "slug": "english-a1-family-and-friends-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "family-and-friends",
+    "title": "Family Members",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 35,
+    "estimatedMinutes": 6,
+    "description": "Words for the people in your family.",
+    "intro": "Words for the people in your family.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "Mother",
+        "translation": "Madre",
+        "example": "My mother's name is Carmen."
+      },
+      {
+        "word": "Father",
+        "translation": "Padre",
+        "example": "My father works at a school."
+      },
+      {
+        "word": "Sister",
+        "translation": "Hermana",
+        "example": "My sister is sixteen years old."
+      },
+      {
+        "word": "Brother",
+        "translation": "Hermano",
+        "example": "My brother is nine."
+      },
+      {
+        "word": "Grandmother",
+        "translation": "Abuela",
+        "example": "My grandmother is very kind."
+      },
+      {
+        "word": "Grandfather",
+        "translation": "Abuelo",
+        "example": "My grandfather tells great stories."
+      },
+      {
+        "word": "Cousin",
+        "translation": "Primo/a",
+        "example": "My cousin lives in Santiago."
+      },
+      {
+        "word": "Family",
+        "translation": "Familia",
+        "example": "We are a happy family."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Brother\" mean?",
+        "options": [
+          "Hermana",
+          "Hermano",
+          "Padre",
+          "Primo"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Grandmother\" mean?",
+        "options": [
+          "Abuelo",
+          "Madre",
+          "Abuela",
+          "Prima"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Cousin\" mean?",
+        "options": [
+          "Primo/a",
+          "Hermano",
+          "Padre",
+          "Familia"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-food-and-shopping-reading",
     "level": "A2",
     "skill": "reading",
@@ -19953,126 +19902,6 @@
           "To avoid a possible problem",
           "To be dangerous",
           "To finish quickly"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-school-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "my-school",
-    "title": "My Classroom",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 40,
-    "estimatedMinutes": 10,
-    "description": "Explore a classroom and its school subjects.",
-    "intro": "Explore a classroom and its school subjects.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "My Classroom",
-      "parts": [
-        "My classroom is big and bright. There is a whiteboard, a teacher's desk, and twenty student desks. There are books, pencils, and a big clock on the wall. The walls are yellow, and there are colorful posters everywhere.",
-        "My favorite subject is English, but I also like Math and Art. In English class, we learn new words and sing songs. In Art class, we draw and paint pictures. Math is difficult sometimes, but my teacher helps me.",
-        "There isn't a computer in my classroom, but there is a computer lab at school. We go there once a week to use computers. I like my school very much because my teachers are kind and my friends are fun."
-      ],
-      "questions": [
-        "What is on the wall of the classroom?",
-        "What is the writer's favorite subject?",
-        "Where is the computer?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "Students sit at their desks in the classroom.",
-          "The class studies English and sings songs.",
-          "The class studies Art and paints pictures.",
-          "The class visits the computer lab."
-        ]
-      },
-      "text": "My classroom is big and bright. There is a whiteboard, a teacher's desk, and twenty student desks. There are books, pencils, and a big clock on the wall. The walls are yellow, and there are colorful posters everywhere.\n\nMy favorite subject is English, but I also like Math and Art. In English class, we learn new words and sing songs. In Art class, we draw and paint pictures. Math is difficult sometimes, but my teacher helps me.\n\nThere isn't a computer in my classroom, but there is a computer lab at school. We go there once a week to use computers. I like my school very much because my teachers are kind and my friends are fun.\n\nA simple next step is to use one idea from the text during the day. The learner can ask a short question, answer with one complete sentence or describe something nearby. Then they can repeat the same language with a different person or detail. Reusing a familiar pattern is not boring: it is how a new phrase becomes available when it is needed."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What is on the wall?",
-        "options": [
-          "A window",
-          "A clock",
-          "A door",
-          "A map"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What is the favorite subject?",
-        "options": [
-          "Math",
-          "Art",
-          "English",
-          "Science"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Where is the computer?",
-        "options": [
-          "In the classroom",
-          "At home",
-          "In the computer lab",
-          "There is no computer"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What do they do in Art class?",
-        "options": [
-          "Sing songs",
-          "Draw and paint",
-          "Use computers",
-          "Read books"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The classroom walls are yellow.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: There is a computer in the classroom.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Math is always easy for the writer.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: The classroom is big and ___, with yellow walls.",
-        "options": [
-          "bright",
-          "dark",
-          "small",
-          "empty"
         ]
       }
     ]
@@ -20572,6 +20401,108 @@
     ]
   },
   {
+    "slug": "english-a1-my-school-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "my-school",
+    "title": "Malala at School",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 40,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "Malala at School",
+      "parts": [
+        "Malala Yousafzai was born in Pakistan in 1997. She lived in the Swat Valley, where she loved going to school and learning with her friends.",
+        "When extremists stopped girls from going to school, Malala spoke about her right to education. In 2012, she was seriously injured, but she survived and continued her campaign.",
+        "Malala moved to the United Kingdom and continued her studies. In 2014, she became the youngest person to receive the Nobel Peace Prize."
+      ],
+      "questions": [
+        "Where was Malala born?",
+        "Why did Malala speak publicly?",
+        "What award did she receive in 2014?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "Students sit at their desks in the classroom.",
+          "The class studies English and sings songs.",
+          "The class studies Art and paints pictures.",
+          "The class visits the computer lab."
+        ]
+      },
+      "text": "Malala Yousafzai was born in Pakistan in 1997. She lived in the Swat Valley, where she loved going to school and learning with her friends.\n\nWhen extremists stopped girls from going to school, Malala spoke about her right to education. In 2012, she was seriously injured, but she survived and continued her campaign.\n\nMalala moved to the United Kingdom and continued her studies. In 2014, she became the youngest person to receive the Nobel Peace Prize.",
+      "illustration": {
+        "alt": "Malala Yousafzai standing outside a school"
+      }
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Where was Malala born?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Malala Yousafzai was born in Pakistan in 1997. She lived in the Swat Valley, where she loved going to school and learning with her friends. When extremists stopped girls from going to school, Malala spoke about her right to education. In 2012, she was seriously injured, but she survived and continued her campaign. Malala moved to the United Kingdom and continued her studies. In 2014, she became the youngest person to receive the Nobel Peace Prize."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why did Malala speak publicly?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Malala Yousafzai was born in Pakistan in 1997. She lived in the Swat Valley, where she loved going to school and learning with her friends. When extremists stopped girls from going to school, Malala spoke about her right to education. In 2012, she was seriously injured, but she survived and continued her campaign. Malala moved to the United Kingdom and continued her studies. In 2014, she became the youngest person to receive the Nobel Peace Prize."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What award did she receive in 2014?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Malala Yousafzai was born in Pakistan in 1997. She lived in the Swat Valley, where she loved going to school and learning with her friends. When extremists stopped girls from going to school, Malala spoke about her right to education. In 2012, she was seriously injured, but she survived and continued her campaign. Malala moved to the United Kingdom and continued her studies. In 2014, she became the youngest person to receive the Nobel Peace Prize."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Malala Yousafzai was born in Pakistan in 1997. She lived in the Swat Valley, where she loved going to school and learning with her friends. When extremists stopped girls from going to school, Malala spoke about her right to education. In 2012, she was seriously injured, but she survived and continued her campaign. Malala moved to the United Kingdom and continued her studies. In 2014, she became the youngest person to receive the Nobel Peace Prize."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Malala Yousafzai was born in Pakistan in 1997. She lived in the Swat Valley, where she loved going to school and learning with her friends. When extremists stopped girls from going to school, Malala spoke about her right to education. In 2012, she was seriously injured, but she survived and continued her campaign. Malala moved to the United Kingdom and continued her studies. In 2014, she became the youngest person to receive the Nobel Peace Prize."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-food-and-shopping-listening",
     "level": "A2",
     "skill": "listening",
@@ -20834,282 +20765,6 @@
           "They check the kitchen and discover that they have chicken but not enough vegetables.",
           "At the supermarket, they compare prices and look for fresh food.",
           "When they return home, they prepare the meal together and are pleased with the result."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-school-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "my-school",
-    "title": "My First School Day",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 41,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to Sofia and Marco talking about what is in their school bags before class.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "Do you have a...?",
-      "Can I borrow...?",
-      "Here you are.",
-      "Is there a... in your bag?"
-    ],
-    "vocabulary": [
-      {
-        "word": "Today",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "first",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "school",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "classroom",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "large",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "bright",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "Today is my first day at a new school. My classroom is large and bright. There are twenty desks, a whiteboard, and a computer. My teacher’s name is Mrs. Brown. She is kind and friendly. I sit next to a student named Mia. In my school bag, I have two notebooks, three pencils, a ruler, and an English book. Our first class is English. After English, we have math and science. At lunchtime, I eat with Mia. I feel happy because my new school is interesting.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "My First School Day",
-      "mainTranscript": "Today is my first day at a new school. My classroom is large and bright. There are twenty desks, a whiteboard, and a computer. My teacher’s name is Mrs. Brown. She is kind and friendly. I sit next to a student named Mia. In my school bag, I have two notebooks, three pencils, a ruler, and an English book. Our first class is English. After English, we have math and science. At lunchtime, I eat with Mia. I feel happy because my new school is interesting.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Today is my first day at a new school."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "My classroom is large and bright."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "There are twenty desks, a whiteboard, and a computer."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "My teacher’s name is Mrs. Brown."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "She is kind and friendly."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "I sit next to a student named Mia."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "In my school bag, I have two notebooks, three pencils, a ruler, and an English book."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Our first class is English."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "After English, we have math and science."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "At lunchtime, I eat with Mia."
-        },
-        {
-          "id": "segment-11",
-          "order": 11,
-          "text": "I feel happy because my new school is interesting."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "Today",
-          "first",
-          "school",
-          "classroom",
-          "large",
-          "bright"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-my-school-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Today is my first day at a new school."
-              },
-              {
-                "id": "o2",
-                "text": "I feel happy because my new school is interesting."
-              },
-              {
-                "id": "o3",
-                "text": "At lunchtime, I eat with Mia."
-              },
-              {
-                "id": "o4",
-                "text": "After English, we have math and science."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I feel happy because my new school is interesting."
-              },
-              {
-                "id": "o2",
-                "text": "At lunchtime, I eat with Mia."
-              },
-              {
-                "id": "o3",
-                "text": "After English, we have math and science."
-              },
-              {
-                "id": "o4",
-                "text": "My teacher’s name is Mrs. Brown."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "My classroom is large and bright."
-              },
-              {
-                "id": "o2",
-                "text": "There are twenty desks, a whiteboard, and a computer."
-              },
-              {
-                "id": "o3",
-                "text": "In my school bag, I have two notebooks, three pencils, a ruler, and an English book."
-              },
-              {
-                "id": "o4",
-                "text": "Today is my first day at a new school."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There are twenty desks, a whiteboard, and a computer."
-              },
-              {
-                "id": "o2",
-                "text": "I feel happy because my new school is interesting."
-              },
-              {
-                "id": "o3",
-                "text": "Today is my first day at a new school."
-              },
-              {
-                "id": "o4",
-                "text": "My classroom is large and bright."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which detail opens the story?",
-        "options": [
-          "Today is my first day at a new school.",
-          "I feel happy because my new school is interesting.",
-          "At lunchtime, I eat with Mia.",
-          "After English, we have math and science."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What happens next in the story?",
-        "options": [
-          "I feel happy because my new school is interesting.",
-          "At lunchtime, I eat with Mia.",
-          "After English, we have math and science.",
-          "My teacher’s name is Mrs. Brown."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which event happens later in the story?",
-        "options": [
-          "My classroom is large and bright.",
-          "There are twenty desks, a whiteboard, and a computer.",
-          "In my school bag, I have two notebooks, three pencils, a ruler, and an English book.",
-          "Today is my first day at a new school."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How does the story end?",
-        "options": [
-          "There are twenty desks, a whiteboard, and a computer.",
-          "I feel happy because my new school is interesting.",
-          "Today is my first day at a new school.",
-          "My classroom is large and bright."
         ]
       }
     ]
@@ -21959,6 +21614,282 @@
     ]
   },
   {
+    "slug": "english-a1-my-school-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "my-school",
+    "title": "My First School Day",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 41,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to Sofia and Marco talking about what is in their school bags before class.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "Do you have a...?",
+      "Can I borrow...?",
+      "Here you are.",
+      "Is there a... in your bag?"
+    ],
+    "vocabulary": [
+      {
+        "word": "Today",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "first",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "school",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "classroom",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "large",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "bright",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "Today is my first day at a new school. My classroom is large and bright. There are twenty desks, a whiteboard, and a computer. My teacher’s name is Mrs. Brown. She is kind and friendly. I sit next to a student named Mia. In my school bag, I have two notebooks, three pencils, a ruler, and an English book. Our first class is English. After English, we have math and science. At lunchtime, I eat with Mia. I feel happy because my new school is interesting.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "My First School Day",
+      "mainTranscript": "Today is my first day at a new school. My classroom is large and bright. There are twenty desks, a whiteboard, and a computer. My teacher’s name is Mrs. Brown. She is kind and friendly. I sit next to a student named Mia. In my school bag, I have two notebooks, three pencils, a ruler, and an English book. Our first class is English. After English, we have math and science. At lunchtime, I eat with Mia. I feel happy because my new school is interesting.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Today is my first day at a new school."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "My classroom is large and bright."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "There are twenty desks, a whiteboard, and a computer."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "My teacher’s name is Mrs. Brown."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "She is kind and friendly."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "I sit next to a student named Mia."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "In my school bag, I have two notebooks, three pencils, a ruler, and an English book."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Our first class is English."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "After English, we have math and science."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "At lunchtime, I eat with Mia."
+        },
+        {
+          "id": "segment-11",
+          "order": 11,
+          "text": "I feel happy because my new school is interesting."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "Today",
+          "first",
+          "school",
+          "classroom",
+          "large",
+          "bright"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-my-school-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Today is my first day at a new school."
+              },
+              {
+                "id": "o2",
+                "text": "I feel happy because my new school is interesting."
+              },
+              {
+                "id": "o3",
+                "text": "At lunchtime, I eat with Mia."
+              },
+              {
+                "id": "o4",
+                "text": "After English, we have math and science."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I feel happy because my new school is interesting."
+              },
+              {
+                "id": "o2",
+                "text": "At lunchtime, I eat with Mia."
+              },
+              {
+                "id": "o3",
+                "text": "After English, we have math and science."
+              },
+              {
+                "id": "o4",
+                "text": "My teacher’s name is Mrs. Brown."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "My classroom is large and bright."
+              },
+              {
+                "id": "o2",
+                "text": "There are twenty desks, a whiteboard, and a computer."
+              },
+              {
+                "id": "o3",
+                "text": "In my school bag, I have two notebooks, three pencils, a ruler, and an English book."
+              },
+              {
+                "id": "o4",
+                "text": "Today is my first day at a new school."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There are twenty desks, a whiteboard, and a computer."
+              },
+              {
+                "id": "o2",
+                "text": "I feel happy because my new school is interesting."
+              },
+              {
+                "id": "o3",
+                "text": "Today is my first day at a new school."
+              },
+              {
+                "id": "o4",
+                "text": "My classroom is large and bright."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "Today is my first day at a new school.",
+          "I feel happy because my new school is interesting.",
+          "At lunchtime, I eat with Mia.",
+          "After English, we have math and science."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "I feel happy because my new school is interesting.",
+          "At lunchtime, I eat with Mia.",
+          "After English, we have math and science.",
+          "My teacher’s name is Mrs. Brown."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "My classroom is large and bright.",
+          "There are twenty desks, a whiteboard, and a computer.",
+          "In my school bag, I have two notebooks, three pencils, a ruler, and an English book.",
+          "Today is my first day at a new school."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "There are twenty desks, a whiteboard, and a computer.",
+          "I feel happy because my new school is interesting.",
+          "Today is my first day at a new school.",
+          "My classroom is large and bright."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-food-and-shopping-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -22017,59 +21948,6 @@
       {
         "type": "practice",
         "prompt": "Practice the shopping habits dialogue with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-school-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "my-school",
-    "title": "What's in Your Bag?",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 42,
-    "estimatedMinutes": 8,
-    "description": "Practice asking and answering about school objects.",
-    "intro": "Practice asking and answering about school objects.",
-    "mission": "Ask a partner what is in their school bag and answer about your own bag.",
-    "grammar": "",
-    "phrases": [
-      "Do you have a...?",
-      "There is a... / There are...",
-      "Can I borrow...?",
-      "My favorite subject is..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "What is in your bag?",
-        "translation": "¿Qué hay en tu mochila?"
-      },
-      {
-        "speaker": "Partner",
-        "line": "There is a notebook and two pens.",
-        "translation": "Hay un cuaderno y dos bolígrafos."
-      },
-      {
-        "speaker": "You",
-        "line": "What is your favorite subject?",
-        "translation": "¿Cuál es tu materia favorita?"
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Say out loud three school objects that are in your bag."
-      },
-      {
-        "type": "practice",
-        "prompt": "Ask a partner \"What is your favorite subject?\" and tell them yours."
       }
     ]
   },
@@ -22359,6 +22237,59 @@
     ]
   },
   {
+    "slug": "english-a1-my-school-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "my-school",
+    "title": "What's in Your Bag?",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 42,
+    "estimatedMinutes": 8,
+    "description": "Practice asking and answering about school objects.",
+    "intro": "Practice asking and answering about school objects.",
+    "mission": "Ask a partner what is in their school bag and answer about your own bag.",
+    "grammar": "",
+    "phrases": [
+      "Do you have a...?",
+      "There is a... / There are...",
+      "Can I borrow...?",
+      "My favorite subject is..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "What is in your bag?",
+        "translation": "¿Qué hay en tu mochila?"
+      },
+      {
+        "speaker": "Partner",
+        "line": "There is a notebook and two pens.",
+        "translation": "Hay un cuaderno y dos bolígrafos."
+      },
+      {
+        "speaker": "You",
+        "line": "What is your favorite subject?",
+        "translation": "¿Cuál es tu materia favorita?"
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Say out loud three school objects that are in your bag."
+      },
+      {
+        "type": "practice",
+        "prompt": "Ask a partner \"What is your favorite subject?\" and tell them yours."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-food-and-shopping-writing",
     "level": "A2",
     "skill": "writing",
@@ -22394,45 +22325,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words about a meal you cooked or would like to cook for someone, using some/a bit of/a lot of/much/many."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-school-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "my-school",
-    "title": "Write About Your Classroom",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 43,
-    "estimatedMinutes": 12,
-    "description": "Write sentences describing your classroom and favorite subject.",
-    "intro": "Write sentences describing your classroom and favorite subject.",
-    "mission": "Write 3-4 sentences describing your classroom (what is in it) and your favorite subject.",
-    "grammar": "",
-    "phrases": [
-      "There is a...",
-      "There are...",
-      "My favorite subject is...",
-      "I like..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "There is a whiteboard and there are twenty desks in my classroom. My favorite subject is English.",
-        "translation": "Hay una pizarra y hay veinte pupitres en mi salón. Mi materia favorita es inglés."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write 3-4 sentences about your classroom and your favorite subject, using \"There is/There are\"."
       }
     ]
   },
@@ -22656,6 +22548,45 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-my-school-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "my-school",
+    "title": "Write About Your Classroom",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 43,
+    "estimatedMinutes": 12,
+    "description": "Write sentences describing your classroom and favorite subject.",
+    "intro": "Write sentences describing your classroom and favorite subject.",
+    "mission": "Write 3-4 sentences describing your classroom (what is in it) and your favorite subject.",
+    "grammar": "",
+    "phrases": [
+      "There is a...",
+      "There are...",
+      "My favorite subject is...",
+      "I like..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "There is a whiteboard and there are twenty desks in my classroom. My favorite subject is English.",
+        "translation": "Hay una pizarra y hay veinte pupitres en mi salón. Mi materia favorita es inglés."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write 3-4 sentences about your classroom and your favorite subject, using \"There is/There are\"."
       }
     ]
   },
@@ -23067,323 +22998,6 @@
           "How much",
           "How",
           "What"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-school-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "my-school",
-    "title": "There Is / There Are + Articles",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 44,
-    "estimatedMinutes": 8,
-    "description": "Learn to say what exists using there is / there are, and a / an / the.",
-    "intro": "Learn to say what exists using there is / there are, and a / an / the.",
-    "mission": "",
-    "grammar": "Goal: say what exists in a place with \"there is/are\", and choose the right article (a/an/the).\n\nRule: \"there is\" introduces one thing (singular); \"there are\" introduces more than one (plural). \"A/an\" introduce something new or not specific; \"the\" points to something both speakers already know.\n\nPattern: There is + a/an + singular noun. There are + plural noun. A + consonant sound. An + vowel sound. The + noun already known.\n\nExamples:\n1. There is a clock on the wall.\n2. There are twenty desks.\n3. There is an eraser in my bag.\n4. There are some books on the desk.\n5. I have a pencil.\n6. She has an orange notebook.\n7. The whiteboard is white.\n8. There isn't a computer in this room.\n\nAffirmative: There is/are + noun. Example: \"There is a map on the wall.\"\n\nNegative: There isn't / there aren't + noun. Example: \"There isn't a window here.\" \"There aren't any chairs.\"\n\nQuestions: Is there / Are there + noun...? Example: \"Is there a library?\" \"Are there computers in the lab?\" Short answers: \"Yes, there is.\" / \"No, there aren't.\"\n\nContractions: there's = there is, there isn't = there is not, there aren't = there are not.\n\nCommon mistakes: ✗ \"There is twenty desks\" → ✓ \"There are twenty desks\" (plural noun needs \"are\"). ✗ \"There are a pencil\" → ✓ \"There is a pencil\". ✗ \"I have a eraser\" → ✓ \"I have an eraser\" (vowel sound needs \"an\").\n\nCompare: \"there is/are\" says something exists; \"it is\" describes something already mentioned. \"A/an\" = one, not specific yet; \"the\" = the specific one we both know.\n\nMini practice: complete with is/are, a/an/the. \"___ ___ orange on the desk.\" → There is an orange on the desk. \"___ ___ many students in the class.\" → There are many students in the class.\n\nSummary: use \"there is\" + singular, \"there are\" + plural; use \"a\" before consonant sounds, \"an\" before vowel sounds, and \"the\" for something specific both people know.",
-    "phrases": [
-      "There is a...",
-      "There are...",
-      "a pencil / an eraser",
-      "the classroom"
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-my-school-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "___ a computer lab at school.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is"
-              },
-              {
-                "id": "o2",
-                "text": "There are"
-              },
-              {
-                "id": "o3",
-                "text": "Is there"
-              },
-              {
-                "id": "o4",
-                "text": "It is"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "___ twenty students in my class.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "It is"
-              },
-              {
-                "id": "o2",
-                "text": "There are"
-              },
-              {
-                "id": "o3",
-                "text": "There is"
-              },
-              {
-                "id": "o4",
-                "text": "Is there"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "I have ___ eraser in my bag.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "a"
-              },
-              {
-                "id": "o2",
-                "text": "an"
-              },
-              {
-                "id": "o3",
-                "text": "the"
-              },
-              {
-                "id": "o4",
-                "text": "some"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "I have ___ pencil.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "a"
-              },
-              {
-                "id": "o2",
-                "text": "an"
-              },
-              {
-                "id": "o3",
-                "text": "are"
-              },
-              {
-                "id": "o4",
-                "text": "is"
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"There is twenty desks.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "It should be \"There are twenty desks\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"There is a desks\""
-              },
-              {
-                "id": "o4",
-                "text": "\"twenty\" should be \"twentieth\""
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Choose the correct negative sentence.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There don't a window here."
-              },
-              {
-                "id": "o2",
-                "text": "There isn't a window here."
-              },
-              {
-                "id": "o3",
-                "text": "There is not a windows here."
-              },
-              {
-                "id": "o4",
-                "text": "There no is a window here."
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "Which question is correct?",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is a library?"
-              },
-              {
-                "id": "o2",
-                "text": "Is a library there?"
-              },
-              {
-                "id": "o3",
-                "text": "Is there a library?"
-              },
-              {
-                "id": "o4",
-                "text": "There a library is?"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "A: \"Are there computers in the lab?\" B: \"Yes, ___.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "there are"
-              },
-              {
-                "id": "o2",
-                "text": "there is"
-              },
-              {
-                "id": "o3",
-                "text": "they are"
-              },
-              {
-                "id": "o4",
-                "text": "it is"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "Choose the sentence that means the same as \"A map exists on the wall.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is a map on the wall."
-              },
-              {
-                "id": "o2",
-                "text": "It is a map on the wall."
-              },
-              {
-                "id": "o3",
-                "text": "A map is there on the wall."
-              },
-              {
-                "id": "o4",
-                "text": "There map is on the wall."
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "I already told you about the whiteboard, so now I say: \"___ whiteboard is white.\"",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "A"
-              },
-              {
-                "id": "o2",
-                "text": "An"
-              },
-              {
-                "id": "o3",
-                "text": "The"
-              },
-              {
-                "id": "o4",
-                "text": "There"
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "___ a computer lab at school.",
-        "options": [
-          "There is",
-          "There are",
-          "Is there",
-          "It is"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ twenty students in my class.",
-        "options": [
-          "There is",
-          "There are",
-          "Is there",
-          "It are"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "I have ___ eraser in my bag.",
-        "options": [
-          "a",
-          "an",
-          "the",
-          "some"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "I have ___ pencil.",
-        "options": [
-          "a",
-          "an",
-          "are",
-          "is"
         ]
       }
     ]
@@ -24697,6 +24311,323 @@
     ]
   },
   {
+    "slug": "english-a1-my-school-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "my-school",
+    "title": "There Is / There Are + Articles",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 44,
+    "estimatedMinutes": 8,
+    "description": "Learn to say what exists using there is / there are, and a / an / the.",
+    "intro": "Learn to say what exists using there is / there are, and a / an / the.",
+    "mission": "",
+    "grammar": "Goal: say what exists in a place with \"there is/are\", and choose the right article (a/an/the).\n\nRule: \"there is\" introduces one thing (singular); \"there are\" introduces more than one (plural). \"A/an\" introduce something new or not specific; \"the\" points to something both speakers already know.\n\nPattern: There is + a/an + singular noun. There are + plural noun. A + consonant sound. An + vowel sound. The + noun already known.\n\nExamples:\n1. There is a clock on the wall.\n2. There are twenty desks.\n3. There is an eraser in my bag.\n4. There are some books on the desk.\n5. I have a pencil.\n6. She has an orange notebook.\n7. The whiteboard is white.\n8. There isn't a computer in this room.\n\nAffirmative: There is/are + noun. Example: \"There is a map on the wall.\"\n\nNegative: There isn't / there aren't + noun. Example: \"There isn't a window here.\" \"There aren't any chairs.\"\n\nQuestions: Is there / Are there + noun...? Example: \"Is there a library?\" \"Are there computers in the lab?\" Short answers: \"Yes, there is.\" / \"No, there aren't.\"\n\nContractions: there's = there is, there isn't = there is not, there aren't = there are not.\n\nCommon mistakes: ✗ \"There is twenty desks\" → ✓ \"There are twenty desks\" (plural noun needs \"are\"). ✗ \"There are a pencil\" → ✓ \"There is a pencil\". ✗ \"I have a eraser\" → ✓ \"I have an eraser\" (vowel sound needs \"an\").\n\nCompare: \"there is/are\" says something exists; \"it is\" describes something already mentioned. \"A/an\" = one, not specific yet; \"the\" = the specific one we both know.\n\nMini practice: complete with is/are, a/an/the. \"___ ___ orange on the desk.\" → There is an orange on the desk. \"___ ___ many students in the class.\" → There are many students in the class.\n\nSummary: use \"there is\" + singular, \"there are\" + plural; use \"a\" before consonant sounds, \"an\" before vowel sounds, and \"the\" for something specific both people know.",
+    "phrases": [
+      "There is a...",
+      "There are...",
+      "a pencil / an eraser",
+      "the classroom"
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-my-school-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "___ a computer lab at school.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is"
+              },
+              {
+                "id": "o2",
+                "text": "There are"
+              },
+              {
+                "id": "o3",
+                "text": "Is there"
+              },
+              {
+                "id": "o4",
+                "text": "It is"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "___ twenty students in my class.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "It is"
+              },
+              {
+                "id": "o2",
+                "text": "There are"
+              },
+              {
+                "id": "o3",
+                "text": "There is"
+              },
+              {
+                "id": "o4",
+                "text": "Is there"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "I have ___ eraser in my bag.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "a"
+              },
+              {
+                "id": "o2",
+                "text": "an"
+              },
+              {
+                "id": "o3",
+                "text": "the"
+              },
+              {
+                "id": "o4",
+                "text": "some"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "I have ___ pencil.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "a"
+              },
+              {
+                "id": "o2",
+                "text": "an"
+              },
+              {
+                "id": "o3",
+                "text": "are"
+              },
+              {
+                "id": "o4",
+                "text": "is"
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"There is twenty desks.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "It should be \"There are twenty desks\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"There is a desks\""
+              },
+              {
+                "id": "o4",
+                "text": "\"twenty\" should be \"twentieth\""
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Choose the correct negative sentence.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There don't a window here."
+              },
+              {
+                "id": "o2",
+                "text": "There isn't a window here."
+              },
+              {
+                "id": "o3",
+                "text": "There is not a windows here."
+              },
+              {
+                "id": "o4",
+                "text": "There no is a window here."
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "Which question is correct?",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is a library?"
+              },
+              {
+                "id": "o2",
+                "text": "Is a library there?"
+              },
+              {
+                "id": "o3",
+                "text": "Is there a library?"
+              },
+              {
+                "id": "o4",
+                "text": "There a library is?"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "A: \"Are there computers in the lab?\" B: \"Yes, ___.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "there are"
+              },
+              {
+                "id": "o2",
+                "text": "there is"
+              },
+              {
+                "id": "o3",
+                "text": "they are"
+              },
+              {
+                "id": "o4",
+                "text": "it is"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "Choose the sentence that means the same as \"A map exists on the wall.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is a map on the wall."
+              },
+              {
+                "id": "o2",
+                "text": "It is a map on the wall."
+              },
+              {
+                "id": "o3",
+                "text": "A map is there on the wall."
+              },
+              {
+                "id": "o4",
+                "text": "There map is on the wall."
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "I already told you about the whiteboard, so now I say: \"___ whiteboard is white.\"",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "A"
+              },
+              {
+                "id": "o2",
+                "text": "An"
+              },
+              {
+                "id": "o3",
+                "text": "The"
+              },
+              {
+                "id": "o4",
+                "text": "There"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "___ a computer lab at school.",
+        "options": [
+          "There is",
+          "There are",
+          "Is there",
+          "It is"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "___ twenty students in my class.",
+        "options": [
+          "There is",
+          "There are",
+          "Is there",
+          "It are"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "I have ___ eraser in my bag.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "some"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "I have ___ pencil.",
+        "options": [
+          "a",
+          "an",
+          "are",
+          "is"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-food-and-shopping-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -24977,101 +24908,6 @@
           "The cupboard",
           "The counter",
           "The carton"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-school-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "my-school",
-    "title": "School Objects and Subjects",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 45,
-    "estimatedMinutes": 6,
-    "description": "Words for classroom objects and school subjects.",
-    "intro": "Words for classroom objects and school subjects.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Classroom",
-        "translation": "Salón de clases",
-        "example": "My classroom is big."
-      },
-      {
-        "word": "Pencil",
-        "translation": "Lápiz",
-        "example": "I have two pencils."
-      },
-      {
-        "word": "Notebook",
-        "translation": "Cuaderno",
-        "example": "Write it in your notebook."
-      },
-      {
-        "word": "Whiteboard",
-        "translation": "Pizarra",
-        "example": "The teacher writes on the whiteboard."
-      },
-      {
-        "word": "Subject",
-        "translation": "Materia",
-        "example": "English is my favorite subject."
-      },
-      {
-        "word": "Desk",
-        "translation": "Pupitre / escritorio",
-        "example": "There are twenty desks."
-      },
-      {
-        "word": "Homework",
-        "translation": "Tarea",
-        "example": "I do my homework after school."
-      },
-      {
-        "word": "Book",
-        "translation": "Libro",
-        "example": "Open your book, please."
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Notebook\" mean?",
-        "options": [
-          "Cuaderno",
-          "Lápiz",
-          "Pizarra",
-          "Libro"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Subject\" mean?",
-        "options": [
-          "Salón",
-          "Materia",
-          "Pupitre",
-          "Tarea"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Homework\" mean?",
-        "options": [
-          "Tarea",
-          "Libro",
-          "Cuaderno",
-          "Pizarra"
         ]
       }
     ]
@@ -26333,6 +26169,101 @@
     ]
   },
   {
+    "slug": "english-a1-my-school-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "my-school",
+    "title": "School Objects and Subjects",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 45,
+    "estimatedMinutes": 6,
+    "description": "Words for classroom objects and school subjects.",
+    "intro": "Words for classroom objects and school subjects.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "Classroom",
+        "translation": "Salón de clases",
+        "example": "My classroom is big."
+      },
+      {
+        "word": "Pencil",
+        "translation": "Lápiz",
+        "example": "I have two pencils."
+      },
+      {
+        "word": "Notebook",
+        "translation": "Cuaderno",
+        "example": "Write it in your notebook."
+      },
+      {
+        "word": "Whiteboard",
+        "translation": "Pizarra",
+        "example": "The teacher writes on the whiteboard."
+      },
+      {
+        "word": "Subject",
+        "translation": "Materia",
+        "example": "English is my favorite subject."
+      },
+      {
+        "word": "Desk",
+        "translation": "Pupitre / escritorio",
+        "example": "There are twenty desks."
+      },
+      {
+        "word": "Homework",
+        "translation": "Tarea",
+        "example": "I do my homework after school."
+      },
+      {
+        "word": "Book",
+        "translation": "Libro",
+        "example": "Open your book, please."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Notebook\" mean?",
+        "options": [
+          "Cuaderno",
+          "Lápiz",
+          "Pizarra",
+          "Libro"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Subject\" mean?",
+        "options": [
+          "Salón",
+          "Materia",
+          "Pupitre",
+          "Tarea"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Homework\" mean?",
+        "options": [
+          "Tarea",
+          "Libro",
+          "Cuaderno",
+          "Pizarra"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-past-experiences-reading",
     "level": "A2",
     "skill": "reading",
@@ -26417,126 +26348,6 @@
           "The feeling of being tired",
           "Hunger",
           "Confusion"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-daily-routine-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "daily-routine",
-    "title": "A Normal Day",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 50,
-    "estimatedMinutes": 10,
-    "description": "Ana describes her everyday routine.",
-    "intro": "Ana describes her everyday routine.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "A Normal Day",
-      "parts": [
-        "Every day, I get up at seven o'clock. First, I brush my teeth and wash my face. Then I eat breakfast with my family: bread, eggs, and juice. After breakfast, I walk to school with my friend Sofia. We talk about our homework on the way.",
-        "School starts at eight o'clock. I have English, Math, and Science in the morning. At noon, I eat lunch with my classmates in the cafeteria. In the afternoon, I do my homework at home, and then I play soccer with my brother in the garden.",
-        "In the evening, my family has dinner together at seven o'clock. We talk about our day and laugh a lot. After dinner, I read a book for a little while. I go to bed at nine thirty. I always sleep well because my day is full of activities!"
-      ],
-      "questions": [
-        "What time does the writer get up?",
-        "Who does she walk to school with?",
-        "What time does she go to bed?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "Ana gets up and eats breakfast.",
-          "Ana walks to school with Sofia.",
-          "Ana does her homework and plays soccer.",
-          "The family has dinner together."
-        ]
-      },
-      "text": "Every day, I get up at seven o'clock. First, I brush my teeth and wash my face. Then I eat breakfast with my family: bread, eggs, and juice. After breakfast, I walk to school with my friend Sofia. We talk about our homework on the way.\n\nSchool starts at eight o'clock. I have English, Math, and Science in the morning. At noon, I eat lunch with my classmates in the cafeteria. In the afternoon, I do my homework at home, and then I play soccer with my brother in the garden.\n\nIn the evening, my family has dinner together at seven o'clock. We talk about our day and laugh a lot. After dinner, I read a book for a little while. I go to bed at nine thirty. I always sleep well because my day is full of activities!\n\nA simple next step is to use one idea from the text during the day. The learner can ask a short question, answer with one complete sentence or describe something nearby. Then they can repeat the same language with a different person or detail. Reusing a familiar pattern is not boring: it is how a new phrase becomes available when it is needed."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What time does she get up?",
-        "options": [
-          "Six o'clock",
-          "Seven o'clock",
-          "Eight o'clock",
-          "Nine o'clock"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does she eat for breakfast?",
-        "options": [
-          "Rice and chicken",
-          "Bread, eggs and juice",
-          "Pizza",
-          "Only fruit"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does she do after school?",
-        "options": [
-          "She sleeps",
-          "She eats breakfast",
-          "She does homework and plays soccer",
-          "She goes to work"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What time does the family have dinner?",
-        "options": [
-          "Six o'clock",
-          "Seven o'clock",
-          "Eight o'clock",
-          "Nine o'clock"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: She walks to school alone.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: She has English, Math and Science in the morning.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: She goes to bed at eight thirty.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: We talk about our day and ___ a lot at dinner.",
-        "options": [
-          "laugh",
-          "cry",
-          "sleep",
-          "cook"
         ]
       }
     ]
@@ -27036,6 +26847,108 @@
     ]
   },
   {
+    "slug": "english-a1-daily-routine-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "daily-routine",
+    "title": "A Training Day with Teddy Riner",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 50,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "A Training Day with Teddy Riner",
+      "parts": [
+        "Teddy Riner is a French judoka. He was born in Guadeloupe in 1989 and began practicing judo when he was a child.",
+        "Riner trained for many hours every week. He worked on basic movements, strength and discipline. His routine helped him win many world and Olympic titles.",
+        "Today, Riner is one of the most successful judoka in history. He says that preparation and patience are important parts of sporting success."
+      ],
+      "questions": [
+        "Where was Teddy Riner born?",
+        "What sport does he practice?",
+        "What helped Riner become successful?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "Ana gets up and eats breakfast.",
+          "Ana walks to school with Sofia.",
+          "Ana does her homework and plays soccer.",
+          "The family has dinner together."
+        ]
+      },
+      "text": "Teddy Riner is a French judoka. He was born in Guadeloupe in 1989 and began practicing judo when he was a child.\n\nRiner trained for many hours every week. He worked on basic movements, strength and discipline. His routine helped him win many world and Olympic titles.\n\nToday, Riner is one of the most successful judoka in history. He says that preparation and patience are important parts of sporting success.",
+      "illustration": {
+        "alt": "Teddy Riner practicing judo"
+      }
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Where was Teddy Riner born?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Teddy Riner is a French judoka. He was born in Guadeloupe in 1989 and began practicing judo when he was a child. Riner trained for many hours every week. He worked on basic movements, strength and discipline. His routine helped him win many world and Olympic titles. Today, Riner is one of the most successful judoka in history. He says that preparation and patience are important parts of sporting success."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What sport does he practice?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Teddy Riner is a French judoka. He was born in Guadeloupe in 1989 and began practicing judo when he was a child. Riner trained for many hours every week. He worked on basic movements, strength and discipline. His routine helped him win many world and Olympic titles. Today, Riner is one of the most successful judoka in history. He says that preparation and patience are important parts of sporting success."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What helped Riner become successful?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Teddy Riner is a French judoka. He was born in Guadeloupe in 1989 and began practicing judo when he was a child. Riner trained for many hours every week. He worked on basic movements, strength and discipline. His routine helped him win many world and Olympic titles. Today, Riner is one of the most successful judoka in history. He says that preparation and patience are important parts of sporting success."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Teddy Riner is a French judoka. He was born in Guadeloupe in 1989 and began practicing judo when he was a child. Riner trained for many hours every week. He worked on basic movements, strength and discipline. His routine helped him win many world and Olympic titles. Today, Riner is one of the most successful judoka in history. He says that preparation and patience are important parts of sporting success."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Teddy Riner is a French judoka. He was born in Guadeloupe in 1989 and began practicing judo when he was a child. Riner trained for many hours every week. He worked on basic movements, strength and discipline. His routine helped him win many world and Olympic titles. Today, Riner is one of the most successful judoka in history. He says that preparation and patience are important parts of sporting success."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-past-experiences-listening",
     "level": "A2",
     "skill": "listening",
@@ -27293,272 +27206,6 @@
           "He traveled there with his sister early on Saturday morning.",
           "The weather was cool and sunny, so they spent most of the day outside.",
           "He returned home tired but happy on Sunday afternoon."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-daily-routine-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "daily-routine",
-    "title": "My Busy Morning",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 51,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to Leo and Marco talking about what time they do things every day.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "What time do you...?",
-      "I wake up at...",
-      "I get up at...",
-      "School starts at..."
-    ],
-    "vocabulary": [
-      {
-        "word": "thirty",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "every",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "morning",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "First",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "shower",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "dressed",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "I wake up at six thirty every morning. First, I get out of bed and take a shower. Then I get dressed and brush my teeth. At seven o’clock, I eat breakfast with my family. I usually have eggs, bread, and juice. After breakfast, I put my books in my school bag. I leave home at seven thirty and take the bus to school. My classes start at eight o’clock. I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "My Busy Morning",
-      "mainTranscript": "I wake up at six thirty every morning. First, I get out of bed and take a shower. Then I get dressed and brush my teeth. At seven o’clock, I eat breakfast with my family. I usually have eggs, bread, and juice. After breakfast, I put my books in my school bag. I leave home at seven thirty and take the bus to school. My classes start at eight o’clock. I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "I wake up at six thirty every morning."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "First, I get out of bed and take a shower."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Then I get dressed and brush my teeth."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "At seven o’clock, I eat breakfast with my family."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "I usually have eggs, bread, and juice."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "After breakfast, I put my books in my school bag."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "I leave home at seven thirty and take the bus to school."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "My classes start at eight o’clock."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "I am sometimes tired in the morning, but I like seeing my friends and learning new things."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "thirty",
-          "every",
-          "morning",
-          "First",
-          "shower",
-          "dressed"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-daily-routine-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I wake up at six thirty every morning."
-              },
-              {
-                "id": "o2",
-                "text": "I am sometimes tired in the morning, but I like seeing my friends and learning new things."
-              },
-              {
-                "id": "o3",
-                "text": "My classes start at eight o’clock."
-              },
-              {
-                "id": "o4",
-                "text": "I leave home at seven thirty and take the bus to school."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I am sometimes tired in the morning, but I like seeing my friends and learning new things."
-              },
-              {
-                "id": "o2",
-                "text": "My classes start at eight o’clock."
-              },
-              {
-                "id": "o3",
-                "text": "I leave home at seven thirty and take the bus to school."
-              },
-              {
-                "id": "o4",
-                "text": "Then I get dressed and brush my teeth."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "First, I get out of bed and take a shower."
-              },
-              {
-                "id": "o2",
-                "text": "Then I get dressed and brush my teeth."
-              },
-              {
-                "id": "o3",
-                "text": "After breakfast, I put my books in my school bag."
-              },
-              {
-                "id": "o4",
-                "text": "I wake up at six thirty every morning."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Then I get dressed and brush my teeth."
-              },
-              {
-                "id": "o2",
-                "text": "I am sometimes tired in the morning, but I like seeing my friends and learning new things."
-              },
-              {
-                "id": "o3",
-                "text": "I wake up at six thirty every morning."
-              },
-              {
-                "id": "o4",
-                "text": "First, I get out of bed and take a shower."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which detail opens the story?",
-        "options": [
-          "I wake up at six thirty every morning.",
-          "I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
-          "My classes start at eight o’clock.",
-          "I leave home at seven thirty and take the bus to school."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What happens next in the story?",
-        "options": [
-          "I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
-          "My classes start at eight o’clock.",
-          "I leave home at seven thirty and take the bus to school.",
-          "Then I get dressed and brush my teeth."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which event happens later in the story?",
-        "options": [
-          "First, I get out of bed and take a shower.",
-          "Then I get dressed and brush my teeth.",
-          "After breakfast, I put my books in my school bag.",
-          "I wake up at six thirty every morning."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How does the story end?",
-        "options": [
-          "Then I get dressed and brush my teeth.",
-          "I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
-          "I wake up at six thirty every morning.",
-          "First, I get out of bed and take a shower."
         ]
       }
     ]
@@ -28413,6 +28060,272 @@
     ]
   },
   {
+    "slug": "english-a1-daily-routine-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "daily-routine",
+    "title": "My Busy Morning",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 51,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to Leo and Marco talking about what time they do things every day.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "What time do you...?",
+      "I wake up at...",
+      "I get up at...",
+      "School starts at..."
+    ],
+    "vocabulary": [
+      {
+        "word": "thirty",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "every",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "morning",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "First",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "shower",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "dressed",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "I wake up at six thirty every morning. First, I get out of bed and take a shower. Then I get dressed and brush my teeth. At seven o’clock, I eat breakfast with my family. I usually have eggs, bread, and juice. After breakfast, I put my books in my school bag. I leave home at seven thirty and take the bus to school. My classes start at eight o’clock. I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "My Busy Morning",
+      "mainTranscript": "I wake up at six thirty every morning. First, I get out of bed and take a shower. Then I get dressed and brush my teeth. At seven o’clock, I eat breakfast with my family. I usually have eggs, bread, and juice. After breakfast, I put my books in my school bag. I leave home at seven thirty and take the bus to school. My classes start at eight o’clock. I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "I wake up at six thirty every morning."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "First, I get out of bed and take a shower."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Then I get dressed and brush my teeth."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "At seven o’clock, I eat breakfast with my family."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "I usually have eggs, bread, and juice."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "After breakfast, I put my books in my school bag."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "I leave home at seven thirty and take the bus to school."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "My classes start at eight o’clock."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "I am sometimes tired in the morning, but I like seeing my friends and learning new things."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "thirty",
+          "every",
+          "morning",
+          "First",
+          "shower",
+          "dressed"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-daily-routine-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I wake up at six thirty every morning."
+              },
+              {
+                "id": "o2",
+                "text": "I am sometimes tired in the morning, but I like seeing my friends and learning new things."
+              },
+              {
+                "id": "o3",
+                "text": "My classes start at eight o’clock."
+              },
+              {
+                "id": "o4",
+                "text": "I leave home at seven thirty and take the bus to school."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I am sometimes tired in the morning, but I like seeing my friends and learning new things."
+              },
+              {
+                "id": "o2",
+                "text": "My classes start at eight o’clock."
+              },
+              {
+                "id": "o3",
+                "text": "I leave home at seven thirty and take the bus to school."
+              },
+              {
+                "id": "o4",
+                "text": "Then I get dressed and brush my teeth."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "First, I get out of bed and take a shower."
+              },
+              {
+                "id": "o2",
+                "text": "Then I get dressed and brush my teeth."
+              },
+              {
+                "id": "o3",
+                "text": "After breakfast, I put my books in my school bag."
+              },
+              {
+                "id": "o4",
+                "text": "I wake up at six thirty every morning."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Then I get dressed and brush my teeth."
+              },
+              {
+                "id": "o2",
+                "text": "I am sometimes tired in the morning, but I like seeing my friends and learning new things."
+              },
+              {
+                "id": "o3",
+                "text": "I wake up at six thirty every morning."
+              },
+              {
+                "id": "o4",
+                "text": "First, I get out of bed and take a shower."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "I wake up at six thirty every morning.",
+          "I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
+          "My classes start at eight o’clock.",
+          "I leave home at seven thirty and take the bus to school."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
+          "My classes start at eight o’clock.",
+          "I leave home at seven thirty and take the bus to school.",
+          "Then I get dressed and brush my teeth."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "First, I get out of bed and take a shower.",
+          "Then I get dressed and brush my teeth.",
+          "After breakfast, I put my books in my school bag.",
+          "I wake up at six thirty every morning."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "Then I get dressed and brush my teeth.",
+          "I am sometimes tired in the morning, but I like seeing my friends and learning new things.",
+          "I wake up at six thirty every morning.",
+          "First, I get out of bed and take a shower."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-past-experiences-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -28471,59 +28384,6 @@
       {
         "type": "practice",
         "prompt": "Practice the storytelling dialogue about a past trip with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-daily-routine-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "daily-routine",
-    "title": "Talk About Your Day",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 52,
-    "estimatedMinutes": 8,
-    "description": "Practice describing your daily routine.",
-    "intro": "Practice describing your daily routine.",
-    "mission": "Tell a partner three things you do every day and what time you do them.",
-    "grammar": "",
-    "phrases": [
-      "I get up at...",
-      "I go to school at...",
-      "I do my homework...",
-      "I go to bed at..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "I get up at... and I eat breakfast at...",
-        "translation": "Me levanto a las... y desayuno a las..."
-      },
-      {
-        "speaker": "Partner",
-        "line": "What time do you go to bed?",
-        "translation": "¿A qué hora te acuestas?"
-      },
-      {
-        "speaker": "You",
-        "line": "I go to bed at...",
-        "translation": "Me acuesto a las..."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Say out loud three things you do every day, with the time for each one."
-      },
-      {
-        "type": "practice",
-        "prompt": "Ask a partner \"What time do you wake up?\" and compare your answers."
       }
     ]
   },
@@ -28813,6 +28673,59 @@
     ]
   },
   {
+    "slug": "english-a1-daily-routine-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "daily-routine",
+    "title": "Talk About Your Day",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 52,
+    "estimatedMinutes": 8,
+    "description": "Practice describing your daily routine.",
+    "intro": "Practice describing your daily routine.",
+    "mission": "Tell a partner three things you do every day and what time you do them.",
+    "grammar": "",
+    "phrases": [
+      "I get up at...",
+      "I go to school at...",
+      "I do my homework...",
+      "I go to bed at..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "I get up at... and I eat breakfast at...",
+        "translation": "Me levanto a las... y desayuno a las..."
+      },
+      {
+        "speaker": "Partner",
+        "line": "What time do you go to bed?",
+        "translation": "¿A qué hora te acuestas?"
+      },
+      {
+        "speaker": "You",
+        "line": "I go to bed at...",
+        "translation": "Me acuesto a las..."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Say out loud three things you do every day, with the time for each one."
+      },
+      {
+        "type": "practice",
+        "prompt": "Ask a partner \"What time do you wake up?\" and compare your answers."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-past-experiences-writing",
     "level": "A2",
     "skill": "writing",
@@ -28848,45 +28761,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words about a memorable trip or experience from your past, using the Past Simple and at least two time-sequence words (first, then, after that, finally)."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-daily-routine-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "daily-routine",
-    "title": "Write Your Daily Routine",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 53,
-    "estimatedMinutes": 12,
-    "description": "Write a short paragraph about your typical day.",
-    "intro": "Write a short paragraph about your typical day.",
-    "mission": "Write 4-5 sentences describing your daily routine, from waking up to going to bed.",
-    "grammar": "",
-    "phrases": [
-      "I get up at...",
-      "After that, I...",
-      "In the evening, I...",
-      "I go to bed at..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "I get up at seven o'clock. I eat breakfast and walk to school. After school, I do my homework. I go to bed at nine thirty.",
-        "translation": "Me levanto a las siete. Desayuno y camino a la escuela. Después de la escuela, hago mi tarea. Me acuesto a las nueve y media."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write 4-5 sentences describing your daily routine from morning to night."
       }
     ]
   },
@@ -29110,6 +28984,45 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-daily-routine-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "daily-routine",
+    "title": "Write Your Daily Routine",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 53,
+    "estimatedMinutes": 12,
+    "description": "Write a short paragraph about your typical day.",
+    "intro": "Write a short paragraph about your typical day.",
+    "mission": "Write 4-5 sentences describing your daily routine, from waking up to going to bed.",
+    "grammar": "",
+    "phrases": [
+      "I get up at...",
+      "After that, I...",
+      "In the evening, I...",
+      "I go to bed at..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "I get up at seven o'clock. I eat breakfast and walk to school. After school, I do my homework. I go to bed at nine thirty.",
+        "translation": "Me levanto a las siete. Desayuno y camino a la escuela. Después de la escuela, hago mi tarea. Me acuesto a las nueve y media."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write 4-5 sentences describing your daily routine from morning to night."
       }
     ]
   },
@@ -29521,323 +29434,6 @@
           "never forgot",
           "will never forget",
           "not forget"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-daily-routine-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "daily-routine",
-    "title": "Present Simple (Affirmative)",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 54,
-    "estimatedMinutes": 8,
-    "description": "Learn how to talk about habits and daily routines.",
-    "intro": "Learn how to talk about habits and daily routines.",
-    "mission": "",
-    "grammar": "Goal: describe habits, routines and facts using the present simple.\n\nRule: we use the present simple for things that happen regularly or are always true. With he/she/it, the verb takes an extra -s (or -es/changes y to i).\n\nPattern: I/You/We/They + base verb. He/She/It + verb + -s. Special: have → has.\n\nExamples:\n1. I get up at seven.\n2. She gets up at seven.\n3. I eat breakfast every day.\n4. He eats breakfast at home.\n5. My brother goes to school by bus.\n6. We have dinner at seven.\n7. She has a big breakfast.\n8. They walk to school together.\n\nAffirmative: subject + verb(+s with he/she/it). Example: \"He brushes his teeth every morning.\" Note the spelling: go → goes, watch → watches, study → studies (consonant + y → ies).\n\nNegative: don't/doesn't + base verb (the -s moves to \"does\"). Example: \"I don't eat breakfast.\" \"She doesn't get up early.\"\n\nQuestions: Do/Does + subject + base verb? Example: \"Do you walk to school?\" \"Does she get up at seven?\"\n\nContractions: don't = do not, doesn't = does not.\n\nCommon mistakes: ✗ \"She get up at seven\" → ✓ \"She gets up at seven\" (don't forget the -s). ✗ \"He haves breakfast\" → ✓ \"He has breakfast\" (have is irregular). ✗ \"Does she gets up early?\" → ✓ \"Does she get up early?\" (only one -s per sentence, on \"does\").\n\nCompare: \"have\" (I/you/we/they) becomes \"has\" (he/she/it) - it does not just add -s like regular verbs. Time words like \"every day\", \"always\" and \"usually\" signal the present simple.\n\nMini practice: complete with the correct form. \"My sister (have) ___ breakfast at seven.\" → has. \"I (walk) ___ to school.\" → walk. \"He (study) ___ English every day.\" → studies.\n\nSummary: use the base verb for I/you/we/they and add -s (or -es, or change y to ies) for he/she/it; \"have\" becomes \"has\"; use don't/doesn't for negatives and do/does for questions.",
-    "phrases": [
-      "I get up...",
-      "She gets up...",
-      "I eat breakfast.",
-      "He eats breakfast."
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-daily-routine-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "She ___ up at seven every day.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o2",
-                "text": "gets"
-              },
-              {
-                "id": "o1",
-                "text": "get"
-              },
-              {
-                "id": "o3",
-                "text": "getting"
-              },
-              {
-                "id": "o4",
-                "text": "to get"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "I ___ breakfast at home.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "eats"
-              },
-              {
-                "id": "o2",
-                "text": "eating"
-              },
-              {
-                "id": "o3",
-                "text": "eat"
-              },
-              {
-                "id": "o4",
-                "text": "ate"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "My brother ___ to school by bus.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "go"
-              },
-              {
-                "id": "o2",
-                "text": "goes"
-              },
-              {
-                "id": "o3",
-                "text": "going"
-              },
-              {
-                "id": "o4",
-                "text": "gone"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "We ___ dinner at seven in the evening.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "has"
-              },
-              {
-                "id": "o2",
-                "text": "have"
-              },
-              {
-                "id": "o3",
-                "text": "having"
-              },
-              {
-                "id": "o4",
-                "text": "had"
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "She ___ a big breakfast every morning.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "have"
-              },
-              {
-                "id": "o2",
-                "text": "haves"
-              },
-              {
-                "id": "o3",
-                "text": "has"
-              },
-              {
-                "id": "o4",
-                "text": "having"
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "I ___ eat breakfast on weekends. (negative)",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "doesn't"
-              },
-              {
-                "id": "o2",
-                "text": "don't"
-              },
-              {
-                "id": "o3",
-                "text": "not"
-              },
-              {
-                "id": "o4",
-                "text": "am not"
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "She ___ get up early on Sundays. (negative)",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "don't"
-              },
-              {
-                "id": "o2",
-                "text": "doesn't"
-              },
-              {
-                "id": "o3",
-                "text": "isn't"
-              },
-              {
-                "id": "o4",
-                "text": "not"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "Which question is correct?",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Does she gets up at seven?"
-              },
-              {
-                "id": "o2",
-                "text": "Do she get up at seven?"
-              },
-              {
-                "id": "o3",
-                "text": "Does she get up at seven?"
-              },
-              {
-                "id": "o4",
-                "text": "Is she get up at seven?"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"He haves breakfast at seven.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "It should be \"He have breakfast\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"He has breakfast\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"He is having breakfast\""
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "My sister ___ English every day. (study)",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "studys"
-              },
-              {
-                "id": "o2",
-                "text": "study"
-              },
-              {
-                "id": "o3",
-                "text": "studying"
-              },
-              {
-                "id": "o4",
-                "text": "studies"
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "She ___ up at seven every day.",
-        "options": [
-          "get",
-          "gets",
-          "getting",
-          "to get"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "I ___ breakfast at home.",
-        "options": [
-          "eat",
-          "eats",
-          "eating",
-          "ate"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "My brother ___ to school by bus.",
-        "options": [
-          "go",
-          "goes",
-          "going",
-          "gone"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "We ___ dinner at seven in the evening.",
-        "options": [
-          "has",
-          "have",
-          "having",
-          "had"
         ]
       }
     ]
@@ -31151,6 +30747,323 @@
     ]
   },
   {
+    "slug": "english-a1-daily-routine-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "daily-routine",
+    "title": "Present Simple (Affirmative)",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 54,
+    "estimatedMinutes": 8,
+    "description": "Learn how to talk about habits and daily routines.",
+    "intro": "Learn how to talk about habits and daily routines.",
+    "mission": "",
+    "grammar": "Goal: describe habits, routines and facts using the present simple.\n\nRule: we use the present simple for things that happen regularly or are always true. With he/she/it, the verb takes an extra -s (or -es/changes y to i).\n\nPattern: I/You/We/They + base verb. He/She/It + verb + -s. Special: have → has.\n\nExamples:\n1. I get up at seven.\n2. She gets up at seven.\n3. I eat breakfast every day.\n4. He eats breakfast at home.\n5. My brother goes to school by bus.\n6. We have dinner at seven.\n7. She has a big breakfast.\n8. They walk to school together.\n\nAffirmative: subject + verb(+s with he/she/it). Example: \"He brushes his teeth every morning.\" Note the spelling: go → goes, watch → watches, study → studies (consonant + y → ies).\n\nNegative: don't/doesn't + base verb (the -s moves to \"does\"). Example: \"I don't eat breakfast.\" \"She doesn't get up early.\"\n\nQuestions: Do/Does + subject + base verb? Example: \"Do you walk to school?\" \"Does she get up at seven?\"\n\nContractions: don't = do not, doesn't = does not.\n\nCommon mistakes: ✗ \"She get up at seven\" → ✓ \"She gets up at seven\" (don't forget the -s). ✗ \"He haves breakfast\" → ✓ \"He has breakfast\" (have is irregular). ✗ \"Does she gets up early?\" → ✓ \"Does she get up early?\" (only one -s per sentence, on \"does\").\n\nCompare: \"have\" (I/you/we/they) becomes \"has\" (he/she/it) - it does not just add -s like regular verbs. Time words like \"every day\", \"always\" and \"usually\" signal the present simple.\n\nMini practice: complete with the correct form. \"My sister (have) ___ breakfast at seven.\" → has. \"I (walk) ___ to school.\" → walk. \"He (study) ___ English every day.\" → studies.\n\nSummary: use the base verb for I/you/we/they and add -s (or -es, or change y to ies) for he/she/it; \"have\" becomes \"has\"; use don't/doesn't for negatives and do/does for questions.",
+    "phrases": [
+      "I get up...",
+      "She gets up...",
+      "I eat breakfast.",
+      "He eats breakfast."
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-daily-routine-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "She ___ up at seven every day.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o2",
+                "text": "gets"
+              },
+              {
+                "id": "o1",
+                "text": "get"
+              },
+              {
+                "id": "o3",
+                "text": "getting"
+              },
+              {
+                "id": "o4",
+                "text": "to get"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "I ___ breakfast at home.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "eats"
+              },
+              {
+                "id": "o2",
+                "text": "eating"
+              },
+              {
+                "id": "o3",
+                "text": "eat"
+              },
+              {
+                "id": "o4",
+                "text": "ate"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "My brother ___ to school by bus.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "go"
+              },
+              {
+                "id": "o2",
+                "text": "goes"
+              },
+              {
+                "id": "o3",
+                "text": "going"
+              },
+              {
+                "id": "o4",
+                "text": "gone"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "We ___ dinner at seven in the evening.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "has"
+              },
+              {
+                "id": "o2",
+                "text": "have"
+              },
+              {
+                "id": "o3",
+                "text": "having"
+              },
+              {
+                "id": "o4",
+                "text": "had"
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "She ___ a big breakfast every morning.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "have"
+              },
+              {
+                "id": "o2",
+                "text": "haves"
+              },
+              {
+                "id": "o3",
+                "text": "has"
+              },
+              {
+                "id": "o4",
+                "text": "having"
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "I ___ eat breakfast on weekends. (negative)",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "doesn't"
+              },
+              {
+                "id": "o2",
+                "text": "don't"
+              },
+              {
+                "id": "o3",
+                "text": "not"
+              },
+              {
+                "id": "o4",
+                "text": "am not"
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "She ___ get up early on Sundays. (negative)",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "don't"
+              },
+              {
+                "id": "o2",
+                "text": "doesn't"
+              },
+              {
+                "id": "o3",
+                "text": "isn't"
+              },
+              {
+                "id": "o4",
+                "text": "not"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "Which question is correct?",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Does she gets up at seven?"
+              },
+              {
+                "id": "o2",
+                "text": "Do she get up at seven?"
+              },
+              {
+                "id": "o3",
+                "text": "Does she get up at seven?"
+              },
+              {
+                "id": "o4",
+                "text": "Is she get up at seven?"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"He haves breakfast at seven.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "It should be \"He have breakfast\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"He has breakfast\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"He is having breakfast\""
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "My sister ___ English every day. (study)",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "studys"
+              },
+              {
+                "id": "o2",
+                "text": "study"
+              },
+              {
+                "id": "o3",
+                "text": "studying"
+              },
+              {
+                "id": "o4",
+                "text": "studies"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "She ___ up at seven every day.",
+        "options": [
+          "get",
+          "gets",
+          "getting",
+          "to get"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "I ___ breakfast at home.",
+        "options": [
+          "eat",
+          "eats",
+          "eating",
+          "ate"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "My brother ___ to school by bus.",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "gone"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "We ___ dinner at seven in the evening.",
+        "options": [
+          "has",
+          "have",
+          "having",
+          "had"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-past-experiences-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -31431,101 +31344,6 @@
           "Worth it",
           "Explore",
           "Unforgettable"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-daily-routine-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "daily-routine",
-    "title": "Daily Actions",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 55,
-    "estimatedMinutes": 6,
-    "description": "Words and verbs for everyday routines.",
-    "intro": "Words and verbs for everyday routines.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Wake up",
-        "translation": "Despertarse",
-        "example": "I wake up at six thirty."
-      },
-      {
-        "word": "Get up",
-        "translation": "Levantarse",
-        "example": "I get up at seven."
-      },
-      {
-        "word": "Breakfast",
-        "translation": "Desayuno",
-        "example": "I eat breakfast every morning."
-      },
-      {
-        "word": "Walk to school",
-        "translation": "Caminar a la escuela",
-        "example": "I walk to school with Sofia."
-      },
-      {
-        "word": "Homework",
-        "translation": "Tarea",
-        "example": "I do my homework after school."
-      },
-      {
-        "word": "Dinner",
-        "translation": "Cena",
-        "example": "We have dinner at seven."
-      },
-      {
-        "word": "Go to bed",
-        "translation": "Irse a dormir",
-        "example": "I go to bed at nine thirty."
-      },
-      {
-        "word": "Every day",
-        "translation": "Todos los días",
-        "example": "I brush my teeth every day."
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Wake up\" mean?",
-        "options": [
-          "Despertarse",
-          "Cenar",
-          "Caminar",
-          "Levantarse"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Dinner\" mean?",
-        "options": [
-          "Desayuno",
-          "Cena",
-          "Tarea",
-          "Escuela"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Go to bed\" mean?",
-        "options": [
-          "Levantarse",
-          "Despertarse",
-          "Irse a dormir",
-          "Caminar"
         ]
       }
     ]
@@ -32787,6 +32605,101 @@
     ]
   },
   {
+    "slug": "english-a1-daily-routine-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "daily-routine",
+    "title": "Daily Actions",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 55,
+    "estimatedMinutes": 6,
+    "description": "Words and verbs for everyday routines.",
+    "intro": "Words and verbs for everyday routines.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "Wake up",
+        "translation": "Despertarse",
+        "example": "I wake up at six thirty."
+      },
+      {
+        "word": "Get up",
+        "translation": "Levantarse",
+        "example": "I get up at seven."
+      },
+      {
+        "word": "Breakfast",
+        "translation": "Desayuno",
+        "example": "I eat breakfast every morning."
+      },
+      {
+        "word": "Walk to school",
+        "translation": "Caminar a la escuela",
+        "example": "I walk to school with Sofia."
+      },
+      {
+        "word": "Homework",
+        "translation": "Tarea",
+        "example": "I do my homework after school."
+      },
+      {
+        "word": "Dinner",
+        "translation": "Cena",
+        "example": "We have dinner at seven."
+      },
+      {
+        "word": "Go to bed",
+        "translation": "Irse a dormir",
+        "example": "I go to bed at nine thirty."
+      },
+      {
+        "word": "Every day",
+        "translation": "Todos los días",
+        "example": "I brush my teeth every day."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Wake up\" mean?",
+        "options": [
+          "Despertarse",
+          "Cenar",
+          "Caminar",
+          "Levantarse"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Dinner\" mean?",
+        "options": [
+          "Desayuno",
+          "Cena",
+          "Tarea",
+          "Escuela"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Go to bed\" mean?",
+        "options": [
+          "Levantarse",
+          "Despertarse",
+          "Irse a dormir",
+          "Caminar"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-travel-and-transportation-reading",
     "level": "A2",
     "skill": "reading",
@@ -32871,126 +32784,6 @@
           "Good quality for a reasonable price",
           "The cheapest option available",
           "The most luxurious choice"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-time-and-dates-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "time-and-dates",
-    "title": "My Weekly Schedule",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 60,
-    "estimatedMinutes": 10,
-    "description": "A student talks about their weekly schedule.",
-    "intro": "A student talks about their weekly schedule.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "My Weekly Schedule",
-      "parts": [
-        "My English class is on Monday, Wednesday, and Friday, at nine o'clock in the morning. I also have Math on Tuesday and Thursday, at ten o'clock. My classes finish at two o'clock in the afternoon, and then I go home for lunch.",
-        "My favorite day is Saturday because I don't have school. On Saturday mornings, I usually clean my room and help my mother. In the afternoon, I play with my friends in the park. Sunday is a quiet day; my family rests and visits my grandmother.",
-        "My birthday is in June, on the fifteenth. This year, my birthday is on a Sunday, so I can celebrate all day with my family! In the summer, in July and August, we don't have classes at all. I love summer because I can sleep late and travel."
-      ],
-      "questions": [
-        "What days does the writer have English class?",
-        "When is the writer's birthday?",
-        "Which months have no classes?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "The writer goes to English class on Monday.",
-          "The writer cleans her room on Saturday morning.",
-          "The writer plays with friends on Saturday afternoon.",
-          "The writer celebrates her birthday in June."
-        ]
-      },
-      "text": "My English class is on Monday, Wednesday, and Friday, at nine o'clock in the morning. I also have Math on Tuesday and Thursday, at ten o'clock. My classes finish at two o'clock in the afternoon, and then I go home for lunch.\n\nMy favorite day is Saturday because I don't have school. On Saturday mornings, I usually clean my room and help my mother. In the afternoon, I play with my friends in the park. Sunday is a quiet day; my family rests and visits my grandmother.\n\nMy birthday is in June, on the fifteenth. This year, my birthday is on a Sunday, so I can celebrate all day with my family! In the summer, in July and August, we don't have classes at all. I love summer because I can sleep late and travel.\n\nA simple next step is to use one idea from the text during the day. The learner can ask a short question, answer with one complete sentence or describe something nearby. Then they can repeat the same language with a different person or detail. Reusing a familiar pattern is not boring: it is how a new phrase becomes available when it is needed."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What time is English class?",
-        "options": [
-          "Eight o'clock",
-          "Nine o'clock",
-          "Ten o'clock",
-          "Noon"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "When is the writer's birthday?",
-        "options": [
-          "May 15th",
-          "June 15th",
-          "July 15th",
-          "June 5th"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which day has no school?",
-        "options": [
-          "Monday",
-          "Wednesday",
-          "Friday",
-          "Saturday"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What time do classes finish?",
-        "options": [
-          "One o'clock",
-          "Two o'clock",
-          "Three o'clock",
-          "Four o'clock"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: Math class is on Tuesday and Thursday.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The writer's birthday is in July.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: There are no classes in July and August.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: Sunday is a ___ day; my family rests.",
-        "options": [
-          "quiet",
-          "noisy",
-          "busy",
-          "short"
         ]
       }
     ]
@@ -33490,6 +33283,108 @@
     ]
   },
   {
+    "slug": "english-a1-time-and-dates-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "time-and-dates",
+    "title": "Bastille Day in France",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 60,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "Bastille Day in France",
+      "parts": [
+        "Bastille Day is a national holiday in France. It takes place every year on July 14. It remembers the storming of the Bastille prison in Paris in 1789.",
+        "The event was an important moment in the French Revolution. Today, it represents the beginning of a new political system based on freedom and citizenship.",
+        "On July 14, people watch a military parade in Paris and enjoy fireworks in the evening. Families and friends often celebrate together."
+      ],
+      "questions": [
+        "When is Bastille Day?",
+        "What event does the holiday remember?",
+        "What happens in Paris on the evening of July 14?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "The writer goes to English class on Monday.",
+          "The writer cleans her room on Saturday morning.",
+          "The writer plays with friends on Saturday afternoon.",
+          "The writer celebrates her birthday in June."
+        ]
+      },
+      "text": "Bastille Day is a national holiday in France. It takes place every year on July 14. It remembers the storming of the Bastille prison in Paris in 1789.\n\nThe event was an important moment in the French Revolution. Today, it represents the beginning of a new political system based on freedom and citizenship.\n\nOn July 14, people watch a military parade in Paris and enjoy fireworks in the evening. Families and friends often celebrate together.",
+      "illustration": {
+        "alt": "A French flag and fireworks on Bastille Day"
+      }
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "When is Bastille Day?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Bastille Day is a national holiday in France. It takes place every year on July 14. It remembers the storming of the Bastille prison in Paris in 1789. The event was an important moment in the French Revolution. Today, it represents the beginning of a new political system based on freedom and citizenship. On July 14, people watch a military parade in Paris and enjoy fireworks in the evening. Families and friends often celebrate together."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What event does the holiday remember?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Bastille Day is a national holiday in France. It takes place every year on July 14. It remembers the storming of the Bastille prison in Paris in 1789. The event was an important moment in the French Revolution. Today, it represents the beginning of a new political system based on freedom and citizenship. On July 14, people watch a military parade in Paris and enjoy fireworks in the evening. Families and friends often celebrate together."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens in Paris on the evening of July 14?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Bastille Day is a national holiday in France. It takes place every year on July 14. It remembers the storming of the Bastille prison in Paris in 1789. The event was an important moment in the French Revolution. Today, it represents the beginning of a new political system based on freedom and citizenship. On July 14, people watch a military parade in Paris and enjoy fireworks in the evening. Families and friends often celebrate together."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Bastille Day is a national holiday in France. It takes place every year on July 14. It remembers the storming of the Bastille prison in Paris in 1789. The event was an important moment in the French Revolution. Today, it represents the beginning of a new political system based on freedom and citizenship. On July 14, people watch a military parade in Paris and enjoy fireworks in the evening. Families and friends often celebrate together."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Bastille Day is a national holiday in France. It takes place every year on July 14. It remembers the storming of the Bastille prison in Paris in 1789. The event was an important moment in the French Revolution. Today, it represents the beginning of a new political system based on freedom and citizenship. On July 14, people watch a military parade in Paris and enjoy fireworks in the evening. Families and friends often celebrate together."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-travel-and-transportation-listening",
     "level": "A2",
     "skill": "listening",
@@ -33746,272 +33641,6 @@
           "She first tries to follow a map on her phone, but the signal is weak.",
           "She asks a police officer for help.",
           "When she finally reaches the station, she still has enough time to buy a drink before her train leaves."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-time-and-dates-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "time-and-dates",
-    "title": "An Important Day",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 61,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to Sofia and Leo talking about what time it is and their plans for the day.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "What time is it?",
-      "It's ... o'clock.",
-      "What day is...?",
-      "It's on..."
-    ],
-    "vocabulary": [
-      {
-        "word": "Today",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Monday",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "March",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "twelfth",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "important",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Sofia",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "Today is Monday, March twelfth. It is an important day for Sofia because she has an English test. Her test starts at ten o’clock in the morning. She arrives at school at nine fifteen. Before the test, she reviews her notes in the library. At twelve thirty, she has lunch with her friends. In the afternoon, there is a school activity at two o’clock. Sofia goes home at four thirty. She is tired, but she is happy because she thinks she did well on her test.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "An Important Day",
-      "mainTranscript": "Today is Monday, March twelfth. It is an important day for Sofia because she has an English test. Her test starts at ten o’clock in the morning. She arrives at school at nine fifteen. Before the test, she reviews her notes in the library. At twelve thirty, she has lunch with her friends. In the afternoon, there is a school activity at two o’clock. Sofia goes home at four thirty. She is tired, but she is happy because she thinks she did well on her test.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Today is Monday, March twelfth."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "It is an important day for Sofia because she has an English test."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Her test starts at ten o’clock in the morning."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "She arrives at school at nine fifteen."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Before the test, she reviews her notes in the library."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "At twelve thirty, she has lunch with her friends."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "In the afternoon, there is a school activity at two o’clock."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Sofia goes home at four thirty."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "She is tired, but she is happy because she thinks she did well on her test."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "Today",
-          "Monday",
-          "March",
-          "twelfth",
-          "important",
-          "Sofia"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-time-and-dates-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Today is Monday, March twelfth."
-              },
-              {
-                "id": "o2",
-                "text": "She is tired, but she is happy because she thinks she did well on her test."
-              },
-              {
-                "id": "o3",
-                "text": "Sofia goes home at four thirty."
-              },
-              {
-                "id": "o4",
-                "text": "In the afternoon, there is a school activity at two o’clock."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "She is tired, but she is happy because she thinks she did well on her test."
-              },
-              {
-                "id": "o2",
-                "text": "Sofia goes home at four thirty."
-              },
-              {
-                "id": "o3",
-                "text": "In the afternoon, there is a school activity at two o’clock."
-              },
-              {
-                "id": "o4",
-                "text": "Her test starts at ten o’clock in the morning."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "It is an important day for Sofia because she has an English test."
-              },
-              {
-                "id": "o2",
-                "text": "Her test starts at ten o’clock in the morning."
-              },
-              {
-                "id": "o3",
-                "text": "At twelve thirty, she has lunch with her friends."
-              },
-              {
-                "id": "o4",
-                "text": "Today is Monday, March twelfth."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Her test starts at ten o’clock in the morning."
-              },
-              {
-                "id": "o2",
-                "text": "She is tired, but she is happy because she thinks she did well on her test."
-              },
-              {
-                "id": "o3",
-                "text": "Today is Monday, March twelfth."
-              },
-              {
-                "id": "o4",
-                "text": "It is an important day for Sofia because she has an English test."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which detail opens the story?",
-        "options": [
-          "Today is Monday, March twelfth.",
-          "She is tired, but she is happy because she thinks she did well on her test.",
-          "Sofia goes home at four thirty.",
-          "In the afternoon, there is a school activity at two o’clock."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What happens next in the story?",
-        "options": [
-          "She is tired, but she is happy because she thinks she did well on her test.",
-          "Sofia goes home at four thirty.",
-          "In the afternoon, there is a school activity at two o’clock.",
-          "Her test starts at ten o’clock in the morning."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which event happens later in the story?",
-        "options": [
-          "It is an important day for Sofia because she has an English test.",
-          "Her test starts at ten o’clock in the morning.",
-          "At twelve thirty, she has lunch with her friends.",
-          "Today is Monday, March twelfth."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How does the story end?",
-        "options": [
-          "Her test starts at ten o’clock in the morning.",
-          "She is tired, but she is happy because she thinks she did well on her test.",
-          "Today is Monday, March twelfth.",
-          "It is an important day for Sofia because she has an English test."
         ]
       }
     ]
@@ -34866,6 +34495,272 @@
     ]
   },
   {
+    "slug": "english-a1-time-and-dates-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "time-and-dates",
+    "title": "An Important Day",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 61,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to Sofia and Leo talking about what time it is and their plans for the day.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "What time is it?",
+      "It's ... o'clock.",
+      "What day is...?",
+      "It's on..."
+    ],
+    "vocabulary": [
+      {
+        "word": "Today",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Monday",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "March",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "twelfth",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "important",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Sofia",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "Today is Monday, March twelfth. It is an important day for Sofia because she has an English test. Her test starts at ten o’clock in the morning. She arrives at school at nine fifteen. Before the test, she reviews her notes in the library. At twelve thirty, she has lunch with her friends. In the afternoon, there is a school activity at two o’clock. Sofia goes home at four thirty. She is tired, but she is happy because she thinks she did well on her test.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "An Important Day",
+      "mainTranscript": "Today is Monday, March twelfth. It is an important day for Sofia because she has an English test. Her test starts at ten o’clock in the morning. She arrives at school at nine fifteen. Before the test, she reviews her notes in the library. At twelve thirty, she has lunch with her friends. In the afternoon, there is a school activity at two o’clock. Sofia goes home at four thirty. She is tired, but she is happy because she thinks she did well on her test.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Today is Monday, March twelfth."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "It is an important day for Sofia because she has an English test."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Her test starts at ten o’clock in the morning."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "She arrives at school at nine fifteen."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Before the test, she reviews her notes in the library."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "At twelve thirty, she has lunch with her friends."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "In the afternoon, there is a school activity at two o’clock."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Sofia goes home at four thirty."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "She is tired, but she is happy because she thinks she did well on her test."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "Today",
+          "Monday",
+          "March",
+          "twelfth",
+          "important",
+          "Sofia"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-time-and-dates-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Today is Monday, March twelfth."
+              },
+              {
+                "id": "o2",
+                "text": "She is tired, but she is happy because she thinks she did well on her test."
+              },
+              {
+                "id": "o3",
+                "text": "Sofia goes home at four thirty."
+              },
+              {
+                "id": "o4",
+                "text": "In the afternoon, there is a school activity at two o’clock."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "She is tired, but she is happy because she thinks she did well on her test."
+              },
+              {
+                "id": "o2",
+                "text": "Sofia goes home at four thirty."
+              },
+              {
+                "id": "o3",
+                "text": "In the afternoon, there is a school activity at two o’clock."
+              },
+              {
+                "id": "o4",
+                "text": "Her test starts at ten o’clock in the morning."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "It is an important day for Sofia because she has an English test."
+              },
+              {
+                "id": "o2",
+                "text": "Her test starts at ten o’clock in the morning."
+              },
+              {
+                "id": "o3",
+                "text": "At twelve thirty, she has lunch with her friends."
+              },
+              {
+                "id": "o4",
+                "text": "Today is Monday, March twelfth."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Her test starts at ten o’clock in the morning."
+              },
+              {
+                "id": "o2",
+                "text": "She is tired, but she is happy because she thinks she did well on her test."
+              },
+              {
+                "id": "o3",
+                "text": "Today is Monday, March twelfth."
+              },
+              {
+                "id": "o4",
+                "text": "It is an important day for Sofia because she has an English test."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "Today is Monday, March twelfth.",
+          "She is tired, but she is happy because she thinks she did well on her test.",
+          "Sofia goes home at four thirty.",
+          "In the afternoon, there is a school activity at two o’clock."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "She is tired, but she is happy because she thinks she did well on her test.",
+          "Sofia goes home at four thirty.",
+          "In the afternoon, there is a school activity at two o’clock.",
+          "Her test starts at ten o’clock in the morning."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "It is an important day for Sofia because she has an English test.",
+          "Her test starts at ten o’clock in the morning.",
+          "At twelve thirty, she has lunch with her friends.",
+          "Today is Monday, March twelfth."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "Her test starts at ten o’clock in the morning.",
+          "She is tired, but she is happy because she thinks she did well on her test.",
+          "Today is Monday, March twelfth.",
+          "It is an important day for Sofia because she has an English test."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-travel-and-transportation-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -34924,59 +34819,6 @@
       {
         "type": "practice",
         "prompt": "Practice the dialogue comparing transport with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-time-and-dates-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "time-and-dates",
-    "title": "Ask About Time and Dates",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 62,
-    "estimatedMinutes": 8,
-    "description": "Practice asking and telling the time and days.",
-    "intro": "Practice asking and telling the time and days.",
-    "mission": "Ask a partner what time it is and what day their favorite class is.",
-    "grammar": "",
-    "phrases": [
-      "What time is it?",
-      "It's ... o'clock.",
-      "What day is it today?",
-      "My favorite day is..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "What time is it?",
-        "translation": "¿Qué hora es?"
-      },
-      {
-        "speaker": "Partner",
-        "line": "It's half past ten.",
-        "translation": "Son las diez y media."
-      },
-      {
-        "speaker": "You",
-        "line": "What is your favorite day of the week?",
-        "translation": "¿Cuál es tu día favorito de la semana?"
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Say the current time out loud in English, and your favorite day of the week."
-      },
-      {
-        "type": "practice",
-        "prompt": "Ask a partner \"What time is your favorite class?\" and answer their question too."
       }
     ]
   },
@@ -35266,6 +35108,59 @@
     ]
   },
   {
+    "slug": "english-a1-time-and-dates-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "time-and-dates",
+    "title": "Ask About Time and Dates",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 62,
+    "estimatedMinutes": 8,
+    "description": "Practice asking and telling the time and days.",
+    "intro": "Practice asking and telling the time and days.",
+    "mission": "Ask a partner what time it is and what day their favorite class is.",
+    "grammar": "",
+    "phrases": [
+      "What time is it?",
+      "It's ... o'clock.",
+      "What day is it today?",
+      "My favorite day is..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "What time is it?",
+        "translation": "¿Qué hora es?"
+      },
+      {
+        "speaker": "Partner",
+        "line": "It's half past ten.",
+        "translation": "Son las diez y media."
+      },
+      {
+        "speaker": "You",
+        "line": "What is your favorite day of the week?",
+        "translation": "¿Cuál es tu día favorito de la semana?"
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Say the current time out loud in English, and your favorite day of the week."
+      },
+      {
+        "type": "practice",
+        "prompt": "Ask a partner \"What time is your favorite class?\" and answer their question too."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-travel-and-transportation-writing",
     "level": "A2",
     "skill": "writing",
@@ -35301,45 +35196,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words comparing two travel destinations or two ways of travelling, using at least three comparative or superlative adjectives."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-time-and-dates-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "time-and-dates",
-    "title": "Write Your Weekly Schedule",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 63,
-    "estimatedMinutes": 12,
-    "description": "Write sentences about your school days and your birthday.",
-    "intro": "Write sentences about your school days and your birthday.",
-    "mission": "Write 3-4 sentences about which days you have classes and when your birthday is.",
-    "grammar": "",
-    "phrases": [
-      "My class is on...",
-      "at ... o'clock",
-      "My birthday is in...",
-      "on the ___ of ___"
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "My English class is on Monday and Wednesday at nine o'clock. My birthday is in June.",
-        "translation": "Mi clase de inglés es el lunes y el miércoles a las nueve. Mi cumpleaños es en junio."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write 3-4 sentences about your school days, the time, and your birthday month."
       }
     ]
   },
@@ -35563,6 +35419,45 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-time-and-dates-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "time-and-dates",
+    "title": "Write Your Weekly Schedule",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 63,
+    "estimatedMinutes": 12,
+    "description": "Write sentences about your school days and your birthday.",
+    "intro": "Write sentences about your school days and your birthday.",
+    "mission": "Write 3-4 sentences about which days you have classes and when your birthday is.",
+    "grammar": "",
+    "phrases": [
+      "My class is on...",
+      "at ... o'clock",
+      "My birthday is in...",
+      "on the ___ of ___"
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "My English class is on Monday and Wednesday at nine o'clock. My birthday is in June.",
+        "translation": "Mi clase de inglés es el lunes y el miércoles a las nueve. Mi cumpleaños es en junio."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write 3-4 sentences about your school days, the time, and your birthday month."
       }
     ]
   },
@@ -35974,323 +35869,6 @@
           "cheaper",
           "the cheapest",
           "more cheap"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-time-and-dates-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "time-and-dates",
-    "title": "Prepositions of Time: at / on / in",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 64,
-    "estimatedMinutes": 8,
-    "description": "Learn when to use at, on and in with times, days and months.",
-    "intro": "Learn when to use at, on and in with times, days and months.",
-    "mission": "",
-    "grammar": "Goal: choose the right preposition of time (at/on/in) for clocks, days and months.\n\nRule: \"at\" is for exact points in time, \"on\" is for days and dates, and \"in\" is for longer periods like months, years and parts of the day.\n\nPattern: at + clock time/noon/night. on + day/date. in + month/year/season/morning-afternoon-evening.\n\nExamples:\n1. My class starts at nine o'clock.\n2. I go to bed at night.\n3. We have English on Monday.\n4. My birthday is on June 15th.\n5. My birthday is in June.\n6. I do my homework in the evening.\n7. School starts in September.\n8. I play soccer at noon.\n\nAffirmative: subject + verb + at/on/in + time expression. Example: \"The party is on Saturday.\"\n\nNegative: add don't/doesn't (or isn't) before the verb, the preposition doesn't change. Example: \"I don't have class at nine.\" \"We don't have school on Sunday.\"\n\nQuestions: \"What time...?\" asks for a clock time (uses \"at\"); \"What day...?\" asks for a day (uses \"on\"); \"When...?\" can ask for any of the three. Example: \"What time does class start?\" \"What day is the party?\"\n\nContractions: none of these prepositions contract, but remember \"o'clock\" is short for \"of the clock\".\n\nCommon mistakes: ✗ \"at Monday\" → ✓ \"on Monday\". ✗ \"on nine o'clock\" → ✓ \"at nine o'clock\". ✗ \"at June\" → ✓ \"in June\". A helpful memory trick: AT a point, ON a day, IN a longer period.\n\nCompare: \"on Monday\" (one day) vs \"in the morning\" (a longer part of the day) vs \"at seven\" (an exact time) - the size of the time period decides the preposition.\n\nMini practice: complete with at/on/in. \"The movie starts ___ eight o'clock.\" → at. \"We don't have school ___ Sunday.\" → on. \"It often rains ___ summer.\" → in.\n\nSummary: use \"at\" for exact times, \"on\" for days and dates, and \"in\" for months, years, seasons and parts of the day.",
-    "phrases": [
-      "at seven o'clock",
-      "on Monday",
-      "in June",
-      "in the morning"
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-time-and-dates-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "My class starts ___ nine o'clock.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "in"
-              },
-              {
-                "id": "o4",
-                "text": "by"
-              },
-              {
-                "id": "o1",
-                "text": "at"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "My birthday is ___ June.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "at"
-              },
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "in"
-              },
-              {
-                "id": "o4",
-                "text": "by"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "We have English ___ Monday.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "at"
-              },
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "in"
-              },
-              {
-                "id": "o4",
-                "text": "by"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "I do my homework ___ the evening.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "at"
-              },
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "in"
-              },
-              {
-                "id": "o4",
-                "text": "by"
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"The party is at Saturday.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "It should be \"on Saturday\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"in Saturday\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"Saturday at\""
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Choose the correct sentence.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "School starts on September."
-              },
-              {
-                "id": "o2",
-                "text": "School starts at September."
-              },
-              {
-                "id": "o3",
-                "text": "School starts in September."
-              },
-              {
-                "id": "o4",
-                "text": "School starts September."
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "A: \"What time does the movie start?\" B: \"It starts ___ eight.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "on"
-              },
-              {
-                "id": "o2",
-                "text": "in"
-              },
-              {
-                "id": "o3",
-                "text": "at"
-              },
-              {
-                "id": "o4",
-                "text": "by"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "We don't have school ___ Sunday. (negative)",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "at"
-              },
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "in"
-              },
-              {
-                "id": "o4",
-                "text": "by"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "It often rains ___ summer.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "at"
-              },
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "in"
-              },
-              {
-                "id": "o4",
-                "text": "by"
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "Choose the best question for the answer \"On June 15th.\"",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "What time is the party?"
-              },
-              {
-                "id": "o2",
-                "text": "When is the party?"
-              },
-              {
-                "id": "o3",
-                "text": "How is the party?"
-              },
-              {
-                "id": "o4",
-                "text": "Who is the party?"
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "My class starts ___ nine o'clock.",
-        "options": [
-          "at",
-          "on",
-          "in",
-          "by"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "My birthday is ___ June.",
-        "options": [
-          "at",
-          "on",
-          "in",
-          "by"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "We have English ___ Monday.",
-        "options": [
-          "at",
-          "on",
-          "in",
-          "by"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "I do my homework ___ the evening.",
-        "options": [
-          "at",
-          "on",
-          "in",
-          "by"
         ]
       }
     ]
@@ -37604,6 +37182,323 @@
     ]
   },
   {
+    "slug": "english-a1-time-and-dates-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "time-and-dates",
+    "title": "Prepositions of Time: at / on / in",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 64,
+    "estimatedMinutes": 8,
+    "description": "Learn when to use at, on and in with times, days and months.",
+    "intro": "Learn when to use at, on and in with times, days and months.",
+    "mission": "",
+    "grammar": "Goal: choose the right preposition of time (at/on/in) for clocks, days and months.\n\nRule: \"at\" is for exact points in time, \"on\" is for days and dates, and \"in\" is for longer periods like months, years and parts of the day.\n\nPattern: at + clock time/noon/night. on + day/date. in + month/year/season/morning-afternoon-evening.\n\nExamples:\n1. My class starts at nine o'clock.\n2. I go to bed at night.\n3. We have English on Monday.\n4. My birthday is on June 15th.\n5. My birthday is in June.\n6. I do my homework in the evening.\n7. School starts in September.\n8. I play soccer at noon.\n\nAffirmative: subject + verb + at/on/in + time expression. Example: \"The party is on Saturday.\"\n\nNegative: add don't/doesn't (or isn't) before the verb, the preposition doesn't change. Example: \"I don't have class at nine.\" \"We don't have school on Sunday.\"\n\nQuestions: \"What time...?\" asks for a clock time (uses \"at\"); \"What day...?\" asks for a day (uses \"on\"); \"When...?\" can ask for any of the three. Example: \"What time does class start?\" \"What day is the party?\"\n\nContractions: none of these prepositions contract, but remember \"o'clock\" is short for \"of the clock\".\n\nCommon mistakes: ✗ \"at Monday\" → ✓ \"on Monday\". ✗ \"on nine o'clock\" → ✓ \"at nine o'clock\". ✗ \"at June\" → ✓ \"in June\". A helpful memory trick: AT a point, ON a day, IN a longer period.\n\nCompare: \"on Monday\" (one day) vs \"in the morning\" (a longer part of the day) vs \"at seven\" (an exact time) - the size of the time period decides the preposition.\n\nMini practice: complete with at/on/in. \"The movie starts ___ eight o'clock.\" → at. \"We don't have school ___ Sunday.\" → on. \"It often rains ___ summer.\" → in.\n\nSummary: use \"at\" for exact times, \"on\" for days and dates, and \"in\" for months, years, seasons and parts of the day.",
+    "phrases": [
+      "at seven o'clock",
+      "on Monday",
+      "in June",
+      "in the morning"
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-time-and-dates-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "My class starts ___ nine o'clock.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "in"
+              },
+              {
+                "id": "o4",
+                "text": "by"
+              },
+              {
+                "id": "o1",
+                "text": "at"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "My birthday is ___ June.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "at"
+              },
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "in"
+              },
+              {
+                "id": "o4",
+                "text": "by"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "We have English ___ Monday.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "at"
+              },
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "in"
+              },
+              {
+                "id": "o4",
+                "text": "by"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "I do my homework ___ the evening.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "at"
+              },
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "in"
+              },
+              {
+                "id": "o4",
+                "text": "by"
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"The party is at Saturday.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "It should be \"on Saturday\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"in Saturday\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"Saturday at\""
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Choose the correct sentence.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "School starts on September."
+              },
+              {
+                "id": "o2",
+                "text": "School starts at September."
+              },
+              {
+                "id": "o3",
+                "text": "School starts in September."
+              },
+              {
+                "id": "o4",
+                "text": "School starts September."
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "A: \"What time does the movie start?\" B: \"It starts ___ eight.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "on"
+              },
+              {
+                "id": "o2",
+                "text": "in"
+              },
+              {
+                "id": "o3",
+                "text": "at"
+              },
+              {
+                "id": "o4",
+                "text": "by"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "We don't have school ___ Sunday. (negative)",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "at"
+              },
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "in"
+              },
+              {
+                "id": "o4",
+                "text": "by"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "It often rains ___ summer.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "at"
+              },
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "in"
+              },
+              {
+                "id": "o4",
+                "text": "by"
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "Choose the best question for the answer \"On June 15th.\"",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "What time is the party?"
+              },
+              {
+                "id": "o2",
+                "text": "When is the party?"
+              },
+              {
+                "id": "o3",
+                "text": "How is the party?"
+              },
+              {
+                "id": "o4",
+                "text": "Who is the party?"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "My class starts ___ nine o'clock.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "by"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "My birthday is ___ June.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "by"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "We have English ___ Monday.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "by"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "I do my homework ___ the evening.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "by"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-travel-and-transportation-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -37884,101 +37779,6 @@
           "Get around",
           "Book a review",
           "Arrive"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-time-and-dates-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "time-and-dates",
-    "title": "Days, Months and Time Words",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 65,
-    "estimatedMinutes": 6,
-    "description": "Words for telling time and talking about dates.",
-    "intro": "Words for telling time and talking about dates.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "O'clock",
-        "translation": "En punto",
-        "example": "It's three o'clock."
-      },
-      {
-        "word": "Quarter past",
-        "translation": "Y cuarto",
-        "example": "It's a quarter past three."
-      },
-      {
-        "word": "Half past",
-        "translation": "Y media",
-        "example": "It's half past ten."
-      },
-      {
-        "word": "Monday",
-        "translation": "Lunes",
-        "example": "I have class on Monday."
-      },
-      {
-        "word": "Weekend",
-        "translation": "Fin de semana",
-        "example": "I don't have school on the weekend."
-      },
-      {
-        "word": "Birthday",
-        "translation": "Cumpleaños",
-        "example": "My birthday is in June."
-      },
-      {
-        "word": "Month",
-        "translation": "Mes",
-        "example": "What month were you born?"
-      },
-      {
-        "word": "Today",
-        "translation": "Hoy",
-        "example": "Today is Friday."
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Weekend\" mean?",
-        "options": [
-          "Semana",
-          "Fin de semana",
-          "Cumpleaños",
-          "Mes"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Half past\" mean?",
-        "options": [
-          "En punto",
-          "Y cuarto",
-          "Y media",
-          "Menos cuarto"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Birthday\" mean?",
-        "options": [
-          "Cumpleaños",
-          "Hoy",
-          "Mes",
-          "Lunes"
         ]
       }
     ]
@@ -39240,6 +39040,101 @@
     ]
   },
   {
+    "slug": "english-a1-time-and-dates-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "time-and-dates",
+    "title": "Days, Months and Time Words",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 65,
+    "estimatedMinutes": 6,
+    "description": "Words for telling time and talking about dates.",
+    "intro": "Words for telling time and talking about dates.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "O'clock",
+        "translation": "En punto",
+        "example": "It's three o'clock."
+      },
+      {
+        "word": "Quarter past",
+        "translation": "Y cuarto",
+        "example": "It's a quarter past three."
+      },
+      {
+        "word": "Half past",
+        "translation": "Y media",
+        "example": "It's half past ten."
+      },
+      {
+        "word": "Monday",
+        "translation": "Lunes",
+        "example": "I have class on Monday."
+      },
+      {
+        "word": "Weekend",
+        "translation": "Fin de semana",
+        "example": "I don't have school on the weekend."
+      },
+      {
+        "word": "Birthday",
+        "translation": "Cumpleaños",
+        "example": "My birthday is in June."
+      },
+      {
+        "word": "Month",
+        "translation": "Mes",
+        "example": "What month were you born?"
+      },
+      {
+        "word": "Today",
+        "translation": "Hoy",
+        "example": "Today is Friday."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Weekend\" mean?",
+        "options": [
+          "Semana",
+          "Fin de semana",
+          "Cumpleaños",
+          "Mes"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Half past\" mean?",
+        "options": [
+          "En punto",
+          "Y cuarto",
+          "Y media",
+          "Menos cuarto"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Birthday\" mean?",
+        "options": [
+          "Cumpleaños",
+          "Hoy",
+          "Mes",
+          "Lunes"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-health-and-healthy-habits-reading",
     "level": "A2",
     "skill": "reading",
@@ -39324,126 +39219,6 @@
           "Rough and weak-sounding",
           "Very quiet",
           "Happy"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-food-and-drinks-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "food-and-drinks",
-    "title": "Lunch at School",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 70,
-    "estimatedMinutes": 10,
-    "description": "A student chooses what to eat for lunch.",
-    "intro": "A student chooses what to eat for lunch.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Lunch at School",
-      "parts": [
-        "At lunchtime, I usually eat rice, chicken, and some vegetables. My mother cooks a big lunch for the whole family every day. We eat together at the table and talk about our morning. Lunch is my favorite meal of the day.",
-        "I love fruit, especially bananas and mangoes. I eat fruit every afternoon as a snack. I don't like fish very much, but my brother loves it. He eats fish two or three times a week. We don't always like the same food!",
-        "For drinks, I have some water or juice with my meals. I don't drink coffee because it's only for adults. On Fridays, we sometimes have pizza for dinner, and everybody is happy! Pizza with cheese is my favorite kind."
-      ],
-      "questions": [
-        "What does the writer usually eat for lunch?",
-        "What fruit does the writer love?",
-        "What do they eat on Fridays?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "The family eats lunch together.",
-          "The writer eats fruit in the afternoon.",
-          "The writer drinks water or juice with dinner.",
-          "The family eats pizza on Friday."
-        ]
-      },
-      "text": "At lunchtime, I usually eat rice, chicken, and some vegetables. My mother cooks a big lunch for the whole family every day. We eat together at the table and talk about our morning. Lunch is my favorite meal of the day.\n\nI love fruit, especially bananas and mangoes. I eat fruit every afternoon as a snack. I don't like fish very much, but my brother loves it. He eats fish two or three times a week. We don't always like the same food!\n\nFor drinks, I have some water or juice with my meals. I don't drink coffee because it's only for adults. On Fridays, we sometimes have pizza for dinner, and everybody is happy! Pizza with cheese is my favorite kind.\n\nA simple next step is to use one idea from the text during the day. The learner can ask a short question, answer with one complete sentence or describe something nearby. Then they can repeat the same language with a different person or detail. Reusing a familiar pattern is not boring: it is how a new phrase becomes available when it is needed."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does the writer usually eat?",
-        "options": [
-          "Pizza",
-          "Rice, chicken and vegetables",
-          "Only fruit",
-          "Fish and rice"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Who loves fish?",
-        "options": [
-          "The writer",
-          "The brother",
-          "Nobody",
-          "The teacher"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What do they have on Fridays?",
-        "options": [
-          "Fish",
-          "Coffee",
-          "Pizza",
-          "Soup"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "When does the writer eat fruit?",
-        "options": [
-          "In the morning",
-          "Every afternoon",
-          "At night",
-          "Never"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The writer's favorite meal is lunch.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The writer drinks coffee every day.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The brother eats fish two or three times a week.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: We eat together and ___ about our morning.",
-        "options": [
-          "talk",
-          "sleep",
-          "run",
-          "paint"
         ]
       }
     ]
@@ -39943,6 +39718,108 @@
     ]
   },
   {
+    "slug": "english-a1-food-and-drinks-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "food-and-drinks",
+    "title": "The Breakfast of Olympic Athlete Serena Williams",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 70,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "The Breakfast of Olympic Athlete Serena Williams",
+      "parts": [
+        "Serena Williams is an American tennis player. She began playing tennis as a child with her sister Venus. Healthy food helped both sisters prepare for training.",
+        "Williams also followed a plant-based diet for part of her life. Her meals included fruit, vegetables and grains. She said that simple, nutritious food gave her energy.",
+        "During her career, Serena won 23 Grand Slam singles titles. She became a model of strength and determination for athletes around the world."
+      ],
+      "questions": [
+        "What sport does Serena Williams play?",
+        "What food helped Serena prepare for training?",
+        "How many Grand Slam singles titles did she win?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "The family eats lunch together.",
+          "The writer eats fruit in the afternoon.",
+          "The writer drinks water or juice with dinner.",
+          "The family eats pizza on Friday."
+        ]
+      },
+      "text": "Serena Williams is an American tennis player. She began playing tennis as a child with her sister Venus. Healthy food helped both sisters prepare for training.\n\nWilliams also followed a plant-based diet for part of her life. Her meals included fruit, vegetables and grains. She said that simple, nutritious food gave her energy.\n\nDuring her career, Serena won 23 Grand Slam singles titles. She became a model of strength and determination for athletes around the world.",
+      "illustration": {
+        "alt": "Serena Williams preparing for a tennis match"
+      }
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What sport does Serena Williams play?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Serena Williams is an American tennis player. She began playing tennis as a child with her sister Venus. Healthy food helped both sisters prepare for training. Williams also followed a plant-based diet for part of her life. Her meals included fruit, vegetables and grains. She said that simple, nutritious food gave her energy. During her career, Serena won 23 Grand Slam singles titles. She became a model of strength and determination for athletes around the world."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What food helped Serena prepare for training?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Serena Williams is an American tennis player. She began playing tennis as a child with her sister Venus. Healthy food helped both sisters prepare for training. Williams also followed a plant-based diet for part of her life. Her meals included fruit, vegetables and grains. She said that simple, nutritious food gave her energy. During her career, Serena won 23 Grand Slam singles titles. She became a model of strength and determination for athletes around the world."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How many Grand Slam singles titles did she win?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Serena Williams is an American tennis player. She began playing tennis as a child with her sister Venus. Healthy food helped both sisters prepare for training. Williams also followed a plant-based diet for part of her life. Her meals included fruit, vegetables and grains. She said that simple, nutritious food gave her energy. During her career, Serena won 23 Grand Slam singles titles. She became a model of strength and determination for athletes around the world."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Serena Williams is an American tennis player. She began playing tennis as a child with her sister Venus. Healthy food helped both sisters prepare for training. Williams also followed a plant-based diet for part of her life. Her meals included fruit, vegetables and grains. She said that simple, nutritious food gave her energy. During her career, Serena won 23 Grand Slam singles titles. She became a model of strength and determination for athletes around the world."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Serena Williams is an American tennis player. She began playing tennis as a child with her sister Venus. Healthy food helped both sisters prepare for training. Williams also followed a plant-based diet for part of her life. Her meals included fruit, vegetables and grains. She said that simple, nutritious food gave her energy. During her career, Serena won 23 Grand Slam singles titles. She became a model of strength and determination for athletes around the world."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-health-and-healthy-habits-listening",
     "level": "A2",
     "skill": "listening",
@@ -40199,277 +40076,6 @@
           "He feels tired and has difficulty sleeping.",
           "His mother takes him to the doctor in the morning.",
           "Lucas decides to follow the advice because he wants to feel better before an important school activity."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-food-and-drinks-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "food-and-drinks",
-    "title": "Lunch at a Café",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 71,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to a waiter and a customer ordering food and drinks at a restaurant.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "I'd like...",
-      "Would you like...?",
-      "Do you like...?",
-      "I love / I don't like..."
-    ],
-    "vocabulary": [
-      {
-        "word": "Julia",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "small",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "lunch",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "looks",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "chooses",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "chicken",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "Julia goes to a small café for lunch. She looks at the menu and chooses a chicken sandwich and a salad. She also orders a glass of orange juice. Her friend Mark orders a hamburger, French fries, and some water. The café is busy, but the service is fast. Julia likes her sandwich because it is fresh and delicious. Mark enjoys his hamburger too. After lunch, they share a small piece of chocolate cake. They pay the bill and leave the café. It is a simple but very nice lunch.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Lunch at a Café",
-      "mainTranscript": "Julia goes to a small café for lunch. She looks at the menu and chooses a chicken sandwich and a salad. She also orders a glass of orange juice. Her friend Mark orders a hamburger, French fries, and some water. The café is busy, but the service is fast. Julia likes her sandwich because it is fresh and delicious. Mark enjoys his hamburger too. After lunch, they share a small piece of chocolate cake. They pay the bill and leave the café. It is a simple but very nice lunch.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Julia goes to a small café for lunch."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "She looks at the menu and chooses a chicken sandwich and a salad."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "She also orders a glass of orange juice."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Her friend Mark orders a hamburger, French fries, and some water."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "The café is busy, but the service is fast."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Julia likes her sandwich because it is fresh and delicious."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Mark enjoys his hamburger too."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "After lunch, they share a small piece of chocolate cake."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "They pay the bill and leave the café."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "It is a simple but very nice lunch."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "Julia",
-          "small",
-          "lunch",
-          "looks",
-          "chooses",
-          "chicken"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-food-and-drinks-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Julia goes to a small café for lunch."
-              },
-              {
-                "id": "o2",
-                "text": "It is a simple but very nice lunch."
-              },
-              {
-                "id": "o3",
-                "text": "They pay the bill and leave the café."
-              },
-              {
-                "id": "o4",
-                "text": "After lunch, they share a small piece of chocolate cake."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "It is a simple but very nice lunch."
-              },
-              {
-                "id": "o2",
-                "text": "They pay the bill and leave the café."
-              },
-              {
-                "id": "o3",
-                "text": "After lunch, they share a small piece of chocolate cake."
-              },
-              {
-                "id": "o4",
-                "text": "Her friend Mark orders a hamburger, French fries, and some water."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "She looks at the menu and chooses a chicken sandwich and a salad."
-              },
-              {
-                "id": "o2",
-                "text": "She also orders a glass of orange juice."
-              },
-              {
-                "id": "o3",
-                "text": "Mark enjoys his hamburger too."
-              },
-              {
-                "id": "o4",
-                "text": "Julia goes to a small café for lunch."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "She also orders a glass of orange juice."
-              },
-              {
-                "id": "o2",
-                "text": "It is a simple but very nice lunch."
-              },
-              {
-                "id": "o3",
-                "text": "Julia goes to a small café for lunch."
-              },
-              {
-                "id": "o4",
-                "text": "She looks at the menu and chooses a chicken sandwich and a salad."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which detail opens the story?",
-        "options": [
-          "Julia goes to a small café for lunch.",
-          "It is a simple but very nice lunch.",
-          "They pay the bill and leave the café.",
-          "After lunch, they share a small piece of chocolate cake."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What happens next in the story?",
-        "options": [
-          "It is a simple but very nice lunch.",
-          "They pay the bill and leave the café.",
-          "After lunch, they share a small piece of chocolate cake.",
-          "Her friend Mark orders a hamburger, French fries, and some water."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which event happens later in the story?",
-        "options": [
-          "She looks at the menu and chooses a chicken sandwich and a salad.",
-          "She also orders a glass of orange juice.",
-          "Mark enjoys his hamburger too.",
-          "Julia goes to a small café for lunch."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How does the story end?",
-        "options": [
-          "She also orders a glass of orange juice.",
-          "It is a simple but very nice lunch.",
-          "Julia goes to a small café for lunch.",
-          "She looks at the menu and chooses a chicken sandwich and a salad."
         ]
       }
     ]
@@ -41324,6 +40930,277 @@
     ]
   },
   {
+    "slug": "english-a1-food-and-drinks-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "food-and-drinks",
+    "title": "Lunch at a Café",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 71,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to a waiter and a customer ordering food and drinks at a restaurant.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "I'd like...",
+      "Would you like...?",
+      "Do you like...?",
+      "I love / I don't like..."
+    ],
+    "vocabulary": [
+      {
+        "word": "Julia",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "small",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "lunch",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "looks",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "chooses",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "chicken",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "Julia goes to a small café for lunch. She looks at the menu and chooses a chicken sandwich and a salad. She also orders a glass of orange juice. Her friend Mark orders a hamburger, French fries, and some water. The café is busy, but the service is fast. Julia likes her sandwich because it is fresh and delicious. Mark enjoys his hamburger too. After lunch, they share a small piece of chocolate cake. They pay the bill and leave the café. It is a simple but very nice lunch.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Lunch at a Café",
+      "mainTranscript": "Julia goes to a small café for lunch. She looks at the menu and chooses a chicken sandwich and a salad. She also orders a glass of orange juice. Her friend Mark orders a hamburger, French fries, and some water. The café is busy, but the service is fast. Julia likes her sandwich because it is fresh and delicious. Mark enjoys his hamburger too. After lunch, they share a small piece of chocolate cake. They pay the bill and leave the café. It is a simple but very nice lunch.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Julia goes to a small café for lunch."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "She looks at the menu and chooses a chicken sandwich and a salad."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "She also orders a glass of orange juice."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Her friend Mark orders a hamburger, French fries, and some water."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "The café is busy, but the service is fast."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Julia likes her sandwich because it is fresh and delicious."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Mark enjoys his hamburger too."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "After lunch, they share a small piece of chocolate cake."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "They pay the bill and leave the café."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "It is a simple but very nice lunch."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "Julia",
+          "small",
+          "lunch",
+          "looks",
+          "chooses",
+          "chicken"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-food-and-drinks-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Julia goes to a small café for lunch."
+              },
+              {
+                "id": "o2",
+                "text": "It is a simple but very nice lunch."
+              },
+              {
+                "id": "o3",
+                "text": "They pay the bill and leave the café."
+              },
+              {
+                "id": "o4",
+                "text": "After lunch, they share a small piece of chocolate cake."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "It is a simple but very nice lunch."
+              },
+              {
+                "id": "o2",
+                "text": "They pay the bill and leave the café."
+              },
+              {
+                "id": "o3",
+                "text": "After lunch, they share a small piece of chocolate cake."
+              },
+              {
+                "id": "o4",
+                "text": "Her friend Mark orders a hamburger, French fries, and some water."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "She looks at the menu and chooses a chicken sandwich and a salad."
+              },
+              {
+                "id": "o2",
+                "text": "She also orders a glass of orange juice."
+              },
+              {
+                "id": "o3",
+                "text": "Mark enjoys his hamburger too."
+              },
+              {
+                "id": "o4",
+                "text": "Julia goes to a small café for lunch."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "She also orders a glass of orange juice."
+              },
+              {
+                "id": "o2",
+                "text": "It is a simple but very nice lunch."
+              },
+              {
+                "id": "o3",
+                "text": "Julia goes to a small café for lunch."
+              },
+              {
+                "id": "o4",
+                "text": "She looks at the menu and chooses a chicken sandwich and a salad."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "Julia goes to a small café for lunch.",
+          "It is a simple but very nice lunch.",
+          "They pay the bill and leave the café.",
+          "After lunch, they share a small piece of chocolate cake."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "It is a simple but very nice lunch.",
+          "They pay the bill and leave the café.",
+          "After lunch, they share a small piece of chocolate cake.",
+          "Her friend Mark orders a hamburger, French fries, and some water."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "She looks at the menu and chooses a chicken sandwich and a salad.",
+          "She also orders a glass of orange juice.",
+          "Mark enjoys his hamburger too.",
+          "Julia goes to a small café for lunch."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "She also orders a glass of orange juice.",
+          "It is a simple but very nice lunch.",
+          "Julia goes to a small café for lunch.",
+          "She looks at the menu and chooses a chicken sandwich and a salad."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-health-and-healthy-habits-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -41382,59 +41259,6 @@
       {
         "type": "practice",
         "prompt": "Practice the health advice dialogue with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-food-and-drinks-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "food-and-drinks",
-    "title": "Order Food and Drinks",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 72,
-    "estimatedMinutes": 8,
-    "description": "Practice ordering food like at a restaurant.",
-    "intro": "Practice ordering food like at a restaurant.",
-    "mission": "Act out a short restaurant scene: order one food and one drink, and say if you like fruit.",
-    "grammar": "",
-    "phrases": [
-      "I'd like...",
-      "Can I have...?",
-      "I like / I don't like...",
-      "No sugar, please."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "I'd like some rice and chicken, please.",
-        "translation": "Quisiera arroz y pollo, por favor."
-      },
-      {
-        "speaker": "Partner",
-        "line": "Would you like something to drink?",
-        "translation": "¿Algo para tomar?"
-      },
-      {
-        "speaker": "You",
-        "line": "Yes, some juice, please.",
-        "translation": "Sí, jugo, por favor."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Say out loud what food and drink you would like to order at a restaurant."
-      },
-      {
-        "type": "practice",
-        "prompt": "Practice the restaurant dialogue with a partner, then switch roles (waiter/customer)."
       }
     ]
   },
@@ -41724,6 +41548,59 @@
     ]
   },
   {
+    "slug": "english-a1-food-and-drinks-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "food-and-drinks",
+    "title": "Order Food and Drinks",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 72,
+    "estimatedMinutes": 8,
+    "description": "Practice ordering food like at a restaurant.",
+    "intro": "Practice ordering food like at a restaurant.",
+    "mission": "Act out a short restaurant scene: order one food and one drink, and say if you like fruit.",
+    "grammar": "",
+    "phrases": [
+      "I'd like...",
+      "Can I have...?",
+      "I like / I don't like...",
+      "No sugar, please."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "I'd like some rice and chicken, please.",
+        "translation": "Quisiera arroz y pollo, por favor."
+      },
+      {
+        "speaker": "Partner",
+        "line": "Would you like something to drink?",
+        "translation": "¿Algo para tomar?"
+      },
+      {
+        "speaker": "You",
+        "line": "Yes, some juice, please.",
+        "translation": "Sí, jugo, por favor."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Say out loud what food and drink you would like to order at a restaurant."
+      },
+      {
+        "type": "practice",
+        "prompt": "Practice the restaurant dialogue with a partner, then switch roles (waiter/customer)."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-health-and-healthy-habits-writing",
     "level": "A2",
     "skill": "writing",
@@ -41759,45 +41636,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words about your health habits, using should/shouldn't and have to/don't have to at least twice each."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-food-and-drinks-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "food-and-drinks",
-    "title": "Write About Your Favorite Food",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 73,
-    "estimatedMinutes": 12,
-    "description": "Write sentences about food and drinks you like and don't like.",
-    "intro": "Write sentences about food and drinks you like and don't like.",
-    "mission": "Write 3-4 sentences about your favorite food, a food you don't like, and your favorite drink.",
-    "grammar": "",
-    "phrases": [
-      "My favorite food is...",
-      "I like...",
-      "I don't like...",
-      "My favorite drink is..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "My favorite food is pizza. I like fruit, but I don't like fish. My favorite drink is juice.",
-        "translation": "Mi comida favorita es la pizza. Me gusta la fruta, pero no me gusta el pescado. Mi bebida favorita es el jugo."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write 3-4 sentences about the food and drinks you like and don't like."
       }
     ]
   },
@@ -42021,6 +41859,45 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-food-and-drinks-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "food-and-drinks",
+    "title": "Write About Your Favorite Food",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 73,
+    "estimatedMinutes": 12,
+    "description": "Write sentences about food and drinks you like and don't like.",
+    "intro": "Write sentences about food and drinks you like and don't like.",
+    "mission": "Write 3-4 sentences about your favorite food, a food you don't like, and your favorite drink.",
+    "grammar": "",
+    "phrases": [
+      "My favorite food is...",
+      "I like...",
+      "I don't like...",
+      "My favorite drink is..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "My favorite food is pizza. I like fruit, but I don't like fish. My favorite drink is juice.",
+        "translation": "Mi comida favorita es la pizza. Me gusta la fruta, pero no me gusta el pescado. Mi bebida favorita es el jugo."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write 3-4 sentences about the food and drinks you like and don't like."
       }
     ]
   },
@@ -42432,323 +42309,6 @@
           "should",
           "don't have to",
           "has to"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-food-and-drinks-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "food-and-drinks",
-    "title": "Some, Any and Countable/Uncountable Nouns",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 74,
-    "estimatedMinutes": 8,
-    "description": "Learn how to talk about food using some, any, and countable/uncountable nouns.",
-    "intro": "Learn how to talk about food using some, any, and countable/uncountable nouns.",
-    "mission": "",
-    "grammar": "Goal: tell countable and uncountable food nouns apart, and use \"some\" and \"any\" correctly.\n\nRule: countable nouns can be counted one by one (a banana, two bananas); uncountable nouns cannot (rice, water, juice - no plural, no \"a/an\"). \"Some\" is for affirmative sentences and offers; \"any\" is for negatives and most questions.\n\nPattern: Some + noun (affirmative). Any + noun (negative/question). Countable noun + -s for plural; uncountable noun stays the same.\n\nExamples:\n1. I'd like some water.\n2. I have two bananas.\n3. I don't have any juice.\n4. Do you have any bananas?\n5. There is some rice in the bowl.\n6. There aren't any apples left.\n7. Can I have some bread, please?\n8. We don't have any milk.\n\nAffirmative: some + noun. Example: \"I have some rice for lunch.\"\n\nNegative: any + noun (with don't/doesn't/isn't/aren't). Example: \"I don't have any juice.\" \"There isn't any bread.\"\n\nQuestions: usually \"any\" (Do you have any bananas?), but \"some\" appears in polite offers/requests: \"Would you like some water?\" \"Can I have some rice?\"\n\nContractions: don't = do not, doesn't = does not, isn't = is not, aren't = are not (all common before \"any\" in negatives).\n\nCommon mistakes: ✗ \"I have some banana\" → ✓ \"I have some bananas\" (countable plural). ✗ \"I don't have some juice\" → ✓ \"I don't have any juice\" (any in negatives). ✗ \"one rice\" → ✓ \"some rice\" (uncountable nouns have no \"one/a\").\n\nCompare: \"some\" (affirmative/offers) vs \"any\" (negatives/most questions); countable (can say \"how many\": bananas, apples) vs uncountable (can say \"how much\": rice, water, juice).\n\nMini practice: complete with some/any. \"I'd like ___ chicken, please.\" → some. \"We don't have ___ vegetables.\" → any. \"Do you want ___ fruit?\" → some (an offer).\n\nSummary: use \"some\" in affirmative sentences and polite offers, \"any\" in negatives and regular questions; remember countable nouns can be plural but uncountable nouns cannot.",
-    "phrases": [
-      "some water",
-      "any juice",
-      "one banana / two bananas",
-      "I'd like some..."
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-food-and-drinks-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "I'd like ___ rice, please.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "some"
-              },
-              {
-                "id": "o2",
-                "text": "any"
-              },
-              {
-                "id": "o3",
-                "text": "a"
-              },
-              {
-                "id": "o4",
-                "text": "many"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "I don't have ___ juice at home.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "some"
-              },
-              {
-                "id": "o2",
-                "text": "any"
-              },
-              {
-                "id": "o3",
-                "text": "a"
-              },
-              {
-                "id": "o4",
-                "text": "an"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which word can we count? \"I have two ___.\"",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "water"
-              },
-              {
-                "id": "o2",
-                "text": "rice"
-              },
-              {
-                "id": "o3",
-                "text": "juice"
-              },
-              {
-                "id": "o4",
-                "text": "bananas"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Do you have ___ bananas?",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "some"
-              },
-              {
-                "id": "o2",
-                "text": "any"
-              },
-              {
-                "id": "o3",
-                "text": "a"
-              },
-              {
-                "id": "o4",
-                "text": "the"
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"I have some banana.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "It should be \"any banana\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"some bananas\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"a bananas\""
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Choose the correct sentence.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I don't have some milk."
-              },
-              {
-                "id": "o2",
-                "text": "I don't have any milk."
-              },
-              {
-                "id": "o3",
-                "text": "I don't have a milk."
-              },
-              {
-                "id": "o4",
-                "text": "I don't have milks."
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "A polite offer: \"Would you like ___ water?\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "any"
-              },
-              {
-                "id": "o2",
-                "text": "some"
-              },
-              {
-                "id": "o3",
-                "text": "a"
-              },
-              {
-                "id": "o4",
-                "text": "many"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "Which noun is uncountable?",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "apple"
-              },
-              {
-                "id": "o2",
-                "text": "rice"
-              },
-              {
-                "id": "o3",
-                "text": "banana"
-              },
-              {
-                "id": "o4",
-                "text": "egg"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "There ___ any apples left.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "isn't"
-              },
-              {
-                "id": "o2",
-                "text": "aren't"
-              },
-              {
-                "id": "o3",
-                "text": "don't"
-              },
-              {
-                "id": "o4",
-                "text": "doesn't"
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "Choose the sentence equivalent to \"We have zero milk at home.\"",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "We don't have any milk."
-              },
-              {
-                "id": "o2",
-                "text": "We have some milk."
-              },
-              {
-                "id": "o3",
-                "text": "We have a milk."
-              },
-              {
-                "id": "o4",
-                "text": "We have any milk."
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "I'd like ___ rice, please.",
-        "options": [
-          "some",
-          "any",
-          "a",
-          "many"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "I don't have ___ juice at home.",
-        "options": [
-          "some",
-          "any",
-          "a",
-          "an"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which word can we count? \"I have two ___.\"",
-        "options": [
-          "water",
-          "rice",
-          "bananas",
-          "juice"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Do you have ___ bananas?",
-        "options": [
-          "some",
-          "any",
-          "a",
-          "the"
         ]
       }
     ]
@@ -44062,6 +43622,323 @@
     ]
   },
   {
+    "slug": "english-a1-food-and-drinks-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "food-and-drinks",
+    "title": "Some, Any and Countable/Uncountable Nouns",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 74,
+    "estimatedMinutes": 8,
+    "description": "Learn how to talk about food using some, any, and countable/uncountable nouns.",
+    "intro": "Learn how to talk about food using some, any, and countable/uncountable nouns.",
+    "mission": "",
+    "grammar": "Goal: tell countable and uncountable food nouns apart, and use \"some\" and \"any\" correctly.\n\nRule: countable nouns can be counted one by one (a banana, two bananas); uncountable nouns cannot (rice, water, juice - no plural, no \"a/an\"). \"Some\" is for affirmative sentences and offers; \"any\" is for negatives and most questions.\n\nPattern: Some + noun (affirmative). Any + noun (negative/question). Countable noun + -s for plural; uncountable noun stays the same.\n\nExamples:\n1. I'd like some water.\n2. I have two bananas.\n3. I don't have any juice.\n4. Do you have any bananas?\n5. There is some rice in the bowl.\n6. There aren't any apples left.\n7. Can I have some bread, please?\n8. We don't have any milk.\n\nAffirmative: some + noun. Example: \"I have some rice for lunch.\"\n\nNegative: any + noun (with don't/doesn't/isn't/aren't). Example: \"I don't have any juice.\" \"There isn't any bread.\"\n\nQuestions: usually \"any\" (Do you have any bananas?), but \"some\" appears in polite offers/requests: \"Would you like some water?\" \"Can I have some rice?\"\n\nContractions: don't = do not, doesn't = does not, isn't = is not, aren't = are not (all common before \"any\" in negatives).\n\nCommon mistakes: ✗ \"I have some banana\" → ✓ \"I have some bananas\" (countable plural). ✗ \"I don't have some juice\" → ✓ \"I don't have any juice\" (any in negatives). ✗ \"one rice\" → ✓ \"some rice\" (uncountable nouns have no \"one/a\").\n\nCompare: \"some\" (affirmative/offers) vs \"any\" (negatives/most questions); countable (can say \"how many\": bananas, apples) vs uncountable (can say \"how much\": rice, water, juice).\n\nMini practice: complete with some/any. \"I'd like ___ chicken, please.\" → some. \"We don't have ___ vegetables.\" → any. \"Do you want ___ fruit?\" → some (an offer).\n\nSummary: use \"some\" in affirmative sentences and polite offers, \"any\" in negatives and regular questions; remember countable nouns can be plural but uncountable nouns cannot.",
+    "phrases": [
+      "some water",
+      "any juice",
+      "one banana / two bananas",
+      "I'd like some..."
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-food-and-drinks-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "I'd like ___ rice, please.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "some"
+              },
+              {
+                "id": "o2",
+                "text": "any"
+              },
+              {
+                "id": "o3",
+                "text": "a"
+              },
+              {
+                "id": "o4",
+                "text": "many"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "I don't have ___ juice at home.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "some"
+              },
+              {
+                "id": "o2",
+                "text": "any"
+              },
+              {
+                "id": "o3",
+                "text": "a"
+              },
+              {
+                "id": "o4",
+                "text": "an"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which word can we count? \"I have two ___.\"",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "water"
+              },
+              {
+                "id": "o2",
+                "text": "rice"
+              },
+              {
+                "id": "o3",
+                "text": "juice"
+              },
+              {
+                "id": "o4",
+                "text": "bananas"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Do you have ___ bananas?",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "some"
+              },
+              {
+                "id": "o2",
+                "text": "any"
+              },
+              {
+                "id": "o3",
+                "text": "a"
+              },
+              {
+                "id": "o4",
+                "text": "the"
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"I have some banana.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "It should be \"any banana\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"some bananas\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"a bananas\""
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Choose the correct sentence.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I don't have some milk."
+              },
+              {
+                "id": "o2",
+                "text": "I don't have any milk."
+              },
+              {
+                "id": "o3",
+                "text": "I don't have a milk."
+              },
+              {
+                "id": "o4",
+                "text": "I don't have milks."
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "A polite offer: \"Would you like ___ water?\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "any"
+              },
+              {
+                "id": "o2",
+                "text": "some"
+              },
+              {
+                "id": "o3",
+                "text": "a"
+              },
+              {
+                "id": "o4",
+                "text": "many"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "Which noun is uncountable?",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "apple"
+              },
+              {
+                "id": "o2",
+                "text": "rice"
+              },
+              {
+                "id": "o3",
+                "text": "banana"
+              },
+              {
+                "id": "o4",
+                "text": "egg"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "There ___ any apples left.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "isn't"
+              },
+              {
+                "id": "o2",
+                "text": "aren't"
+              },
+              {
+                "id": "o3",
+                "text": "don't"
+              },
+              {
+                "id": "o4",
+                "text": "doesn't"
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "Choose the sentence equivalent to \"We have zero milk at home.\"",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "We don't have any milk."
+              },
+              {
+                "id": "o2",
+                "text": "We have some milk."
+              },
+              {
+                "id": "o3",
+                "text": "We have a milk."
+              },
+              {
+                "id": "o4",
+                "text": "We have any milk."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "I'd like ___ rice, please.",
+        "options": [
+          "some",
+          "any",
+          "a",
+          "many"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "I don't have ___ juice at home.",
+        "options": [
+          "some",
+          "any",
+          "a",
+          "an"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which word can we count? \"I have two ___.\"",
+        "options": [
+          "water",
+          "rice",
+          "bananas",
+          "juice"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Do you have ___ bananas?",
+        "options": [
+          "some",
+          "any",
+          "a",
+          "the"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-health-and-healthy-habits-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -44342,101 +44219,6 @@
           "Stay in shape",
           "Take a temperature",
           "Have a symptom"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-food-and-drinks-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "food-and-drinks",
-    "title": "Food and Drink Words",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 75,
-    "estimatedMinutes": 6,
-    "description": "Common words for food and drinks.",
-    "intro": "Common words for food and drinks.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Rice",
-        "translation": "Arroz",
-        "example": "I usually eat rice for lunch."
-      },
-      {
-        "word": "Chicken",
-        "translation": "Pollo",
-        "example": "She likes chicken with vegetables."
-      },
-      {
-        "word": "Fruit",
-        "translation": "Fruta",
-        "example": "I love fruit, especially mangoes."
-      },
-      {
-        "word": "Vegetables",
-        "translation": "Verduras",
-        "example": "Vegetables are good for you."
-      },
-      {
-        "word": "Water",
-        "translation": "Agua",
-        "example": "Can I have some water, please?"
-      },
-      {
-        "word": "Juice",
-        "translation": "Jugo",
-        "example": "I like orange juice."
-      },
-      {
-        "word": "Breakfast",
-        "translation": "Desayuno",
-        "example": "What do you eat for breakfast?"
-      },
-      {
-        "word": "Hungry",
-        "translation": "Tener hambre",
-        "example": "I am hungry, let's eat."
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Vegetables\" mean?",
-        "options": [
-          "Verduras",
-          "Fruta",
-          "Pollo",
-          "Arroz"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Hungry\" mean?",
-        "options": [
-          "Tener sed",
-          "Tener hambre",
-          "Comer",
-          "Beber"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Juice\" mean?",
-        "options": [
-          "Agua",
-          "Leche",
-          "Jugo",
-          "Café"
         ]
       }
     ]
@@ -45698,6 +45480,101 @@
     ]
   },
   {
+    "slug": "english-a1-food-and-drinks-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "food-and-drinks",
+    "title": "Food and Drink Words",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 75,
+    "estimatedMinutes": 6,
+    "description": "Common words for food and drinks.",
+    "intro": "Common words for food and drinks.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "Rice",
+        "translation": "Arroz",
+        "example": "I usually eat rice for lunch."
+      },
+      {
+        "word": "Chicken",
+        "translation": "Pollo",
+        "example": "She likes chicken with vegetables."
+      },
+      {
+        "word": "Fruit",
+        "translation": "Fruta",
+        "example": "I love fruit, especially mangoes."
+      },
+      {
+        "word": "Vegetables",
+        "translation": "Verduras",
+        "example": "Vegetables are good for you."
+      },
+      {
+        "word": "Water",
+        "translation": "Agua",
+        "example": "Can I have some water, please?"
+      },
+      {
+        "word": "Juice",
+        "translation": "Jugo",
+        "example": "I like orange juice."
+      },
+      {
+        "word": "Breakfast",
+        "translation": "Desayuno",
+        "example": "What do you eat for breakfast?"
+      },
+      {
+        "word": "Hungry",
+        "translation": "Tener hambre",
+        "example": "I am hungry, let's eat."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Vegetables\" mean?",
+        "options": [
+          "Verduras",
+          "Fruta",
+          "Pollo",
+          "Arroz"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Hungry\" mean?",
+        "options": [
+          "Tener sed",
+          "Tener hambre",
+          "Comer",
+          "Beber"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Juice\" mean?",
+        "options": [
+          "Agua",
+          "Leche",
+          "Jugo",
+          "Café"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-plans-and-celebrations-reading",
     "level": "A2",
     "skill": "reading",
@@ -45782,126 +45659,6 @@
           "Stops moving for a moment, from surprise",
           "Runs away",
           "Starts dancing"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-home-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "my-home",
-    "title": "My House",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 80,
-    "estimatedMinutes": 10,
-    "description": "Discover the rooms in a home.",
-    "intro": "Discover the rooms in a home.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "My House",
-      "parts": [
-        "My house has five rooms: a kitchen, a living room, two bedrooms, and a bathroom. The kitchen is next to the living room, and it is always warm because my mother cooks there every day. Our house is small, but very comfortable.",
-        "In my bedroom, there is a bed, a desk, and a small closet. My bed is next to the window, so I can see the garden. I keep my clothes in the closet and my books on the desk. I share my bedroom with my sister.",
-        "My favorite room is the living room because there is a big sofa and a television. We watch movies there on weekends. Our cat, Luna, is usually under the table in the kitchen, but sometimes she sleeps on the sofa too. I love my home."
-      ],
-      "questions": [
-        "How many rooms does the house have?",
-        "What is in the writer's bedroom?",
-        "Where is the cat usually?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "The writer wakes up in her bedroom.",
-          "Mother cooks in the warm kitchen.",
-          "The family watches a movie in the living room.",
-          "Luna the cat sleeps under the kitchen table."
-        ]
-      },
-      "text": "My house has five rooms: a kitchen, a living room, two bedrooms, and a bathroom. The kitchen is next to the living room, and it is always warm because my mother cooks there every day. Our house is small, but very comfortable.\n\nIn my bedroom, there is a bed, a desk, and a small closet. My bed is next to the window, so I can see the garden. I keep my clothes in the closet and my books on the desk. I share my bedroom with my sister.\n\nMy favorite room is the living room because there is a big sofa and a television. We watch movies there on weekends. Our cat, Luna, is usually under the table in the kitchen, but sometimes she sleeps on the sofa too. I love my home.\n\nA simple next step is to use one idea from the text during the day. The learner can ask a short question, answer with one complete sentence or describe something nearby. Then they can repeat the same language with a different person or detail. Reusing a familiar pattern is not boring: it is how a new phrase becomes available when it is needed."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "How many bedrooms are there?",
-        "options": [
-          "One",
-          "Two",
-          "Three",
-          "Four"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What is the favorite room?",
-        "options": [
-          "The kitchen",
-          "The bedroom",
-          "The living room",
-          "The bathroom"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Where is Luna the cat usually?",
-        "options": [
-          "On the bed",
-          "Under the table",
-          "In the closet",
-          "On the sofa"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Who does the writer share a bedroom with?",
-        "options": [
-          "Her mother",
-          "Her sister",
-          "Her father",
-          "Nobody"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The kitchen is always warm.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The house has ten rooms.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The family watches movies in the living room.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: Our house is small, but very ___.",
-        "options": [
-          "comfortable",
-          "cold",
-          "empty",
-          "dangerous"
         ]
       }
     ]
@@ -46401,6 +46158,108 @@
     ]
   },
   {
+    "slug": "english-a1-my-home-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "my-home",
+    "title": "Frida Kahlo and the Blue House",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 80,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "Frida Kahlo and the Blue House",
+      "parts": [
+        "Frida Kahlo was born in Mexico City in 1907. The Blue House was her family home. It is now a museum that visitors can enter.",
+        "Kahlo spent much of her life in this house. She painted self-portraits and scenes inspired by Mexican culture. Her art is known around the world.",
+        "The rooms of the house show her paintings and personal objects. Visitors can learn about her life, her art and the history of Mexico."
+      ],
+      "questions": [
+        "Where was Frida Kahlo born?",
+        "What is the Blue House now?",
+        "What kind of art is she famous for?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "The writer wakes up in her bedroom.",
+          "Mother cooks in the warm kitchen.",
+          "The family watches a movie in the living room.",
+          "Luna the cat sleeps under the kitchen table."
+        ]
+      },
+      "text": "Frida Kahlo was born in Mexico City in 1907. The Blue House was her family home. It is now a museum that visitors can enter.\n\nKahlo spent much of her life in this house. She painted self-portraits and scenes inspired by Mexican culture. Her art is known around the world.\n\nThe rooms of the house show her paintings and personal objects. Visitors can learn about her life, her art and the history of Mexico.",
+      "illustration": {
+        "alt": "The colorful Blue House of Frida Kahlo"
+      }
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Where was Frida Kahlo born?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Frida Kahlo was born in Mexico City in 1907. The Blue House was her family home. It is now a museum that visitors can enter. Kahlo spent much of her life in this house. She painted self-portraits and scenes inspired by Mexican culture. Her art is known around the world. The rooms of the house show her paintings and personal objects. Visitors can learn about her life, her art and the history of Mexico."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the Blue House now?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Frida Kahlo was born in Mexico City in 1907. The Blue House was her family home. It is now a museum that visitors can enter. Kahlo spent much of her life in this house. She painted self-portraits and scenes inspired by Mexican culture. Her art is known around the world. The rooms of the house show her paintings and personal objects. Visitors can learn about her life, her art and the history of Mexico."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What kind of art is she famous for?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Frida Kahlo was born in Mexico City in 1907. The Blue House was her family home. It is now a museum that visitors can enter. Kahlo spent much of her life in this house. She painted self-portraits and scenes inspired by Mexican culture. Her art is known around the world. The rooms of the house show her paintings and personal objects. Visitors can learn about her life, her art and the history of Mexico."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Frida Kahlo was born in Mexico City in 1907. The Blue House was her family home. It is now a museum that visitors can enter. Kahlo spent much of her life in this house. She painted self-portraits and scenes inspired by Mexican culture. Her art is known around the world. The rooms of the house show her paintings and personal objects. Visitors can learn about her life, her art and the history of Mexico."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Frida Kahlo was born in Mexico City in 1907. The Blue House was her family home. It is now a museum that visitors can enter. Kahlo spent much of her life in this house. She painted self-portraits and scenes inspired by Mexican culture. Her art is known around the world. The rooms of the house show her paintings and personal objects. Visitors can learn about her life, her art and the history of Mexico."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-plans-and-celebrations-listening",
     "level": "A2",
     "skill": "listening",
@@ -46662,277 +46521,6 @@
           "They book a small room at the community center for Saturday evening.",
           "About twenty people are coming, and everyone must arrive before Daniel.",
           "They hope the surprise will make him feel very special."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-home-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "my-home",
-    "title": "Where Is My Backpack?",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 81,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to Marco asking his mother where his backpack is before school.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "Where is my...?",
-      "Is it under/next to...?",
-      "It's in the...",
-      "It's here!"
-    ],
-    "vocabulary": [
-      {
-        "word": "Lucas",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "getting",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "ready",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "school",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "cannot",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "backpack",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "Lucas is getting ready for school, but he cannot find his backpack. He looks in his bedroom, under the bed, and next to his desk. The backpack is not there. He goes to the living room and looks behind the sofa. It is not there either. Then he checks the kitchen. His backpack is under the kitchen table, next to a chair. Lucas remembers that he did his homework there last night. He puts his books inside the backpack and leaves quickly. He does not want to be late for school.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Where Is My Backpack?",
-      "mainTranscript": "Lucas is getting ready for school, but he cannot find his backpack. He looks in his bedroom, under the bed, and next to his desk. The backpack is not there. He goes to the living room and looks behind the sofa. It is not there either. Then he checks the kitchen. His backpack is under the kitchen table, next to a chair. Lucas remembers that he did his homework there last night. He puts his books inside the backpack and leaves quickly. He does not want to be late for school.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Lucas is getting ready for school, but he cannot find his backpack."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "He looks in his bedroom, under the bed, and next to his desk."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "The backpack is not there."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "He goes to the living room and looks behind the sofa."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "It is not there either."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Then he checks the kitchen."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "His backpack is under the kitchen table, next to a chair."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Lucas remembers that he did his homework there last night."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "He puts his books inside the backpack and leaves quickly."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "He does not want to be late for school."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "Lucas",
-          "getting",
-          "ready",
-          "school",
-          "cannot",
-          "backpack"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-my-home-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Lucas is getting ready for school, but he cannot find his backpack."
-              },
-              {
-                "id": "o2",
-                "text": "He does not want to be late for school."
-              },
-              {
-                "id": "o3",
-                "text": "He puts his books inside the backpack and leaves quickly."
-              },
-              {
-                "id": "o4",
-                "text": "Lucas remembers that he did his homework there last night."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "He does not want to be late for school."
-              },
-              {
-                "id": "o2",
-                "text": "He puts his books inside the backpack and leaves quickly."
-              },
-              {
-                "id": "o3",
-                "text": "Lucas remembers that he did his homework there last night."
-              },
-              {
-                "id": "o4",
-                "text": "He goes to the living room and looks behind the sofa."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "He looks in his bedroom, under the bed, and next to his desk."
-              },
-              {
-                "id": "o2",
-                "text": "The backpack is not there."
-              },
-              {
-                "id": "o3",
-                "text": "His backpack is under the kitchen table, next to a chair."
-              },
-              {
-                "id": "o4",
-                "text": "Lucas is getting ready for school, but he cannot find his backpack."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "The backpack is not there."
-              },
-              {
-                "id": "o2",
-                "text": "He does not want to be late for school."
-              },
-              {
-                "id": "o3",
-                "text": "Lucas is getting ready for school, but he cannot find his backpack."
-              },
-              {
-                "id": "o4",
-                "text": "He looks in his bedroom, under the bed, and next to his desk."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which detail opens the story?",
-        "options": [
-          "Lucas is getting ready for school, but he cannot find his backpack.",
-          "He does not want to be late for school.",
-          "He puts his books inside the backpack and leaves quickly.",
-          "Lucas remembers that he did his homework there last night."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What happens next in the story?",
-        "options": [
-          "He does not want to be late for school.",
-          "He puts his books inside the backpack and leaves quickly.",
-          "Lucas remembers that he did his homework there last night.",
-          "He goes to the living room and looks behind the sofa."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which event happens later in the story?",
-        "options": [
-          "He looks in his bedroom, under the bed, and next to his desk.",
-          "The backpack is not there.",
-          "His backpack is under the kitchen table, next to a chair.",
-          "Lucas is getting ready for school, but he cannot find his backpack."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How does the story end?",
-        "options": [
-          "The backpack is not there.",
-          "He does not want to be late for school.",
-          "Lucas is getting ready for school, but he cannot find his backpack.",
-          "He looks in his bedroom, under the bed, and next to his desk."
         ]
       }
     ]
@@ -47787,6 +47375,277 @@
     ]
   },
   {
+    "slug": "english-a1-my-home-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "my-home",
+    "title": "Where Is My Backpack?",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 81,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to Marco asking his mother where his backpack is before school.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "Where is my...?",
+      "Is it under/next to...?",
+      "It's in the...",
+      "It's here!"
+    ],
+    "vocabulary": [
+      {
+        "word": "Lucas",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "getting",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "ready",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "school",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "cannot",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "backpack",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "Lucas is getting ready for school, but he cannot find his backpack. He looks in his bedroom, under the bed, and next to his desk. The backpack is not there. He goes to the living room and looks behind the sofa. It is not there either. Then he checks the kitchen. His backpack is under the kitchen table, next to a chair. Lucas remembers that he did his homework there last night. He puts his books inside the backpack and leaves quickly. He does not want to be late for school.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Where Is My Backpack?",
+      "mainTranscript": "Lucas is getting ready for school, but he cannot find his backpack. He looks in his bedroom, under the bed, and next to his desk. The backpack is not there. He goes to the living room and looks behind the sofa. It is not there either. Then he checks the kitchen. His backpack is under the kitchen table, next to a chair. Lucas remembers that he did his homework there last night. He puts his books inside the backpack and leaves quickly. He does not want to be late for school.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Lucas is getting ready for school, but he cannot find his backpack."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "He looks in his bedroom, under the bed, and next to his desk."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "The backpack is not there."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "He goes to the living room and looks behind the sofa."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "It is not there either."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Then he checks the kitchen."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "His backpack is under the kitchen table, next to a chair."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Lucas remembers that he did his homework there last night."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "He puts his books inside the backpack and leaves quickly."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "He does not want to be late for school."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "Lucas",
+          "getting",
+          "ready",
+          "school",
+          "cannot",
+          "backpack"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-my-home-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Lucas is getting ready for school, but he cannot find his backpack."
+              },
+              {
+                "id": "o2",
+                "text": "He does not want to be late for school."
+              },
+              {
+                "id": "o3",
+                "text": "He puts his books inside the backpack and leaves quickly."
+              },
+              {
+                "id": "o4",
+                "text": "Lucas remembers that he did his homework there last night."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "He does not want to be late for school."
+              },
+              {
+                "id": "o2",
+                "text": "He puts his books inside the backpack and leaves quickly."
+              },
+              {
+                "id": "o3",
+                "text": "Lucas remembers that he did his homework there last night."
+              },
+              {
+                "id": "o4",
+                "text": "He goes to the living room and looks behind the sofa."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "He looks in his bedroom, under the bed, and next to his desk."
+              },
+              {
+                "id": "o2",
+                "text": "The backpack is not there."
+              },
+              {
+                "id": "o3",
+                "text": "His backpack is under the kitchen table, next to a chair."
+              },
+              {
+                "id": "o4",
+                "text": "Lucas is getting ready for school, but he cannot find his backpack."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "The backpack is not there."
+              },
+              {
+                "id": "o2",
+                "text": "He does not want to be late for school."
+              },
+              {
+                "id": "o3",
+                "text": "Lucas is getting ready for school, but he cannot find his backpack."
+              },
+              {
+                "id": "o4",
+                "text": "He looks in his bedroom, under the bed, and next to his desk."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "Lucas is getting ready for school, but he cannot find his backpack.",
+          "He does not want to be late for school.",
+          "He puts his books inside the backpack and leaves quickly.",
+          "Lucas remembers that he did his homework there last night."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "He does not want to be late for school.",
+          "He puts his books inside the backpack and leaves quickly.",
+          "Lucas remembers that he did his homework there last night.",
+          "He goes to the living room and looks behind the sofa."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "He looks in his bedroom, under the bed, and next to his desk.",
+          "The backpack is not there.",
+          "His backpack is under the kitchen table, next to a chair.",
+          "Lucas is getting ready for school, but he cannot find his backpack."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "The backpack is not there.",
+          "He does not want to be late for school.",
+          "Lucas is getting ready for school, but he cannot find his backpack.",
+          "He looks in his bedroom, under the bed, and next to his desk."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-plans-and-celebrations-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -47845,59 +47704,6 @@
       {
         "type": "practice",
         "prompt": "Practice the party-planning dialogue with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-home-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "my-home",
-    "title": "Describe Your Room",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 82,
-    "estimatedMinutes": 8,
-    "description": "Practice describing where things are in your room.",
-    "intro": "Practice describing where things are in your room.",
-    "mission": "Describe your bedroom to a partner: name two things in it and where they are.",
-    "grammar": "",
-    "phrases": [
-      "There is a... in my room.",
-      "It's next to/under/on the...",
-      "My favorite room is...",
-      "Where is your...?"
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "There is a bed and a desk in my room.",
-        "translation": "Hay una cama y un escritorio en mi habitación."
-      },
-      {
-        "speaker": "Partner",
-        "line": "Where is the desk?",
-        "translation": "¿Dónde está el escritorio?"
-      },
-      {
-        "speaker": "You",
-        "line": "It's next to the window.",
-        "translation": "Está al lado de la ventana."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Describe your bedroom out loud: name two objects and where they are."
-      },
-      {
-        "type": "practice",
-        "prompt": "Ask a partner \"What is your favorite room?\" and why."
       }
     ]
   },
@@ -48187,6 +47993,59 @@
     ]
   },
   {
+    "slug": "english-a1-my-home-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "my-home",
+    "title": "Describe Your Room",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 82,
+    "estimatedMinutes": 8,
+    "description": "Practice describing where things are in your room.",
+    "intro": "Practice describing where things are in your room.",
+    "mission": "Describe your bedroom to a partner: name two things in it and where they are.",
+    "grammar": "",
+    "phrases": [
+      "There is a... in my room.",
+      "It's next to/under/on the...",
+      "My favorite room is...",
+      "Where is your...?"
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "There is a bed and a desk in my room.",
+        "translation": "Hay una cama y un escritorio en mi habitación."
+      },
+      {
+        "speaker": "Partner",
+        "line": "Where is the desk?",
+        "translation": "¿Dónde está el escritorio?"
+      },
+      {
+        "speaker": "You",
+        "line": "It's next to the window.",
+        "translation": "Está al lado de la ventana."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Describe your bedroom out loud: name two objects and where they are."
+      },
+      {
+        "type": "practice",
+        "prompt": "Ask a partner \"What is your favorite room?\" and why."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-plans-and-celebrations-writing",
     "level": "A2",
     "skill": "writing",
@@ -48222,45 +48081,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words about a celebration you are planning, using going to for plans and will at least once for a spontaneous decision or offer."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-home-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "my-home",
-    "title": "Write About Your House",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 83,
-    "estimatedMinutes": 12,
-    "description": "Write sentences describing the rooms in your house.",
-    "intro": "Write sentences describing the rooms in your house.",
-    "mission": "Write 4 sentences describing your house: how many rooms, your favorite room, and where one piece of furniture is.",
-    "grammar": "",
-    "phrases": [
-      "My house has...",
-      "My favorite room is...",
-      "There is a...",
-      "It's in/next to/under..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "My house has four rooms. My favorite room is the living room. There is a big sofa next to the window.",
-        "translation": "Mi casa tiene cuatro habitaciones. Mi habitación favorita es la sala. Hay un sofá grande al lado de la ventana."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write 4 sentences describing your house, your favorite room, and where one object is."
       }
     ]
   },
@@ -48484,6 +48304,45 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-my-home-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "my-home",
+    "title": "Write About Your House",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 83,
+    "estimatedMinutes": 12,
+    "description": "Write sentences describing the rooms in your house.",
+    "intro": "Write sentences describing the rooms in your house.",
+    "mission": "Write 4 sentences describing your house: how many rooms, your favorite room, and where one piece of furniture is.",
+    "grammar": "",
+    "phrases": [
+      "My house has...",
+      "My favorite room is...",
+      "There is a...",
+      "It's in/next to/under..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "My house has four rooms. My favorite room is the living room. There is a big sofa next to the window.",
+        "translation": "Mi casa tiene cuatro habitaciones. Mi habitación favorita es la sala. Hay un sofá grande al lado de la ventana."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write 4 sentences describing your house, your favorite room, and where one object is."
       }
     ]
   },
@@ -48895,323 +48754,6 @@
           "am going to",
           "am",
           "do"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-home-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "my-home",
-    "title": "Prepositions of Place",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 84,
-    "estimatedMinutes": 8,
-    "description": "Learn in, on, under, next to, and behind to describe where things are.",
-    "intro": "Learn in, on, under, next to, and behind to describe where things are.",
-    "mission": "",
-    "grammar": "Goal: describe where things are in a house using prepositions of place.\n\nRule: prepositions of place tell us the exact position of something: in (inside), on (on top of a surface), under (below), next to (at the side of), behind (at the back of).\n\nPattern: Subject + is/are + preposition + the + place/object.\n\nExamples:\n1. The cat is under the table.\n2. My backpack is next to the sofa.\n3. My books are on the desk.\n4. My clothes are in the closet.\n5. The lamp is behind the TV.\n6. My bed is next to the window.\n7. The keys are on the table.\n8. The shoes are under the bed.\n\nAffirmative: subject + is/are + preposition + place. Example: \"The sofa is in the living room.\"\n\nNegative: subject + isn't/aren't + preposition + place. Example: \"The cat isn't under the bed.\" \"The books aren't on the table.\"\n\nQuestions: \"Where is/are...?\" Example: \"Where is my backpack?\" - \"It's next to the sofa.\" \"Where are my shoes?\" - \"They're under the bed.\"\n\nContractions: it's = it is, they're = they are, isn't = is not, aren't = are not.\n\nCommon mistakes: ✗ \"The cat is in the table\" → ✓ \"The cat is under the table\" (in means inside something, not on top or below). ✗ \"My backpack is at next to the sofa\" → ✓ \"My backpack is next to the sofa\" (no extra \"at\" needed). ✗ \"Where my backpack is?\" → ✓ \"Where is my backpack?\" (verb before subject in questions).\n\nCompare: \"in\" = inside a closed space (in the closet); \"on\" = touching a surface from above (on the table); \"under\" = below something (under the bed); \"next to\" = beside; \"behind\" = at the back.\n\nMini practice: complete with in/on/under/next to/behind. \"My shoes are ___ the bed.\" → under. \"The lamp is ___ the desk.\" → on. \"My room is ___ the bathroom.\" → next to.\n\nSummary: use in/on/under/next to/behind + the + place to say exactly where something is, and ask with \"Where is/are...?\" to find out.",
-    "phrases": [
-      "in the kitchen",
-      "on the table",
-      "under the bed",
-      "next to the door"
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-my-home-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "The cat is ___ the table. (below it)",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "on"
-              },
-              {
-                "id": "o2",
-                "text": "in"
-              },
-              {
-                "id": "o3",
-                "text": "under"
-              },
-              {
-                "id": "o4",
-                "text": "next to"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "My books are ___ the desk. (on top of it)",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "under"
-              },
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "behind"
-              },
-              {
-                "id": "o4",
-                "text": "in"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "The backpack is ___ the sofa. (at the side of it)",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "under"
-              },
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "next to"
-              },
-              {
-                "id": "o4",
-                "text": "in"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "My clothes are ___ the closet. (inside it)",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "in"
-              },
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "under"
-              },
-              {
-                "id": "o4",
-                "text": "next to"
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"The cat is in the table.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "It should be \"on the table\" or \"under the table\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"the cat are\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"table in the cat\""
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Choose the correct negative sentence.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "The cat don't under the bed."
-              },
-              {
-                "id": "o2",
-                "text": "The cat isn't under the bed."
-              },
-              {
-                "id": "o3",
-                "text": "The cat not is under the bed."
-              },
-              {
-                "id": "o4",
-                "text": "The cat aren't under the bed."
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "Which question is correct?",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Where my backpack is?"
-              },
-              {
-                "id": "o2",
-                "text": "Where is my backpack?"
-              },
-              {
-                "id": "o3",
-                "text": "My backpack where is?"
-              },
-              {
-                "id": "o4",
-                "text": "Is where my backpack?"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "A: \"Where are my shoes?\" B: \"They're ___ the bed.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "under"
-              },
-              {
-                "id": "o2",
-                "text": "is under"
-              },
-              {
-                "id": "o3",
-                "text": "are under"
-              },
-              {
-                "id": "o4",
-                "text": "under is"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "The lamp is ___ the TV. (at the back of it)",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "next to"
-              },
-              {
-                "id": "o2",
-                "text": "on"
-              },
-              {
-                "id": "o3",
-                "text": "under"
-              },
-              {
-                "id": "o4",
-                "text": "behind"
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "Choose the sentence equivalent to \"The sofa is inside the living room.\"",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "The sofa is on the living room."
-              },
-              {
-                "id": "o2",
-                "text": "The sofa is in the living room."
-              },
-              {
-                "id": "o3",
-                "text": "The sofa is under the living room."
-              },
-              {
-                "id": "o4",
-                "text": "The sofa is next the living room."
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "The cat is ___ the table. (below it)",
-        "options": [
-          "on",
-          "in",
-          "under",
-          "next to"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "My books are ___ the desk. (on top of it)",
-        "options": [
-          "on",
-          "under",
-          "behind",
-          "in"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "The backpack is ___ the sofa. (at the side of it)",
-        "options": [
-          "under",
-          "on",
-          "next to",
-          "in"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "My clothes are ___ the closet. (inside it)",
-        "options": [
-          "in",
-          "on",
-          "under",
-          "next to"
         ]
       }
     ]
@@ -50525,6 +50067,323 @@
     ]
   },
   {
+    "slug": "english-a1-my-home-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "my-home",
+    "title": "Prepositions of Place",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 84,
+    "estimatedMinutes": 8,
+    "description": "Learn in, on, under, next to, and behind to describe where things are.",
+    "intro": "Learn in, on, under, next to, and behind to describe where things are.",
+    "mission": "",
+    "grammar": "Goal: describe where things are in a house using prepositions of place.\n\nRule: prepositions of place tell us the exact position of something: in (inside), on (on top of a surface), under (below), next to (at the side of), behind (at the back of).\n\nPattern: Subject + is/are + preposition + the + place/object.\n\nExamples:\n1. The cat is under the table.\n2. My backpack is next to the sofa.\n3. My books are on the desk.\n4. My clothes are in the closet.\n5. The lamp is behind the TV.\n6. My bed is next to the window.\n7. The keys are on the table.\n8. The shoes are under the bed.\n\nAffirmative: subject + is/are + preposition + place. Example: \"The sofa is in the living room.\"\n\nNegative: subject + isn't/aren't + preposition + place. Example: \"The cat isn't under the bed.\" \"The books aren't on the table.\"\n\nQuestions: \"Where is/are...?\" Example: \"Where is my backpack?\" - \"It's next to the sofa.\" \"Where are my shoes?\" - \"They're under the bed.\"\n\nContractions: it's = it is, they're = they are, isn't = is not, aren't = are not.\n\nCommon mistakes: ✗ \"The cat is in the table\" → ✓ \"The cat is under the table\" (in means inside something, not on top or below). ✗ \"My backpack is at next to the sofa\" → ✓ \"My backpack is next to the sofa\" (no extra \"at\" needed). ✗ \"Where my backpack is?\" → ✓ \"Where is my backpack?\" (verb before subject in questions).\n\nCompare: \"in\" = inside a closed space (in the closet); \"on\" = touching a surface from above (on the table); \"under\" = below something (under the bed); \"next to\" = beside; \"behind\" = at the back.\n\nMini practice: complete with in/on/under/next to/behind. \"My shoes are ___ the bed.\" → under. \"The lamp is ___ the desk.\" → on. \"My room is ___ the bathroom.\" → next to.\n\nSummary: use in/on/under/next to/behind + the + place to say exactly where something is, and ask with \"Where is/are...?\" to find out.",
+    "phrases": [
+      "in the kitchen",
+      "on the table",
+      "under the bed",
+      "next to the door"
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-my-home-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "The cat is ___ the table. (below it)",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "on"
+              },
+              {
+                "id": "o2",
+                "text": "in"
+              },
+              {
+                "id": "o3",
+                "text": "under"
+              },
+              {
+                "id": "o4",
+                "text": "next to"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "My books are ___ the desk. (on top of it)",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "under"
+              },
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "behind"
+              },
+              {
+                "id": "o4",
+                "text": "in"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "The backpack is ___ the sofa. (at the side of it)",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "under"
+              },
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "next to"
+              },
+              {
+                "id": "o4",
+                "text": "in"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "My clothes are ___ the closet. (inside it)",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "in"
+              },
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "under"
+              },
+              {
+                "id": "o4",
+                "text": "next to"
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"The cat is in the table.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "It should be \"on the table\" or \"under the table\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"the cat are\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"table in the cat\""
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Choose the correct negative sentence.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "The cat don't under the bed."
+              },
+              {
+                "id": "o2",
+                "text": "The cat isn't under the bed."
+              },
+              {
+                "id": "o3",
+                "text": "The cat not is under the bed."
+              },
+              {
+                "id": "o4",
+                "text": "The cat aren't under the bed."
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "Which question is correct?",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Where my backpack is?"
+              },
+              {
+                "id": "o2",
+                "text": "Where is my backpack?"
+              },
+              {
+                "id": "o3",
+                "text": "My backpack where is?"
+              },
+              {
+                "id": "o4",
+                "text": "Is where my backpack?"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "A: \"Where are my shoes?\" B: \"They're ___ the bed.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "under"
+              },
+              {
+                "id": "o2",
+                "text": "is under"
+              },
+              {
+                "id": "o3",
+                "text": "are under"
+              },
+              {
+                "id": "o4",
+                "text": "under is"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "The lamp is ___ the TV. (at the back of it)",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "next to"
+              },
+              {
+                "id": "o2",
+                "text": "on"
+              },
+              {
+                "id": "o3",
+                "text": "under"
+              },
+              {
+                "id": "o4",
+                "text": "behind"
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "Choose the sentence equivalent to \"The sofa is inside the living room.\"",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "The sofa is on the living room."
+              },
+              {
+                "id": "o2",
+                "text": "The sofa is in the living room."
+              },
+              {
+                "id": "o3",
+                "text": "The sofa is under the living room."
+              },
+              {
+                "id": "o4",
+                "text": "The sofa is next the living room."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "The cat is ___ the table. (below it)",
+        "options": [
+          "on",
+          "in",
+          "under",
+          "next to"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "My books are ___ the desk. (on top of it)",
+        "options": [
+          "on",
+          "under",
+          "behind",
+          "in"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "The backpack is ___ the sofa. (at the side of it)",
+        "options": [
+          "under",
+          "on",
+          "next to",
+          "in"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "My clothes are ___ the closet. (inside it)",
+        "options": [
+          "in",
+          "on",
+          "under",
+          "next to"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-plans-and-celebrations-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -50805,101 +50664,6 @@
           "Anniversary",
           "Playlist",
           "Gathering"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-home-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "my-home",
-    "title": "Rooms and Furniture",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 85,
-    "estimatedMinutes": 6,
-    "description": "Words for rooms and furniture in a house.",
-    "intro": "Words for rooms and furniture in a house.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Kitchen",
-        "translation": "Cocina",
-        "example": "We eat breakfast in the kitchen."
-      },
-      {
-        "word": "Bedroom",
-        "translation": "Dormitorio",
-        "example": "My bedroom is small but nice."
-      },
-      {
-        "word": "Living room",
-        "translation": "Sala",
-        "example": "We watch TV in the living room."
-      },
-      {
-        "word": "Bathroom",
-        "translation": "Baño",
-        "example": "The bathroom is next to my room."
-      },
-      {
-        "word": "Bed",
-        "translation": "Cama",
-        "example": "My bed is next to the window."
-      },
-      {
-        "word": "Sofa",
-        "translation": "Sofá",
-        "example": "The cat sleeps on the sofa."
-      },
-      {
-        "word": "Closet",
-        "translation": "Clóset / armario",
-        "example": "My clothes are in the closet."
-      },
-      {
-        "word": "Table",
-        "translation": "Mesa",
-        "example": "The books are on the table."
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Bedroom\" mean?",
-        "options": [
-          "Cocina",
-          "Dormitorio",
-          "Sala",
-          "Baño"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Closet\" mean?",
-        "options": [
-          "Mesa",
-          "Cama",
-          "Clóset / armario",
-          "Sofá"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Living room\" mean?",
-        "options": [
-          "Sala",
-          "Baño",
-          "Cocina",
-          "Dormitorio"
         ]
       }
     ]
@@ -52161,6 +51925,101 @@
     ]
   },
   {
+    "slug": "english-a1-my-home-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "my-home",
+    "title": "Rooms and Furniture",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 85,
+    "estimatedMinutes": 6,
+    "description": "Words for rooms and furniture in a house.",
+    "intro": "Words for rooms and furniture in a house.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "Kitchen",
+        "translation": "Cocina",
+        "example": "We eat breakfast in the kitchen."
+      },
+      {
+        "word": "Bedroom",
+        "translation": "Dormitorio",
+        "example": "My bedroom is small but nice."
+      },
+      {
+        "word": "Living room",
+        "translation": "Sala",
+        "example": "We watch TV in the living room."
+      },
+      {
+        "word": "Bathroom",
+        "translation": "Baño",
+        "example": "The bathroom is next to my room."
+      },
+      {
+        "word": "Bed",
+        "translation": "Cama",
+        "example": "My bed is next to the window."
+      },
+      {
+        "word": "Sofa",
+        "translation": "Sofá",
+        "example": "The cat sleeps on the sofa."
+      },
+      {
+        "word": "Closet",
+        "translation": "Clóset / armario",
+        "example": "My clothes are in the closet."
+      },
+      {
+        "word": "Table",
+        "translation": "Mesa",
+        "example": "The books are on the table."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Bedroom\" mean?",
+        "options": [
+          "Cocina",
+          "Dormitorio",
+          "Sala",
+          "Baño"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Closet\" mean?",
+        "options": [
+          "Mesa",
+          "Cama",
+          "Clóset / armario",
+          "Sofá"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Living room\" mean?",
+        "options": [
+          "Sala",
+          "Baño",
+          "Cocina",
+          "Dormitorio"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-school-and-work-reading",
     "level": "A2",
     "skill": "reading",
@@ -52245,130 +52104,6 @@
           "Having a positive opinion or admiration",
           "Angry",
           "Bored"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-town-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "my-town",
-    "title": "My Neighborhood",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 90,
-    "estimatedMinutes": 10,
-    "description": "A student describes the places near home.",
-    "intro": "A student describes the places near home.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "My Neighborhood",
-      "illustration": {
-        "src": "/assets/readings/english/a1/my-neighborhood.png",
-        "alt": "A student walks through a friendly neighborhood with a park, bakery and market"
-      },
-      "parts": [
-        "There is a small park near my house, and I play there with my friends every afternoon. There is also a supermarket, a bakery, and a pharmacy on my street. The bakery smells wonderful in the morning because they bake fresh bread.",
-        "My school is not far; it is only a ten-minute walk. I walk there every day with my neighbor. Next to my school, there is a small bookstore where I buy notebooks and pencils. My town also has a beautiful library with many books.",
-        "On Saturdays, my family goes to the market to buy fresh fruit and vegetables. The market is busy and colorful, with many friendly sellers. I like my neighborhood because everything is close, and I know almost everybody who lives here."
-      ],
-      "questions": [
-        "What places are on the writer's street?",
-        "How far is the school?",
-        "What do they buy at the market?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "The writer plays in the park with friends.",
-          "The writer walks to school with a neighbor.",
-          "The writer buys notebooks at the bookstore.",
-          "The family shops at the market on Saturday."
-        ]
-      },
-      "text": "There is a small park near my house, and I play there with my friends every afternoon. There is also a supermarket, a bakery, and a pharmacy on my street. The bakery smells wonderful in the morning because they bake fresh bread.\n\nMy school is not far; it is only a ten-minute walk. I walk there every day with my neighbor. Next to my school, there is a small bookstore where I buy notebooks and pencils. My town also has a beautiful library with many books.\n\nOn Saturdays, my family goes to the market to buy fresh fruit and vegetables. The market is busy and colorful, with many friendly sellers. I like my neighborhood because everything is close, and I know almost everybody who lives here.\n\nAfter the first activity, the learner tries the new language in a real situation. They greet one person, listen to a short answer and write two useful sentences in a notebook. On the following day, they read the sentences again and say them aloud. This small routine makes the words easier to remember and gives the learner a calm way to begin speaking."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What is near the writer's house?",
-        "options": [
-          "A beach",
-          "A park",
-          "A mountain",
-          "A river"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How far is the school?",
-        "options": [
-          "A ten-minute walk",
-          "One hour",
-          "Very far",
-          "They don't say"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Where do they buy fruit and vegetables?",
-        "options": [
-          "The bakery",
-          "The pharmacy",
-          "The market",
-          "The school"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What is next to the school?",
-        "options": [
-          "A bakery",
-          "A bookstore",
-          "A bank",
-          "A hospital"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The bakery smells good in the morning.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The writer walks to school alone.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The market is quiet and empty on Saturdays.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: The market is busy and ___, with many sellers.",
-        "options": [
-          "colorful",
-          "boring",
-          "silent",
-          "empty"
         ]
       }
     ]
@@ -52880,6 +52615,109 @@
     ]
   },
   {
+    "slug": "english-a1-my-town-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "my-town",
+    "title": "A Day in Sarajevo",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 90,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "A Day in Sarajevo",
+      "illustration": {
+        "src": "/assets/readings/english/a1/my-neighborhood.png",
+        "alt": "A view of Sarajevo with mountains and old buildings"
+      },
+      "parts": [
+        "Sarajevo is the capital of Bosnia and Herzegovina. The city is surrounded by mountains and has a long history.",
+        "In Sarajevo, people can find churches, mosques and old markets near each other. This mixture shows the many cultures that lived in the city.",
+        "The city center is busy during the day. People visit Baščaršija, drink coffee and walk beside the Miljacka River."
+      ],
+      "questions": [
+        "What is Sarajevo the capital of?",
+        "What can visitors find near each other?",
+        "Where do people drink coffee in Sarajevo?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "The writer plays in the park with friends.",
+          "The writer walks to school with a neighbor.",
+          "The writer buys notebooks at the bookstore.",
+          "The family shops at the market on Saturday."
+        ]
+      },
+      "text": "Sarajevo is the capital of Bosnia and Herzegovina. The city is surrounded by mountains and has a long history.\n\nIn Sarajevo, people can find churches, mosques and old markets near each other. This mixture shows the many cultures that lived in the city.\n\nThe city center is busy during the day. People visit Baščaršija, drink coffee and walk beside the Miljacka River."
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What is Sarajevo the capital of?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Sarajevo is the capital of Bosnia and Herzegovina. The city is surrounded by mountains and has a long history. In Sarajevo, people can find churches, mosques and old markets near each other. This mixture shows the many cultures that lived in the city. The city center is busy during the day. People visit Baščaršija, drink coffee and walk beside the Miljacka River."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What can visitors find near each other?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Sarajevo is the capital of Bosnia and Herzegovina. The city is surrounded by mountains and has a long history. In Sarajevo, people can find churches, mosques and old markets near each other. This mixture shows the many cultures that lived in the city. The city center is busy during the day. People visit Baščaršija, drink coffee and walk beside the Miljacka River."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Where do people drink coffee in Sarajevo?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Sarajevo is the capital of Bosnia and Herzegovina. The city is surrounded by mountains and has a long history. In Sarajevo, people can find churches, mosques and old markets near each other. This mixture shows the many cultures that lived in the city. The city center is busy during the day. People visit Baščaršija, drink coffee and walk beside the Miljacka River."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Sarajevo is the capital of Bosnia and Herzegovina. The city is surrounded by mountains and has a long history. In Sarajevo, people can find churches, mosques and old markets near each other. This mixture shows the many cultures that lived in the city. The city center is busy during the day. People visit Baščaršija, drink coffee and walk beside the Miljacka River."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Sarajevo is the capital of Bosnia and Herzegovina. The city is surrounded by mountains and has a long history. In Sarajevo, people can find churches, mosques and old markets near each other. This mixture shows the many cultures that lived in the city. The city center is busy during the day. People visit Baščaršija, drink coffee and walk beside the Miljacka River."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-school-and-work-listening",
     "level": "A2",
     "skill": "listening",
@@ -53136,272 +52974,6 @@
           "She works three afternoons a week after school.",
           "Her main responsibilities are organizing shelves, helping customers, and working at the cash register.",
           "The job sometimes makes her tired, but it is teaching her how to manage her time and become more responsible."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-town-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "my-town",
-    "title": "A Walk Through My Town",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 91,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to a tourist asking a local person for directions to the bank.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "Excuse me, where is...?",
-      "Go straight.",
-      "Turn left/right.",
-      "Is it far?"
-    ],
-    "vocabulary": [
-      {
-        "word": "small",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "useful",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "places",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "There",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "office",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Across",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "My town is small, but it has many useful places. There is a bank next to the post office. Across from the bank, there is a supermarket. The pharmacy is between the bakery and the bus station. My favorite place is the park because it has many trees and benches. On Saturdays, I walk to the library with my sister. The library is behind the town hall. After reading, we sometimes buy ice cream near the park. I like my town because it is quiet, friendly, and easy to explore.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "A Walk Through My Town",
-      "mainTranscript": "My town is small, but it has many useful places. There is a bank next to the post office. Across from the bank, there is a supermarket. The pharmacy is between the bakery and the bus station. My favorite place is the park because it has many trees and benches. On Saturdays, I walk to the library with my sister. The library is behind the town hall. After reading, we sometimes buy ice cream near the park. I like my town because it is quiet, friendly, and easy to explore.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "My town is small, but it has many useful places."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "There is a bank next to the post office."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Across from the bank, there is a supermarket."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "The pharmacy is between the bakery and the bus station."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "My favorite place is the park because it has many trees and benches."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "On Saturdays, I walk to the library with my sister."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "The library is behind the town hall."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "After reading, we sometimes buy ice cream near the park."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "I like my town because it is quiet, friendly, and easy to explore."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "small",
-          "useful",
-          "places",
-          "There",
-          "office",
-          "Across"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-my-town-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "My town is small, but it has many useful places."
-              },
-              {
-                "id": "o2",
-                "text": "I like my town because it is quiet, friendly, and easy to explore."
-              },
-              {
-                "id": "o3",
-                "text": "After reading, we sometimes buy ice cream near the park."
-              },
-              {
-                "id": "o4",
-                "text": "The library is behind the town hall."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I like my town because it is quiet, friendly, and easy to explore."
-              },
-              {
-                "id": "o2",
-                "text": "After reading, we sometimes buy ice cream near the park."
-              },
-              {
-                "id": "o3",
-                "text": "The library is behind the town hall."
-              },
-              {
-                "id": "o4",
-                "text": "Across from the bank, there is a supermarket."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is a bank next to the post office."
-              },
-              {
-                "id": "o2",
-                "text": "Across from the bank, there is a supermarket."
-              },
-              {
-                "id": "o3",
-                "text": "On Saturdays, I walk to the library with my sister."
-              },
-              {
-                "id": "o4",
-                "text": "My town is small, but it has many useful places."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Across from the bank, there is a supermarket."
-              },
-              {
-                "id": "o2",
-                "text": "I like my town because it is quiet, friendly, and easy to explore."
-              },
-              {
-                "id": "o3",
-                "text": "My town is small, but it has many useful places."
-              },
-              {
-                "id": "o4",
-                "text": "There is a bank next to the post office."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which detail opens the story?",
-        "options": [
-          "My town is small, but it has many useful places.",
-          "I like my town because it is quiet, friendly, and easy to explore.",
-          "After reading, we sometimes buy ice cream near the park.",
-          "The library is behind the town hall."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What happens next in the story?",
-        "options": [
-          "I like my town because it is quiet, friendly, and easy to explore.",
-          "After reading, we sometimes buy ice cream near the park.",
-          "The library is behind the town hall.",
-          "Across from the bank, there is a supermarket."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which event happens later in the story?",
-        "options": [
-          "There is a bank next to the post office.",
-          "Across from the bank, there is a supermarket.",
-          "On Saturdays, I walk to the library with my sister.",
-          "My town is small, but it has many useful places."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How does the story end?",
-        "options": [
-          "Across from the bank, there is a supermarket.",
-          "I like my town because it is quiet, friendly, and easy to explore.",
-          "My town is small, but it has many useful places.",
-          "There is a bank next to the post office."
         ]
       }
     ]
@@ -54256,6 +53828,272 @@
     ]
   },
   {
+    "slug": "english-a1-my-town-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "my-town",
+    "title": "A Walk Through My Town",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 91,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to a tourist asking a local person for directions to the bank.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "Excuse me, where is...?",
+      "Go straight.",
+      "Turn left/right.",
+      "Is it far?"
+    ],
+    "vocabulary": [
+      {
+        "word": "small",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "useful",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "places",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "There",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "office",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Across",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "My town is small, but it has many useful places. There is a bank next to the post office. Across from the bank, there is a supermarket. The pharmacy is between the bakery and the bus station. My favorite place is the park because it has many trees and benches. On Saturdays, I walk to the library with my sister. The library is behind the town hall. After reading, we sometimes buy ice cream near the park. I like my town because it is quiet, friendly, and easy to explore.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "A Walk Through My Town",
+      "mainTranscript": "My town is small, but it has many useful places. There is a bank next to the post office. Across from the bank, there is a supermarket. The pharmacy is between the bakery and the bus station. My favorite place is the park because it has many trees and benches. On Saturdays, I walk to the library with my sister. The library is behind the town hall. After reading, we sometimes buy ice cream near the park. I like my town because it is quiet, friendly, and easy to explore.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "My town is small, but it has many useful places."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "There is a bank next to the post office."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Across from the bank, there is a supermarket."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "The pharmacy is between the bakery and the bus station."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "My favorite place is the park because it has many trees and benches."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "On Saturdays, I walk to the library with my sister."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "The library is behind the town hall."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "After reading, we sometimes buy ice cream near the park."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "I like my town because it is quiet, friendly, and easy to explore."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "small",
+          "useful",
+          "places",
+          "There",
+          "office",
+          "Across"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-my-town-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "My town is small, but it has many useful places."
+              },
+              {
+                "id": "o2",
+                "text": "I like my town because it is quiet, friendly, and easy to explore."
+              },
+              {
+                "id": "o3",
+                "text": "After reading, we sometimes buy ice cream near the park."
+              },
+              {
+                "id": "o4",
+                "text": "The library is behind the town hall."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I like my town because it is quiet, friendly, and easy to explore."
+              },
+              {
+                "id": "o2",
+                "text": "After reading, we sometimes buy ice cream near the park."
+              },
+              {
+                "id": "o3",
+                "text": "The library is behind the town hall."
+              },
+              {
+                "id": "o4",
+                "text": "Across from the bank, there is a supermarket."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is a bank next to the post office."
+              },
+              {
+                "id": "o2",
+                "text": "Across from the bank, there is a supermarket."
+              },
+              {
+                "id": "o3",
+                "text": "On Saturdays, I walk to the library with my sister."
+              },
+              {
+                "id": "o4",
+                "text": "My town is small, but it has many useful places."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Across from the bank, there is a supermarket."
+              },
+              {
+                "id": "o2",
+                "text": "I like my town because it is quiet, friendly, and easy to explore."
+              },
+              {
+                "id": "o3",
+                "text": "My town is small, but it has many useful places."
+              },
+              {
+                "id": "o4",
+                "text": "There is a bank next to the post office."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "My town is small, but it has many useful places.",
+          "I like my town because it is quiet, friendly, and easy to explore.",
+          "After reading, we sometimes buy ice cream near the park.",
+          "The library is behind the town hall."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "I like my town because it is quiet, friendly, and easy to explore.",
+          "After reading, we sometimes buy ice cream near the park.",
+          "The library is behind the town hall.",
+          "Across from the bank, there is a supermarket."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "There is a bank next to the post office.",
+          "Across from the bank, there is a supermarket.",
+          "On Saturdays, I walk to the library with my sister.",
+          "My town is small, but it has many useful places."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "Across from the bank, there is a supermarket.",
+          "I like my town because it is quiet, friendly, and easy to explore.",
+          "My town is small, but it has many useful places.",
+          "There is a bank next to the post office."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-school-and-work-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -54314,59 +54152,6 @@
       {
         "type": "practice",
         "prompt": "Practice the skills and abilities dialogue with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-town-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "my-town",
-    "title": "Ask for Directions",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 92,
-    "estimatedMinutes": 8,
-    "description": "Practice asking for and giving simple directions.",
-    "intro": "Practice asking for and giving simple directions.",
-    "mission": "Ask a partner for directions to a place in your town and give them directions to another place.",
-    "grammar": "",
-    "phrases": [
-      "Excuse me, where is...?",
-      "Go straight.",
-      "Turn left/right.",
-      "It's next to/near..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "Excuse me, where is the supermarket?",
-        "translation": "Disculpe, ¿dónde está el supermercado?"
-      },
-      {
-        "speaker": "Partner",
-        "line": "Go straight and turn right. It's next to the park.",
-        "translation": "Siga derecho y doble a la derecha. Está al lado del parque."
-      },
-      {
-        "speaker": "You",
-        "line": "Thank you very much!",
-        "translation": "¡Muchas gracias!"
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Say out loud directions from your house to your school."
-      },
-      {
-        "type": "practice",
-        "prompt": "Practice asking \"Where is the...?\" and giving directions with a partner, then switch roles."
       }
     ]
   },
@@ -54656,6 +54441,59 @@
     ]
   },
   {
+    "slug": "english-a1-my-town-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "my-town",
+    "title": "Ask for Directions",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 92,
+    "estimatedMinutes": 8,
+    "description": "Practice asking for and giving simple directions.",
+    "intro": "Practice asking for and giving simple directions.",
+    "mission": "Ask a partner for directions to a place in your town and give them directions to another place.",
+    "grammar": "",
+    "phrases": [
+      "Excuse me, where is...?",
+      "Go straight.",
+      "Turn left/right.",
+      "It's next to/near..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "Excuse me, where is the supermarket?",
+        "translation": "Disculpe, ¿dónde está el supermercado?"
+      },
+      {
+        "speaker": "Partner",
+        "line": "Go straight and turn right. It's next to the park.",
+        "translation": "Siga derecho y doble a la derecha. Está al lado del parque."
+      },
+      {
+        "speaker": "You",
+        "line": "Thank you very much!",
+        "translation": "¡Muchas gracias!"
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Say out loud directions from your house to your school."
+      },
+      {
+        "type": "practice",
+        "prompt": "Practice asking \"Where is the...?\" and giving directions with a partner, then switch roles."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-school-and-work-writing",
     "level": "A2",
     "skill": "writing",
@@ -54691,45 +54529,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words about your skills and abilities, using can/be able to and could at least twice each."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-town-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "my-town",
-    "title": "Write About Your Neighborhood",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 93,
-    "estimatedMinutes": 12,
-    "description": "Write sentences describing the places near your home.",
-    "intro": "Write sentences describing the places near your home.",
-    "mission": "Write 3-4 sentences about the places near your house and how far your school is.",
-    "grammar": "",
-    "phrases": [
-      "There is a... near my house.",
-      "It's next to...",
-      "My school is a ... walk.",
-      "I like my neighborhood because..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "There is a park near my house. There is also a supermarket next to the park. My school is a ten-minute walk.",
-        "translation": "Hay un parque cerca de mi casa. También hay un supermercado al lado del parque. Mi escuela está a diez minutos caminando."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write 3-4 sentences about the places near your house and how far your school is."
       }
     ]
   },
@@ -54953,6 +54752,45 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-my-town-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "my-town",
+    "title": "Write About Your Neighborhood",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 93,
+    "estimatedMinutes": 12,
+    "description": "Write sentences describing the places near your home.",
+    "intro": "Write sentences describing the places near your home.",
+    "mission": "Write 3-4 sentences about the places near your house and how far your school is.",
+    "grammar": "",
+    "phrases": [
+      "There is a... near my house.",
+      "It's next to...",
+      "My school is a ... walk.",
+      "I like my neighborhood because..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "There is a park near my house. There is also a supermarket next to the park. My school is a ten-minute walk.",
+        "translation": "Hay un parque cerca de mi casa. También hay un supermercado al lado del parque. Mi escuela está a diez minutos caminando."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write 3-4 sentences about the places near your house and how far your school is."
       }
     ]
   },
@@ -55364,323 +55202,6 @@
           "can't",
           "wasn't able",
           "is not able"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-town-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "my-town",
-    "title": "Imperatives for Directions",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 94,
-    "estimatedMinutes": 8,
-    "description": "Learn to give instructions using the imperative form.",
-    "intro": "Learn to give instructions using the imperative form.",
-    "mission": "",
-    "grammar": "Goal: give directions and simple instructions using the imperative.\n\nRule: the imperative uses the base form of the verb, with no subject and no -s, even when talking to one person or many. It gives an order, instruction or direction directly.\n\nPattern: Verb (base form) + rest of the sentence. Negative: Don't + verb + rest.\n\nExamples:\n1. Go straight.\n2. Turn left at the bank.\n3. Cross the street.\n4. Open your book.\n5. Listen carefully.\n6. Turn right at the corner.\n7. Don't turn right, turn left.\n8. Walk two blocks and stop.\n\nAffirmative: verb + rest of sentence, no subject. Example: \"Turn left at the supermarket.\"\n\nNegative: Don't + verb + rest of sentence. Example: \"Don't cross here.\" \"Don't turn right.\"\n\nQuestions: imperatives don't use questions to give orders, but we can ask for directions with \"How do I get to...?\" or \"Where is...?\" and the answer is often an imperative: \"Turn left and go straight.\"\n\nContractions: don't = do not (the only contraction used with imperatives).\n\nCommon mistakes: ✗ \"You go straight\" → ✓ \"Go straight\" (no subject in an imperative). ✗ \"Goes straight\" → ✓ \"Go straight\" (no -s, always the base form). ✗ \"Not turn right\" → ✓ \"Don't turn right\" (use \"don't\", not \"not\", to make it negative).\n\nCompare: a statement describes a fact (\"You go straight\" = habit), while an imperative gives an instruction (\"Go straight!\" = command) - same verb, very different use, and the imperative drops the subject completely.\n\nMini practice: give these instructions. \"(turn) ___ left here.\" → Turn left here. \"(not/cross) ___ now, the light is red.\" → Don't cross now, the light is red.\n\nSummary: use the base verb with no subject to give an instruction (Go, Turn, Cross); add \"don't\" before the verb to make it negative.",
-    "phrases": [
-      "Go straight.",
-      "Turn left/right.",
-      "Cross the street.",
-      "Don't turn right."
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-my-town-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which sentence gives a direction correctly?",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "You go straight."
-              },
-              {
-                "id": "o2",
-                "text": "Go straight."
-              },
-              {
-                "id": "o3",
-                "text": "Going straight."
-              },
-              {
-                "id": "o4",
-                "text": "Goes straight."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "___ left at the supermarket.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Turn"
-              },
-              {
-                "id": "o2",
-                "text": "Turns"
-              },
-              {
-                "id": "o3",
-                "text": "Turning"
-              },
-              {
-                "id": "o4",
-                "text": "To turn"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Choose the negative instruction.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Don't turn right."
-              },
-              {
-                "id": "o2",
-                "text": "Not turn right."
-              },
-              {
-                "id": "o3",
-                "text": "No turn right."
-              },
-              {
-                "id": "o4",
-                "text": "Turn not right."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Which is a classroom instruction?",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I open my book."
-              },
-              {
-                "id": "o2",
-                "text": "Open your book."
-              },
-              {
-                "id": "o3",
-                "text": "Opening the book."
-              },
-              {
-                "id": "o4",
-                "text": "Books are open."
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"You cross the street now.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "As an instruction, it should be \"Cross the street now.\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"Crosses the street now.\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"Crossing the street now.\""
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Choose the correct instruction meaning \"please listen with attention.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "You listen carefully."
-              },
-              {
-                "id": "o2",
-                "text": "Listen carefully."
-              },
-              {
-                "id": "o3",
-                "text": "Listens carefully."
-              },
-              {
-                "id": "o4",
-                "text": "Listening carefully."
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "A: \"How do I get to the bank?\" B: \"___ straight and turn left.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "You go"
-              },
-              {
-                "id": "o3",
-                "text": "Goes"
-              },
-              {
-                "id": "o2",
-                "text": "Go"
-              },
-              {
-                "id": "o4",
-                "text": "Going"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "Choose the equivalent instruction to \"Please don't cross here.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Not cross here."
-              },
-              {
-                "id": "o2",
-                "text": "Don't cross here."
-              },
-              {
-                "id": "o3",
-                "text": "No crosses here."
-              },
-              {
-                "id": "o4",
-                "text": "Crossing not here."
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "Complete the dialogue: A: \"Excuse me, where is the park?\" B: \"___ two blocks and turn right.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o2",
-                "text": "You walk"
-              },
-              {
-                "id": "o3",
-                "text": "Walks"
-              },
-              {
-                "id": "o4",
-                "text": "Walked"
-              },
-              {
-                "id": "o1",
-                "text": "Walk"
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "Put in order: \"left / at / turn / the bank\"",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Turn left at the bank."
-              },
-              {
-                "id": "o2",
-                "text": "At the bank turn left."
-              },
-              {
-                "id": "o3",
-                "text": "Left turn at the bank."
-              },
-              {
-                "id": "o4",
-                "text": "Turn at the bank left."
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which sentence gives a direction correctly?",
-        "options": [
-          "You go straight.",
-          "Go straight.",
-          "Going straight.",
-          "Goes straight."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ left at the supermarket.",
-        "options": [
-          "Turn",
-          "Turns",
-          "Turning",
-          "To turn"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the negative instruction.",
-        "options": [
-          "Don't turn right.",
-          "Not turn right.",
-          "No turn right.",
-          "Turn not right."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which is a classroom instruction?",
-        "options": [
-          "I open my book.",
-          "Open your book.",
-          "Opening the book.",
-          "Books are open."
         ]
       }
     ]
@@ -56994,6 +56515,323 @@
     ]
   },
   {
+    "slug": "english-a1-my-town-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "my-town",
+    "title": "Imperatives for Directions",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 94,
+    "estimatedMinutes": 8,
+    "description": "Learn to give instructions using the imperative form.",
+    "intro": "Learn to give instructions using the imperative form.",
+    "mission": "",
+    "grammar": "Goal: give directions and simple instructions using the imperative.\n\nRule: the imperative uses the base form of the verb, with no subject and no -s, even when talking to one person or many. It gives an order, instruction or direction directly.\n\nPattern: Verb (base form) + rest of the sentence. Negative: Don't + verb + rest.\n\nExamples:\n1. Go straight.\n2. Turn left at the bank.\n3. Cross the street.\n4. Open your book.\n5. Listen carefully.\n6. Turn right at the corner.\n7. Don't turn right, turn left.\n8. Walk two blocks and stop.\n\nAffirmative: verb + rest of sentence, no subject. Example: \"Turn left at the supermarket.\"\n\nNegative: Don't + verb + rest of sentence. Example: \"Don't cross here.\" \"Don't turn right.\"\n\nQuestions: imperatives don't use questions to give orders, but we can ask for directions with \"How do I get to...?\" or \"Where is...?\" and the answer is often an imperative: \"Turn left and go straight.\"\n\nContractions: don't = do not (the only contraction used with imperatives).\n\nCommon mistakes: ✗ \"You go straight\" → ✓ \"Go straight\" (no subject in an imperative). ✗ \"Goes straight\" → ✓ \"Go straight\" (no -s, always the base form). ✗ \"Not turn right\" → ✓ \"Don't turn right\" (use \"don't\", not \"not\", to make it negative).\n\nCompare: a statement describes a fact (\"You go straight\" = habit), while an imperative gives an instruction (\"Go straight!\" = command) - same verb, very different use, and the imperative drops the subject completely.\n\nMini practice: give these instructions. \"(turn) ___ left here.\" → Turn left here. \"(not/cross) ___ now, the light is red.\" → Don't cross now, the light is red.\n\nSummary: use the base verb with no subject to give an instruction (Go, Turn, Cross); add \"don't\" before the verb to make it negative.",
+    "phrases": [
+      "Go straight.",
+      "Turn left/right.",
+      "Cross the street.",
+      "Don't turn right."
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-my-town-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which sentence gives a direction correctly?",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "You go straight."
+              },
+              {
+                "id": "o2",
+                "text": "Go straight."
+              },
+              {
+                "id": "o3",
+                "text": "Going straight."
+              },
+              {
+                "id": "o4",
+                "text": "Goes straight."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "___ left at the supermarket.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Turn"
+              },
+              {
+                "id": "o2",
+                "text": "Turns"
+              },
+              {
+                "id": "o3",
+                "text": "Turning"
+              },
+              {
+                "id": "o4",
+                "text": "To turn"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Choose the negative instruction.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Don't turn right."
+              },
+              {
+                "id": "o2",
+                "text": "Not turn right."
+              },
+              {
+                "id": "o3",
+                "text": "No turn right."
+              },
+              {
+                "id": "o4",
+                "text": "Turn not right."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Which is a classroom instruction?",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I open my book."
+              },
+              {
+                "id": "o2",
+                "text": "Open your book."
+              },
+              {
+                "id": "o3",
+                "text": "Opening the book."
+              },
+              {
+                "id": "o4",
+                "text": "Books are open."
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"You cross the street now.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "As an instruction, it should be \"Cross the street now.\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"Crosses the street now.\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"Crossing the street now.\""
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Choose the correct instruction meaning \"please listen with attention.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "You listen carefully."
+              },
+              {
+                "id": "o2",
+                "text": "Listen carefully."
+              },
+              {
+                "id": "o3",
+                "text": "Listens carefully."
+              },
+              {
+                "id": "o4",
+                "text": "Listening carefully."
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "A: \"How do I get to the bank?\" B: \"___ straight and turn left.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "You go"
+              },
+              {
+                "id": "o3",
+                "text": "Goes"
+              },
+              {
+                "id": "o2",
+                "text": "Go"
+              },
+              {
+                "id": "o4",
+                "text": "Going"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "Choose the equivalent instruction to \"Please don't cross here.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Not cross here."
+              },
+              {
+                "id": "o2",
+                "text": "Don't cross here."
+              },
+              {
+                "id": "o3",
+                "text": "No crosses here."
+              },
+              {
+                "id": "o4",
+                "text": "Crossing not here."
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "Complete the dialogue: A: \"Excuse me, where is the park?\" B: \"___ two blocks and turn right.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o2",
+                "text": "You walk"
+              },
+              {
+                "id": "o3",
+                "text": "Walks"
+              },
+              {
+                "id": "o4",
+                "text": "Walked"
+              },
+              {
+                "id": "o1",
+                "text": "Walk"
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "Put in order: \"left / at / turn / the bank\"",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Turn left at the bank."
+              },
+              {
+                "id": "o2",
+                "text": "At the bank turn left."
+              },
+              {
+                "id": "o3",
+                "text": "Left turn at the bank."
+              },
+              {
+                "id": "o4",
+                "text": "Turn at the bank left."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which sentence gives a direction correctly?",
+        "options": [
+          "You go straight.",
+          "Go straight.",
+          "Going straight.",
+          "Goes straight."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "___ left at the supermarket.",
+        "options": [
+          "Turn",
+          "Turns",
+          "Turning",
+          "To turn"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the negative instruction.",
+        "options": [
+          "Don't turn right.",
+          "Not turn right.",
+          "No turn right.",
+          "Turn not right."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which is a classroom instruction?",
+        "options": [
+          "I open my book.",
+          "Open your book.",
+          "Opening the book.",
+          "Books are open."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-school-and-work-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -57274,101 +57112,6 @@
           "Earn",
           "Handle",
           "Manage"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-my-town-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "my-town",
-    "title": "Places in Town",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 95,
-    "estimatedMinutes": 6,
-    "description": "Words for common places and directions.",
-    "intro": "Words for common places and directions.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Park",
-        "translation": "Parque",
-        "example": "I play in the park with my friends."
-      },
-      {
-        "word": "Supermarket",
-        "translation": "Supermercado",
-        "example": "We buy food at the supermarket."
-      },
-      {
-        "word": "Bank",
-        "translation": "Banco",
-        "example": "The bank is next to the park."
-      },
-      {
-        "word": "Bakery",
-        "translation": "Panadería",
-        "example": "The bakery has fresh bread."
-      },
-      {
-        "word": "Pharmacy",
-        "translation": "Farmacia",
-        "example": "There is a pharmacy on my street."
-      },
-      {
-        "word": "Straight",
-        "translation": "Derecho / recto",
-        "example": "Go straight for two blocks."
-      },
-      {
-        "word": "Near",
-        "translation": "Cerca",
-        "example": "My school is near my house."
-      },
-      {
-        "word": "Far",
-        "translation": "Lejos",
-        "example": "The market is not far."
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Pharmacy\" mean?",
-        "options": [
-          "Panadería",
-          "Farmacia",
-          "Banco",
-          "Parque"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Near\" mean?",
-        "options": [
-          "Lejos",
-          "Cerca",
-          "Derecho",
-          "Parque"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Straight\" mean?",
-        "options": [
-          "Derecho / recto",
-          "Lejos",
-          "Cerca",
-          "Banco"
         ]
       }
     ]
@@ -58630,6 +58373,101 @@
     ]
   },
   {
+    "slug": "english-a1-my-town-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "my-town",
+    "title": "Places in Town",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 95,
+    "estimatedMinutes": 6,
+    "description": "Words for common places and directions.",
+    "intro": "Words for common places and directions.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "Park",
+        "translation": "Parque",
+        "example": "I play in the park with my friends."
+      },
+      {
+        "word": "Supermarket",
+        "translation": "Supermercado",
+        "example": "We buy food at the supermarket."
+      },
+      {
+        "word": "Bank",
+        "translation": "Banco",
+        "example": "The bank is next to the park."
+      },
+      {
+        "word": "Bakery",
+        "translation": "Panadería",
+        "example": "The bakery has fresh bread."
+      },
+      {
+        "word": "Pharmacy",
+        "translation": "Farmacia",
+        "example": "There is a pharmacy on my street."
+      },
+      {
+        "word": "Straight",
+        "translation": "Derecho / recto",
+        "example": "Go straight for two blocks."
+      },
+      {
+        "word": "Near",
+        "translation": "Cerca",
+        "example": "My school is near my house."
+      },
+      {
+        "word": "Far",
+        "translation": "Lejos",
+        "example": "The market is not far."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Pharmacy\" mean?",
+        "options": [
+          "Panadería",
+          "Farmacia",
+          "Banco",
+          "Parque"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Near\" mean?",
+        "options": [
+          "Lejos",
+          "Cerca",
+          "Derecho",
+          "Parque"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Straight\" mean?",
+        "options": [
+          "Derecho / recto",
+          "Lejos",
+          "Cerca",
+          "Banco"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-stories-and-achievements-reading",
     "level": "A2",
     "skill": "reading",
@@ -58714,126 +58552,6 @@
           "Travelled somewhere",
           "Argued with someone",
           "Forgot something"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-free-time-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "free-time",
-    "title": "My Weekend",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 100,
-    "estimatedMinutes": 10,
-    "description": "A student shares their weekend plans.",
-    "intro": "A student shares their weekend plans.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "My Weekend",
-      "parts": [
-        "On weekends, I usually play soccer with my friends in the park. We play for almost two hours, and it is great exercise. I always watch a movie on Friday night with my family. We choose a different movie every week and eat popcorn together.",
-        "I sometimes read books on Saturday afternoon, especially adventure stories. But I never do homework on Sunday morning! Sunday morning is only for relaxing and having a big breakfast with my family. I finish my homework on Sunday evening instead.",
-        "My sister usually plays the guitar, and she is very good at it. She practices every weekend and sometimes plays songs for the family. Free time is important because it makes me happy and helps me relax after a busy week at school."
-      ],
-      "questions": [
-        "What does the writer usually do on weekends?",
-        "What does the family always do on Friday night?",
-        "What does the sister do in her free time?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "The writer plays soccer with friends.",
-          "The family watches a movie on Friday night.",
-          "The writer reads a book on Saturday afternoon.",
-          "The sister plays guitar for the family."
-        ]
-      },
-      "text": "On weekends, I usually play soccer with my friends in the park. We play for almost two hours, and it is great exercise. I always watch a movie on Friday night with my family. We choose a different movie every week and eat popcorn together.\n\nI sometimes read books on Saturday afternoon, especially adventure stories. But I never do homework on Sunday morning! Sunday morning is only for relaxing and having a big breakfast with my family. I finish my homework on Sunday evening instead.\n\nMy sister usually plays the guitar, and she is very good at it. She practices every weekend and sometimes plays songs for the family. Free time is important because it makes me happy and helps me relax after a busy week at school.\n\nThe text does not ask a beginner to say everything perfectly. It asks for one clear action at a time. Reading slowly, noticing a useful word and using it in a short answer is enough for a first practice. With each return to the topic, the learner understands a little more and can add one new detail to the conversation."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does the writer usually play?",
-        "options": [
-          "Guitar",
-          "Soccer",
-          "Chess",
-          "Basketball"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What do they always do on Friday night?",
-        "options": [
-          "Play soccer",
-          "Read books",
-          "Watch a movie",
-          "Do homework"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does the writer never do on Sunday morning?",
-        "options": [
-          "Sleep",
-          "Homework",
-          "Play soccer",
-          "Watch TV"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "When does the writer finish homework?",
-        "options": [
-          "Saturday morning",
-          "Sunday morning",
-          "Sunday evening",
-          "Friday night"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The writer plays soccer for two hours on weekends.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The sister never plays guitar.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The family eats popcorn on movie night.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: Sunday morning is only for ___ and having a big breakfast.",
-        "options": [
-          "relaxing",
-          "working",
-          "studying",
-          "shopping"
         ]
       }
     ]
@@ -59333,6 +59051,108 @@
     ]
   },
   {
+    "slug": "english-a1-free-time-reading",
+    "level": "A1",
+    "skill": "reading",
+    "unitId": "free-time",
+    "title": "Lionel Messi: Football in His Free Time",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 100,
+    "estimatedMinutes": 10,
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": {
+      "title": "Lionel Messi: Football in His Free Time",
+      "parts": [
+        "Lionel Messi was born in Rosario, Argentina, in 1987. As a child, football was his favorite free-time activity.",
+        "Messi moved to Barcelona when he was thirteen to join a professional football academy. He practiced every day and developed his skills.",
+        "He later became a star player for Barcelona and the Argentina national team. In 2022, he helped Argentina win the World Cup."
+      ],
+      "questions": [
+        "Where was Messi born?",
+        "Why did Messi move to Barcelona?",
+        "What happened with Argentina in 2022?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "The writer plays soccer with friends.",
+          "The family watches a movie on Friday night.",
+          "The writer reads a book on Saturday afternoon.",
+          "The sister plays guitar for the family."
+        ]
+      },
+      "text": "Lionel Messi was born in Rosario, Argentina, in 1987. As a child, football was his favorite free-time activity.\n\nMessi moved to Barcelona when he was thirteen to join a professional football academy. He practiced every day and developed his skills.\n\nHe later became a star player for Barcelona and the Argentina national team. In 2022, he helped Argentina win the World Cup.",
+      "illustration": {
+        "alt": "Lionel Messi training and playing football"
+      }
+    },
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Where was Messi born?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Lionel Messi was born in Rosario, Argentina, in 1987. As a child, football was his favorite free-time activity. Messi moved to Barcelona when he was thirteen to join a professional football academy. He practiced every day and developed his skills. He later became a star player for Barcelona and the Argentina national team. In 2022, he helped Argentina win the World Cup."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why did Messi move to Barcelona?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Lionel Messi was born in Rosario, Argentina, in 1987. As a child, football was his favorite free-time activity. Messi moved to Barcelona when he was thirteen to join a professional football academy. He practiced every day and developed his skills. He later became a star player for Barcelona and the Argentina national team. In 2022, he helped Argentina win the World Cup."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happened with Argentina in 2022?",
+        "options": [
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Lionel Messi was born in Rosario, Argentina, in 1987. As a child, football was his favorite free-time activity. Messi moved to Barcelona when he was thirteen to join a professional football academy. He practiced every day and developed his skills. He later became a star player for Barcelona and the Argentina national team. In 2022, he helped Argentina win the World Cup."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The reading describes a real person or event.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Lionel Messi was born in Rosario, Argentina, in 1987. As a child, football was his favorite free-time activity. Messi moved to Barcelona when he was thirteen to join a professional football academy. He practiced every day and developed his skills. He later became a star player for Barcelona and the Argentina national team. In 2022, he helped Argentina win the World Cup."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Lionel Messi was born in Rosario, Argentina, in 1987. As a child, football was his favorite free-time activity. Messi moved to Barcelona when he was thirteen to join a professional football academy. He practiced every day and developed his skills. He later became a star player for Barcelona and the Argentina national team. In 2022, he helped Argentina win the World Cup."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-stories-and-achievements-listening",
     "level": "A2",
     "skill": "listening",
@@ -59594,267 +59414,6 @@
           "Six months ago, he began training seriously.",
           "At first, he could only run a few kilometers before feeling exhausted.",
           "He learned that steady effort can lead to great achievements."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-free-time-listening",
-    "level": "A1",
-    "skill": "listening",
-    "unitId": "free-time",
-    "title": "My Favorite Weekend Activities",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 101,
-    "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to Ana and Leo talking about what they usually do in their free time.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [
-      "What do you usually do?",
-      "I sometimes/always/never...",
-      "Do you play any sports?",
-      "I love..."
-    ],
-    "vocabulary": [
-      {
-        "word": "weekends",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Saturday",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "morning",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "basketball",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "friends",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "afternoon",
-        "translation": "",
-        "example": ""
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "On weekends, I have more free time. On Saturday morning, I play basketball with my friends at the park. In the afternoon, I listen to music and read adventure stories. Sometimes I watch a movie with my family. On Sunday, I usually visit my grandparents. My grandmother makes a delicious lunch, and my grandfather tells funny stories. In the evening, I prepare my school bag and check my homework. I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "My Favorite Weekend Activities",
-      "mainTranscript": "On weekends, I have more free time. On Saturday morning, I play basketball with my friends at the park. In the afternoon, I listen to music and read adventure stories. Sometimes I watch a movie with my family. On Sunday, I usually visit my grandparents. My grandmother makes a delicious lunch, and my grandfather tells funny stories. In the evening, I prepare my school bag and check my homework. I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "On weekends, I have more free time."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "On Saturday morning, I play basketball with my friends at the park."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "In the afternoon, I listen to music and read adventure stories."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Sometimes I watch a movie with my family."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "On Sunday, I usually visit my grandparents."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "My grandmother makes a delicious lunch, and my grandfather tells funny stories."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "In the evening, I prepare my school bag and check my homework."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "weekends",
-          "Saturday",
-          "morning",
-          "basketball",
-          "friends",
-          "afternoon"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-free-time-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "On weekends, I have more free time."
-              },
-              {
-                "id": "o2",
-                "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
-              },
-              {
-                "id": "o3",
-                "text": "In the evening, I prepare my school bag and check my homework."
-              },
-              {
-                "id": "o4",
-                "text": "My grandmother makes a delicious lunch, and my grandfather tells funny stories."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
-              },
-              {
-                "id": "o2",
-                "text": "In the evening, I prepare my school bag and check my homework."
-              },
-              {
-                "id": "o3",
-                "text": "My grandmother makes a delicious lunch, and my grandfather tells funny stories."
-              },
-              {
-                "id": "o4",
-                "text": "In the afternoon, I listen to music and read adventure stories."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "On Saturday morning, I play basketball with my friends at the park."
-              },
-              {
-                "id": "o2",
-                "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
-              },
-              {
-                "id": "o3",
-                "text": "On Sunday, I usually visit my grandparents."
-              },
-              {
-                "id": "o4",
-                "text": "On weekends, I have more free time."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "In the afternoon, I listen to music and read adventure stories."
-              },
-              {
-                "id": "o2",
-                "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
-              },
-              {
-                "id": "o3",
-                "text": "On weekends, I have more free time."
-              },
-              {
-                "id": "o4",
-                "text": "On Saturday morning, I play basketball with my friends at the park."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarTest": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Which detail opens the story?",
-        "options": [
-          "On weekends, I have more free time.",
-          "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
-          "In the evening, I prepare my school bag and check my homework.",
-          "My grandmother makes a delicious lunch, and my grandfather tells funny stories."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What happens next in the story?",
-        "options": [
-          "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
-          "In the evening, I prepare my school bag and check my homework.",
-          "My grandmother makes a delicious lunch, and my grandfather tells funny stories.",
-          "In the afternoon, I listen to music and read adventure stories."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Which event happens later in the story?",
-        "options": [
-          "On Saturday morning, I play basketball with my friends at the park.",
-          "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
-          "On Sunday, I usually visit my grandparents.",
-          "On weekends, I have more free time."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How does the story end?",
-        "options": [
-          "In the afternoon, I listen to music and read adventure stories.",
-          "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
-          "On weekends, I have more free time.",
-          "On Saturday morning, I play basketball with my friends at the park."
         ]
       }
     ]
@@ -60709,6 +60268,267 @@
     ]
   },
   {
+    "slug": "english-a1-free-time-listening",
+    "level": "A1",
+    "skill": "listening",
+    "unitId": "free-time",
+    "title": "My Favorite Weekend Activities",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 101,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to Ana and Leo talking about what they usually do in their free time.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "What do you usually do?",
+      "I sometimes/always/never...",
+      "Do you play any sports?",
+      "I love..."
+    ],
+    "vocabulary": [
+      {
+        "word": "weekends",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Saturday",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "morning",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "basketball",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "friends",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "afternoon",
+        "translation": "",
+        "example": ""
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "On weekends, I have more free time. On Saturday morning, I play basketball with my friends at the park. In the afternoon, I listen to music and read adventure stories. Sometimes I watch a movie with my family. On Sunday, I usually visit my grandparents. My grandmother makes a delicious lunch, and my grandfather tells funny stories. In the evening, I prepare my school bag and check my homework. I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "My Favorite Weekend Activities",
+      "mainTranscript": "On weekends, I have more free time. On Saturday morning, I play basketball with my friends at the park. In the afternoon, I listen to music and read adventure stories. Sometimes I watch a movie with my family. On Sunday, I usually visit my grandparents. My grandmother makes a delicious lunch, and my grandfather tells funny stories. In the evening, I prepare my school bag and check my homework. I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "On weekends, I have more free time."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "On Saturday morning, I play basketball with my friends at the park."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "In the afternoon, I listen to music and read adventure stories."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Sometimes I watch a movie with my family."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "On Sunday, I usually visit my grandparents."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "My grandmother makes a delicious lunch, and my grandfather tells funny stories."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "In the evening, I prepare my school bag and check my homework."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "weekends",
+          "Saturday",
+          "morning",
+          "basketball",
+          "friends",
+          "afternoon"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-free-time-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "On weekends, I have more free time."
+              },
+              {
+                "id": "o2",
+                "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
+              },
+              {
+                "id": "o3",
+                "text": "In the evening, I prepare my school bag and check my homework."
+              },
+              {
+                "id": "o4",
+                "text": "My grandmother makes a delicious lunch, and my grandfather tells funny stories."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
+              },
+              {
+                "id": "o2",
+                "text": "In the evening, I prepare my school bag and check my homework."
+              },
+              {
+                "id": "o3",
+                "text": "My grandmother makes a delicious lunch, and my grandfather tells funny stories."
+              },
+              {
+                "id": "o4",
+                "text": "In the afternoon, I listen to music and read adventure stories."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "On Saturday morning, I play basketball with my friends at the park."
+              },
+              {
+                "id": "o2",
+                "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
+              },
+              {
+                "id": "o3",
+                "text": "On Sunday, I usually visit my grandparents."
+              },
+              {
+                "id": "o4",
+                "text": "On weekends, I have more free time."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "In the afternoon, I listen to music and read adventure stories."
+              },
+              {
+                "id": "o2",
+                "text": "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities."
+              },
+              {
+                "id": "o3",
+                "text": "On weekends, I have more free time."
+              },
+              {
+                "id": "o4",
+                "text": "On Saturday morning, I play basketball with my friends at the park."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "On weekends, I have more free time.",
+          "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
+          "In the evening, I prepare my school bag and check my homework.",
+          "My grandmother makes a delicious lunch, and my grandfather tells funny stories."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
+          "In the evening, I prepare my school bag and check my homework.",
+          "My grandmother makes a delicious lunch, and my grandfather tells funny stories.",
+          "In the afternoon, I listen to music and read adventure stories."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "On Saturday morning, I play basketball with my friends at the park.",
+          "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
+          "On Sunday, I usually visit my grandparents.",
+          "On weekends, I have more free time."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "In the afternoon, I listen to music and read adventure stories.",
+          "I enjoy my weekends because I can relax, spend time with people I love, and do my favorite activities.",
+          "On weekends, I have more free time.",
+          "On Saturday morning, I play basketball with my friends at the park."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-stories-and-achievements-speaking",
     "level": "A2",
     "skill": "speaking",
@@ -60767,59 +60587,6 @@
       {
         "type": "practice",
         "prompt": "Practice the achievements dialogue with a partner, then switch roles."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-free-time-speaking",
-    "level": "A1",
-    "skill": "speaking",
-    "unitId": "free-time",
-    "title": "Talk About Your Hobbies",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 102,
-    "estimatedMinutes": 8,
-    "description": "Practice talking about your free time activities.",
-    "intro": "Practice talking about your free time activities.",
-    "mission": "Tell a partner two things you usually do in your free time and one thing you never do.",
-    "grammar": "",
-    "phrases": [
-      "I usually...",
-      "I sometimes...",
-      "I never...",
-      "What do you like doing?"
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "You",
-        "line": "I usually play soccer and I sometimes read.",
-        "translation": "Normalmente juego fútbol y a veces leo."
-      },
-      {
-        "speaker": "Partner",
-        "line": "Do you ever play video games?",
-        "translation": "¿Alguna vez juegas videojuegos?"
-      },
-      {
-        "speaker": "You",
-        "line": "I never play video games, but I love music.",
-        "translation": "Nunca juego videojuegos, pero me encanta la música."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "speaking",
-        "prompt": "Say out loud two hobbies you usually do and one you never do."
-      },
-      {
-        "type": "practice",
-        "prompt": "Ask a partner \"What do you do in your free time?\" and listen to their answer."
       }
     ]
   },
@@ -61109,6 +60876,59 @@
     ]
   },
   {
+    "slug": "english-a1-free-time-speaking",
+    "level": "A1",
+    "skill": "speaking",
+    "unitId": "free-time",
+    "title": "Talk About Your Hobbies",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 102,
+    "estimatedMinutes": 8,
+    "description": "Practice talking about your free time activities.",
+    "intro": "Practice talking about your free time activities.",
+    "mission": "Tell a partner two things you usually do in your free time and one thing you never do.",
+    "grammar": "",
+    "phrases": [
+      "I usually...",
+      "I sometimes...",
+      "I never...",
+      "What do you like doing?"
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "You",
+        "line": "I usually play soccer and I sometimes read.",
+        "translation": "Normalmente juego fútbol y a veces leo."
+      },
+      {
+        "speaker": "Partner",
+        "line": "Do you ever play video games?",
+        "translation": "¿Alguna vez juegas videojuegos?"
+      },
+      {
+        "speaker": "You",
+        "line": "I never play video games, but I love music.",
+        "translation": "Nunca juego videojuegos, pero me encanta la música."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "speaking",
+        "prompt": "Say out loud two hobbies you usually do and one you never do."
+      },
+      {
+        "type": "practice",
+        "prompt": "Ask a partner \"What do you do in your free time?\" and listen to their answer."
+      }
+    ]
+  },
+  {
     "slug": "english-a2-stories-and-achievements-writing",
     "level": "A2",
     "skill": "writing",
@@ -61144,45 +60964,6 @@
       {
         "type": "writing",
         "prompt": "Write 80-130 words reflecting on your achievements this year, using the Present Perfect and at least one of ever/never/just/already."
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-free-time-writing",
-    "level": "A1",
-    "skill": "writing",
-    "unitId": "free-time",
-    "title": "Write About Your Free Time",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 103,
-    "estimatedMinutes": 12,
-    "description": "Write sentences using adverbs of frequency.",
-    "intro": "Write sentences using adverbs of frequency.",
-    "mission": "Write 3-4 sentences about your free time using \"always\", \"usually\", \"sometimes\" or \"never\".",
-    "grammar": "",
-    "phrases": [
-      "I always...",
-      "I usually...",
-      "I sometimes...",
-      "I never..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
-      {
-        "speaker": "Model",
-        "line": "I usually play soccer on weekends. I always watch a movie on Friday. I never do homework on Sunday morning.",
-        "translation": "Normalmente juego fútbol los fines de semana. Siempre veo una película el viernes. Nunca hago tarea el domingo por la mañana."
-      }
-    ],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "writing",
-        "prompt": "Write 3-4 sentences about your free time activities using adverbs of frequency."
       }
     ]
   },
@@ -61406,6 +61187,45 @@
           "Never mind",
           "At six"
         ]
+      }
+    ]
+  },
+  {
+    "slug": "english-a1-free-time-writing",
+    "level": "A1",
+    "skill": "writing",
+    "unitId": "free-time",
+    "title": "Write About Your Free Time",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 25,
+    "orderIndex": 103,
+    "estimatedMinutes": 12,
+    "description": "Write sentences using adverbs of frequency.",
+    "intro": "Write sentences using adverbs of frequency.",
+    "mission": "Write 3-4 sentences about your free time using \"always\", \"usually\", \"sometimes\" or \"never\".",
+    "grammar": "",
+    "phrases": [
+      "I always...",
+      "I usually...",
+      "I sometimes...",
+      "I never..."
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "I usually play soccer on weekends. I always watch a movie on Friday. I never do homework on Sunday morning.",
+        "translation": "Normalmente juego fútbol los fines de semana. Siempre veo una película el viernes. Nunca hago tarea el domingo por la mañana."
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "writing",
+        "prompt": "Write 3-4 sentences about your free time activities using adverbs of frequency."
       }
     ]
   },
@@ -61817,323 +61637,6 @@
           "ever",
           "never",
           "do"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-free-time-grammar",
-    "level": "A1",
-    "skill": "grammar",
-    "unitId": "free-time",
-    "title": "Adverbs of Frequency",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 104,
-    "estimatedMinutes": 8,
-    "description": "Learn always, usually, sometimes and never.",
-    "intro": "Learn always, usually, sometimes and never.",
-    "mission": "",
-    "grammar": "Goal: say how often you do something using adverbs of frequency.\n\nRule: adverbs of frequency show how often an action happens: always (100%), usually (often), sometimes (occasionally), never (0%). Their position in the sentence depends on the verb.\n\nPattern: Subject + adverb + main verb (I always play soccer). Subject + to be + adverb (She is never late).\n\nExamples:\n1. I always play soccer on weekends.\n2. She is never late.\n3. I sometimes read on the weekend.\n4. We usually watch movies on Friday.\n5. He always does his homework.\n6. They are usually happy after the game.\n7. I never eat breakfast in bed.\n8. She sometimes paints on Sundays.\n\nAffirmative: subject + adverb + verb (or subject + to be + adverb). Example: \"We usually play video games.\"\n\nNegative: adverbs like \"always/usually/sometimes\" rarely appear with \"not\"; instead, \"never\" already means 0%, so we don't add \"not\": \"I never play soccer\" (NOT \"I don't never play soccer\").\n\nQuestions: \"How often do you...?\" Example: \"How often do you play soccer?\" - \"I usually play on Saturdays.\"\n\nContractions: none for the adverbs themselves, but remember \"isn't/aren't\" if you need a true negative sentence without \"never\": \"She isn't usually late.\"\n\nCommon mistakes: ✗ \"I play always soccer\" → ✓ \"I always play soccer\" (adverb before the main verb). ✗ \"She never is late\" → ✓ \"She is never late\" (adverb after \"to be\"). ✗ \"I don't never read\" → ✓ \"I never read\" (never already means 0%, don't double the negative).\n\nCompare: always (100%) > usually (often) > sometimes (occasionally) > never (0%) - the frequency gets lower as you move down the scale.\n\nMini practice: put the adverb in the right place. \"(always) I / play soccer.\" → I always play soccer. \"(never) She / is / late.\" → She is never late.\n\nSummary: put frequency adverbs before the main verb, but after \"to be\"; \"never\" already means zero times, so don't add another negative word.",
-    "phrases": [
-      "I always play...",
-      "She is never late.",
-      "I sometimes read...",
-      "We usually watch..."
-    ],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-free-time-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "I ___ play soccer on weekends. (100% of the time)",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "never"
-              },
-              {
-                "id": "o2",
-                "text": "sometimes"
-              },
-              {
-                "id": "o4",
-                "text": "usually not"
-              },
-              {
-                "id": "o3",
-                "text": "always"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Choose the correct word order.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I play always soccer."
-              },
-              {
-                "id": "o2",
-                "text": "Always I play soccer."
-              },
-              {
-                "id": "o3",
-                "text": "I always play soccer."
-              },
-              {
-                "id": "o4",
-                "text": "I play soccer always."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "She ___ late for class. (0% of the time)",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "is never"
-              },
-              {
-                "id": "o2",
-                "text": "never is"
-              },
-              {
-                "id": "o3",
-                "text": "is not never"
-              },
-              {
-                "id": "o4",
-                "text": "never be"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "I ___ read books, but not every day.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "always"
-              },
-              {
-                "id": "o2",
-                "text": "never"
-              },
-              {
-                "id": "o3",
-                "text": "sometimes"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"She never is late.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "It should be \"She is never late\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"She never be late\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"Never she is late\""
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Choose the correct sentence.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I don't never play video games."
-              },
-              {
-                "id": "o2",
-                "text": "I never play video games."
-              },
-              {
-                "id": "o3",
-                "text": "I not never play video games."
-              },
-              {
-                "id": "o4",
-                "text": "I never don't play video games."
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "A: \"How often do you play soccer?\" B: \"I ___ play on Saturdays.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "usually"
-              },
-              {
-                "id": "o2",
-                "text": "play usually"
-              },
-              {
-                "id": "o3",
-                "text": "am usually"
-              },
-              {
-                "id": "o4",
-                "text": "usually am"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "Order the adverbs from most to least frequent: always / sometimes / usually / never",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "always, usually, sometimes, never"
-              },
-              {
-                "id": "o2",
-                "text": "never, sometimes, usually, always"
-              },
-              {
-                "id": "o3",
-                "text": "usually, always, never, sometimes"
-              },
-              {
-                "id": "o4",
-                "text": "sometimes, never, always, usually"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "Choose the sentence equivalent to \"She paints on Sundays, but not every Sunday.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "She always paints on Sundays."
-              },
-              {
-                "id": "o2",
-                "text": "She sometimes paints on Sundays."
-              },
-              {
-                "id": "o3",
-                "text": "She never paints on Sundays."
-              },
-              {
-                "id": "o4",
-                "text": "She paints Sundays sometimes on."
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "We ___ watch movies on Friday. (this happens most weeks)",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "never"
-              },
-              {
-                "id": "o2",
-                "text": "usually"
-              },
-              {
-                "id": "o3",
-                "text": "usually watch"
-              },
-              {
-                "id": "o4",
-                "text": "watch usually"
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "I ___ play soccer on weekends. (100% of the time)",
-        "options": [
-          "never",
-          "sometimes",
-          "always",
-          "usually not"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the correct word order.",
-        "options": [
-          "I play always soccer.",
-          "I always play soccer.",
-          "Always I play soccer.",
-          "I play soccer always."
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "She ___ late for class. (0% of the time)",
-        "options": [
-          "is never",
-          "never is",
-          "is not never",
-          "never be"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "I ___ read books, but not every day.",
-        "options": [
-          "always",
-          "never",
-          "sometimes",
-          "be"
         ]
       }
     ]
@@ -63447,6 +62950,323 @@
     ]
   },
   {
+    "slug": "english-a1-free-time-grammar",
+    "level": "A1",
+    "skill": "grammar",
+    "unitId": "free-time",
+    "title": "Adverbs of Frequency",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 104,
+    "estimatedMinutes": 8,
+    "description": "Learn always, usually, sometimes and never.",
+    "intro": "Learn always, usually, sometimes and never.",
+    "mission": "",
+    "grammar": "Goal: say how often you do something using adverbs of frequency.\n\nRule: adverbs of frequency show how often an action happens: always (100%), usually (often), sometimes (occasionally), never (0%). Their position in the sentence depends on the verb.\n\nPattern: Subject + adverb + main verb (I always play soccer). Subject + to be + adverb (She is never late).\n\nExamples:\n1. I always play soccer on weekends.\n2. She is never late.\n3. I sometimes read on the weekend.\n4. We usually watch movies on Friday.\n5. He always does his homework.\n6. They are usually happy after the game.\n7. I never eat breakfast in bed.\n8. She sometimes paints on Sundays.\n\nAffirmative: subject + adverb + verb (or subject + to be + adverb). Example: \"We usually play video games.\"\n\nNegative: adverbs like \"always/usually/sometimes\" rarely appear with \"not\"; instead, \"never\" already means 0%, so we don't add \"not\": \"I never play soccer\" (NOT \"I don't never play soccer\").\n\nQuestions: \"How often do you...?\" Example: \"How often do you play soccer?\" - \"I usually play on Saturdays.\"\n\nContractions: none for the adverbs themselves, but remember \"isn't/aren't\" if you need a true negative sentence without \"never\": \"She isn't usually late.\"\n\nCommon mistakes: ✗ \"I play always soccer\" → ✓ \"I always play soccer\" (adverb before the main verb). ✗ \"She never is late\" → ✓ \"She is never late\" (adverb after \"to be\"). ✗ \"I don't never read\" → ✓ \"I never read\" (never already means 0%, don't double the negative).\n\nCompare: always (100%) > usually (often) > sometimes (occasionally) > never (0%) - the frequency gets lower as you move down the scale.\n\nMini practice: put the adverb in the right place. \"(always) I / play soccer.\" → I always play soccer. \"(never) She / is / late.\" → She is never late.\n\nSummary: put frequency adverbs before the main verb, but after \"to be\"; \"never\" already means zero times, so don't add another negative word.",
+    "phrases": [
+      "I always play...",
+      "She is never late.",
+      "I sometimes read...",
+      "We usually watch..."
+    ],
+    "vocabulary": [],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-free-time-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "I ___ play soccer on weekends. (100% of the time)",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "never"
+              },
+              {
+                "id": "o2",
+                "text": "sometimes"
+              },
+              {
+                "id": "o4",
+                "text": "usually not"
+              },
+              {
+                "id": "o3",
+                "text": "always"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Choose the correct word order.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I play always soccer."
+              },
+              {
+                "id": "o2",
+                "text": "Always I play soccer."
+              },
+              {
+                "id": "o3",
+                "text": "I always play soccer."
+              },
+              {
+                "id": "o4",
+                "text": "I play soccer always."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "She ___ late for class. (0% of the time)",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "is never"
+              },
+              {
+                "id": "o2",
+                "text": "never is"
+              },
+              {
+                "id": "o3",
+                "text": "is not never"
+              },
+              {
+                "id": "o4",
+                "text": "never be"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "I ___ read books, but not every day.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "always"
+              },
+              {
+                "id": "o2",
+                "text": "never"
+              },
+              {
+                "id": "o3",
+                "text": "sometimes"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"She never is late.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "It should be \"She is never late\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"She never be late\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"Never she is late\""
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Choose the correct sentence.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I don't never play video games."
+              },
+              {
+                "id": "o2",
+                "text": "I never play video games."
+              },
+              {
+                "id": "o3",
+                "text": "I not never play video games."
+              },
+              {
+                "id": "o4",
+                "text": "I never don't play video games."
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "A: \"How often do you play soccer?\" B: \"I ___ play on Saturdays.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "usually"
+              },
+              {
+                "id": "o2",
+                "text": "play usually"
+              },
+              {
+                "id": "o3",
+                "text": "am usually"
+              },
+              {
+                "id": "o4",
+                "text": "usually am"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "Order the adverbs from most to least frequent: always / sometimes / usually / never",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "always, usually, sometimes, never"
+              },
+              {
+                "id": "o2",
+                "text": "never, sometimes, usually, always"
+              },
+              {
+                "id": "o3",
+                "text": "usually, always, never, sometimes"
+              },
+              {
+                "id": "o4",
+                "text": "sometimes, never, always, usually"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "Choose the sentence equivalent to \"She paints on Sundays, but not every Sunday.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "She always paints on Sundays."
+              },
+              {
+                "id": "o2",
+                "text": "She sometimes paints on Sundays."
+              },
+              {
+                "id": "o3",
+                "text": "She never paints on Sundays."
+              },
+              {
+                "id": "o4",
+                "text": "She paints Sundays sometimes on."
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "We ___ watch movies on Friday. (this happens most weeks)",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "never"
+              },
+              {
+                "id": "o2",
+                "text": "usually"
+              },
+              {
+                "id": "o3",
+                "text": "usually watch"
+              },
+              {
+                "id": "o4",
+                "text": "watch usually"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "I ___ play soccer on weekends. (100% of the time)",
+        "options": [
+          "never",
+          "sometimes",
+          "always",
+          "usually not"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct word order.",
+        "options": [
+          "I play always soccer.",
+          "I always play soccer.",
+          "Always I play soccer.",
+          "I play soccer always."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "She ___ late for class. (0% of the time)",
+        "options": [
+          "is never",
+          "never is",
+          "is not never",
+          "never be"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "I ___ read books, but not every day.",
+        "options": [
+          "always",
+          "never",
+          "sometimes",
+          "be"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "english-a2-stories-and-achievements-vocabulary",
     "level": "A2",
     "skill": "vocabulary",
@@ -63727,101 +63547,6 @@
           "Mysterious",
           "Lucky",
           "Incredible"
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "english-a1-free-time-vocabulary",
-    "level": "A1",
-    "skill": "vocabulary",
-    "unitId": "free-time",
-    "title": "Hobbies and Sports",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 105,
-    "estimatedMinutes": 6,
-    "description": "Words for free-time activities and sports.",
-    "intro": "Words for free-time activities and sports.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Soccer",
-        "translation": "Fútbol",
-        "example": "I play soccer in the park."
-      },
-      {
-        "word": "Basketball",
-        "translation": "Baloncesto",
-        "example": "She plays basketball on Saturdays."
-      },
-      {
-        "word": "Swimming",
-        "translation": "Natación",
-        "example": "Leo loves swimming."
-      },
-      {
-        "word": "Read",
-        "translation": "Leer",
-        "example": "I always read before bed."
-      },
-      {
-        "word": "Paint",
-        "translation": "Pintar",
-        "example": "I sometimes paint on weekends."
-      },
-      {
-        "word": "Video game",
-        "translation": "Videojuego",
-        "example": "He usually plays video games."
-      },
-      {
-        "word": "Weekend",
-        "translation": "Fin de semana",
-        "example": "What do you do on the weekend?"
-      },
-      {
-        "word": "Free time",
-        "translation": "Tiempo libre",
-        "example": "Free time makes me happy."
-      }
-    ],
-    "dialogue": [],
-    "reading": null,
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "What does \"Swimming\" mean?",
-        "options": [
-          "Natación",
-          "Fútbol",
-          "Leer",
-          "Pintar"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Paint\" mean?",
-        "options": [
-          "Leer",
-          "Nadar",
-          "Pintar",
-          "Jugar"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "What does \"Free time\" mean?",
-        "options": [
-          "Fin de semana",
-          "Tiempo libre",
-          "Videojuego",
-          "Deporte"
         ]
       }
     ]
@@ -65083,121 +64808,96 @@
     ]
   },
   {
-    "slug": "english-a1-clothes-and-shopping-reading",
+    "slug": "english-a1-free-time-vocabulary",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "clothes-and-shopping",
-    "title": "At the Clothing Store",
+    "skill": "vocabulary",
+    "unitId": "free-time",
+    "title": "Hobbies and Sports",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 110,
-    "estimatedMinutes": 10,
-    "description": "A student goes shopping for new clothes.",
-    "intro": "A student goes shopping for new clothes.",
+    "xpReward": 20,
+    "orderIndex": 105,
+    "estimatedMinutes": 6,
+    "description": "Words for free-time activities and sports.",
+    "intro": "Words for free-time activities and sports.",
     "mission": "",
     "grammar": "",
     "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "At the Clothing Store",
-      "parts": [
-        "Yesterday, I went to the store with my mother to buy new clothes for school. The store was big, with many colors and styles. I tried on a blue shirt and some black pants. I looked at myself in the big mirror.",
-        "The shirt was too big, so I asked the shop assistant for a smaller size. She was very helpful and brought me a medium shirt. It fit perfectly! I also bought a pair of white shoes because my old shoes were too small.",
-        "My mother said, \"This shirt looks great on you!\" I felt happy and confident in my new clothes. We paid at the counter and went home happy. Tomorrow, I am going to wear my new shirt and shoes to school!"
-      ],
-      "questions": [
-        "Why did the writer go to the store?",
-        "What was wrong with the first shirt?",
-        "What did the writer buy?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "The writer tries on a blue shirt.",
-          "The shop assistant brings a smaller size.",
-          "The writer buys white shoes.",
-          "The family pays and goes home."
-        ]
+    "vocabulary": [
+      {
+        "word": "Soccer",
+        "translation": "Fútbol",
+        "example": "I play soccer in the park."
       },
-      "text": "Yesterday, I went to the store with my mother to buy new clothes for school. The store was big, with many colors and styles. I tried on a blue shirt and some black pants. I looked at myself in the big mirror.\n\nThe shirt was too big, so I asked the shop assistant for a smaller size. She was very helpful and brought me a medium shirt. It fit perfectly! I also bought a pair of white shoes because my old shoes were too small.\n\nMy mother said, \"This shirt looks great on you!\" I felt happy and confident in my new clothes. We paid at the counter and went home happy. Tomorrow, I am going to wear my new shirt and shoes to school!\n\nThe text does not ask a beginner to say everything perfectly. It asks for one clear action at a time. Reading slowly, noticing a useful word and using it in a short answer is enough for a first practice. With each return to the topic, the learner understands a little more and can add one new detail to the conversation."
-    },
+      {
+        "word": "Basketball",
+        "translation": "Baloncesto",
+        "example": "She plays basketball on Saturdays."
+      },
+      {
+        "word": "Swimming",
+        "translation": "Natación",
+        "example": "Leo loves swimming."
+      },
+      {
+        "word": "Read",
+        "translation": "Leer",
+        "example": "I always read before bed."
+      },
+      {
+        "word": "Paint",
+        "translation": "Pintar",
+        "example": "I sometimes paint on weekends."
+      },
+      {
+        "word": "Video game",
+        "translation": "Videojuego",
+        "example": "He usually plays video games."
+      },
+      {
+        "word": "Weekend",
+        "translation": "Fin de semana",
+        "example": "What do you do on the weekend?"
+      },
+      {
+        "word": "Free time",
+        "translation": "Tiempo libre",
+        "example": "Free time makes me happy."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Why did they go to the store?",
+        "prompt": "What does \"Swimming\" mean?",
         "options": [
-          "To buy food",
-          "To buy new clothes",
-          "To buy shoes only",
-          "To buy books"
+          "Natación",
+          "Fútbol",
+          "Leer",
+          "Pintar"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "What was wrong with the shirt?",
+        "prompt": "What does \"Paint\" mean?",
         "options": [
-          "Wrong color",
-          "Too small",
-          "Too big",
-          "Too expensive"
+          "Leer",
+          "Nadar",
+          "Pintar",
+          "Jugar"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "What color were the shoes?",
+        "prompt": "What does \"Free time\" mean?",
         "options": [
-          "Black",
-          "Blue",
-          "White",
-          "Red"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Who helped find a smaller size?",
-        "options": [
-          "The mother",
-          "The shop assistant",
-          "The writer's friend",
-          "Nobody"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The store was big and colorful.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The old shoes were too big.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The writer is going to wear the new clothes tomorrow.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: I felt happy and ___ in my new clothes.",
-        "options": [
-          "confident",
-          "tired",
-          "worried",
-          "sick"
+          "Fin de semana",
+          "Tiempo libre",
+          "Videojuego",
+          "Deporte"
         ]
       }
     ]
@@ -65697,273 +65397,104 @@
     ]
   },
   {
-    "slug": "english-a1-clothes-and-shopping-listening",
+    "slug": "english-a1-clothes-and-shopping-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "clothes-and-shopping",
-    "title": "A New Shirt",
+    "title": "Coco Chanel and Modern Fashion",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 25,
-    "orderIndex": 111,
+    "orderIndex": 110,
     "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to a shop assistant helping a customer find a T-shirt.",
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "How much is this?",
-      "What size do you need?",
-      "Do you have it in...?",
-      "Can I try it on?"
-    ],
-    "vocabulary": [
-      {
-        "word": "Maria",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "needs",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "shirt",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "family",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "party",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "clothing",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Maria needs a new shirt for a family party. She goes to a clothing store with her mother. Maria sees a blue shirt that she really likes. The shirt is twenty-five dollars. She asks for a small size and tries it on. The shirt fits well, but the sleeves are a little long. Her mother finds a similar white shirt on sale. It costs only eighteen dollars. Maria tries it on and likes it very much. She buys the white shirt and a pair of black pants for the party.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "A New Shirt",
-      "mainTranscript": "Maria needs a new shirt for a family party. She goes to a clothing store with her mother. Maria sees a blue shirt that she really likes. The shirt is twenty-five dollars. She asks for a small size and tries it on. The shirt fits well, but the sleeves are a little long. Her mother finds a similar white shirt on sale. It costs only eighteen dollars. Maria tries it on and likes it very much. She buys the white shirt and a pair of black pants for the party.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Maria needs a new shirt for a family party."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "She goes to a clothing store with her mother."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Maria sees a blue shirt that she really likes."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "The shirt is twenty-five dollars."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "She asks for a small size and tries it on."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "The shirt fits well, but the sleeves are a little long."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Her mother finds a similar white shirt on sale."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "It costs only eighteen dollars."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "Maria tries it on and likes it very much."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "She buys the white shirt and a pair of black pants for the party."
-        }
+    "reading": {
+      "title": "Coco Chanel and Modern Fashion",
+      "parts": [
+        "Coco Chanel was born in France in 1883. She opened a hat shop in Paris and later created a fashion house.",
+        "Chanel wanted clothes to be simple and comfortable. She became famous for jersey dresses and the little black dress.",
+        "Her ideas changed women’s fashion in the twentieth century. Today, Chanel is one of the best-known fashion brands in the world."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "Maria",
-          "needs",
-          "shirt",
-          "family",
-          "party",
-          "clothing"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-clothes-and-shopping-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Maria needs a new shirt for a family party."
-              },
-              {
-                "id": "o2",
-                "text": "She buys the white shirt and a pair of black pants for the party."
-              },
-              {
-                "id": "o3",
-                "text": "Maria tries it on and likes it very much."
-              },
-              {
-                "id": "o4",
-                "text": "It costs only eighteen dollars."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "She buys the white shirt and a pair of black pants for the party."
-              },
-              {
-                "id": "o2",
-                "text": "Maria tries it on and likes it very much."
-              },
-              {
-                "id": "o3",
-                "text": "It costs only eighteen dollars."
-              },
-              {
-                "id": "o4",
-                "text": "The shirt is twenty-five dollars."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "She goes to a clothing store with her mother."
-              },
-              {
-                "id": "o2",
-                "text": "Maria sees a blue shirt that she really likes."
-              },
-              {
-                "id": "o3",
-                "text": "Her mother finds a similar white shirt on sale."
-              },
-              {
-                "id": "o4",
-                "text": "Maria needs a new shirt for a family party."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Maria sees a blue shirt that she really likes."
-              },
-              {
-                "id": "o2",
-                "text": "She buys the white shirt and a pair of black pants for the party."
-              },
-              {
-                "id": "o3",
-                "text": "Maria needs a new shirt for a family party."
-              },
-              {
-                "id": "o4",
-                "text": "She goes to a clothing store with her mother."
-              }
-            ]
-          }
+      "questions": [
+        "Where was Coco Chanel born?",
+        "What kind of clothes did she create?",
+        "How did her ideas affect fashion?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "The writer tries on a blue shirt.",
+          "The shop assistant brings a smaller size.",
+          "The writer buys white shoes.",
+          "The family pays and goes home."
         ]
       },
-      "grammarTest": null
+      "text": "Coco Chanel was born in France in 1883. She opened a hat shop in Paris and later created a fashion house.\n\nChanel wanted clothes to be simple and comfortable. She became famous for jersey dresses and the little black dress.\n\nHer ideas changed women’s fashion in the twentieth century. Today, Chanel is one of the best-known fashion brands in the world.",
+      "illustration": {
+        "alt": "A Chanel fashion exhibition"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Which detail opens the story?",
+        "prompt": "Where was Coco Chanel born?",
         "options": [
-          "Maria needs a new shirt for a family party.",
-          "She buys the white shirt and a pair of black pants for the party.",
-          "Maria tries it on and likes it very much.",
-          "It costs only eighteen dollars."
-        ]
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Coco Chanel was born in France in 1883. She opened a hat shop in Paris and later created a fashion house. Chanel wanted clothes to be simple and comfortable. She became famous for jersey dresses and the little black dress. Her ideas changed women’s fashion in the twentieth century. Today, Chanel is one of the best-known fashion brands in the world."
       },
       {
         "type": "mcq",
-        "prompt": "What happens next in the story?",
+        "prompt": "What kind of clothes did she create?",
         "options": [
-          "She buys the white shirt and a pair of black pants for the party.",
-          "Maria tries it on and likes it very much.",
-          "It costs only eighteen dollars.",
-          "The shirt is twenty-five dollars."
-        ]
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Coco Chanel was born in France in 1883. She opened a hat shop in Paris and later created a fashion house. Chanel wanted clothes to be simple and comfortable. She became famous for jersey dresses and the little black dress. Her ideas changed women’s fashion in the twentieth century. Today, Chanel is one of the best-known fashion brands in the world."
       },
       {
         "type": "mcq",
-        "prompt": "Which event happens later in the story?",
+        "prompt": "How did her ideas affect fashion?",
         "options": [
-          "She goes to a clothing store with her mother.",
-          "Maria sees a blue shirt that she really likes.",
-          "Her mother finds a similar white shirt on sale.",
-          "Maria needs a new shirt for a family party."
-        ]
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Coco Chanel was born in France in 1883. She opened a hat shop in Paris and later created a fashion house. Chanel wanted clothes to be simple and comfortable. She became famous for jersey dresses and the little black dress. Her ideas changed women’s fashion in the twentieth century. Today, Chanel is one of the best-known fashion brands in the world."
       },
       {
         "type": "mcq",
-        "prompt": "How does the story end?",
+        "prompt": "The reading describes a real person or event.",
         "options": [
-          "Maria sees a blue shirt that she really likes.",
-          "She buys the white shirt and a pair of black pants for the party.",
-          "Maria needs a new shirt for a family party.",
-          "She goes to a clothing store with her mother."
-        ]
+          "True",
+          "False"
+        ],
+        "evidence": "Coco Chanel was born in France in 1883. She opened a hat shop in Paris and later created a fashion house. Chanel wanted clothes to be simple and comfortable. She became famous for jersey dresses and the little black dress. Her ideas changed women’s fashion in the twentieth century. Today, Chanel is one of the best-known fashion brands in the world."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Coco Chanel was born in France in 1883. She opened a hat shop in Paris and later created a fashion house. Chanel wanted clothes to be simple and comfortable. She became famous for jersey dresses and the little black dress. Her ideas changed women’s fashion in the twentieth century. Today, Chanel is one of the best-known fashion brands in the world."
       }
     ]
   },
@@ -66812,55 +66343,273 @@
     ]
   },
   {
-    "slug": "english-a1-clothes-and-shopping-speaking",
+    "slug": "english-a1-clothes-and-shopping-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "clothes-and-shopping",
-    "title": "Go Shopping",
+    "title": "A New Shirt",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 112,
-    "estimatedMinutes": 8,
-    "description": "Practice a shopping conversation for clothes.",
-    "intro": "Practice a shopping conversation for clothes.",
-    "mission": "Act out a shopping scene: ask the price of an item of clothing and its size or color.",
+    "xpReward": 25,
+    "orderIndex": 111,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to a shop assistant helping a customer find a T-shirt.",
+    "mission": "",
     "grammar": "",
     "phrases": [
       "How much is this?",
+      "What size do you need?",
       "Do you have it in...?",
-      "What size is it?",
       "Can I try it on?"
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "You",
-        "line": "How much is this shirt?",
-        "translation": "¿Cuánto cuesta esta camisa?"
+        "word": "Maria",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Partner",
-        "line": "It's twelve dollars. What size do you need?",
-        "translation": "Cuesta doce dólares. ¿Qué talla necesitas?"
+        "word": "needs",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "You",
-        "line": "Small, please. Do you have it in blue?",
-        "translation": "Pequeña, por favor. ¿La tienes en azul?"
+        "word": "shirt",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "family",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "party",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "clothing",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Maria needs a new shirt for a family party. She goes to a clothing store with her mother. Maria sees a blue shirt that she really likes. The shirt is twenty-five dollars. She asks for a small size and tries it on. The shirt fits well, but the sleeves are a little long. Her mother finds a similar white shirt on sale. It costs only eighteen dollars. Maria tries it on and likes it very much. She buys the white shirt and a pair of black pants for the party.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "A New Shirt",
+      "mainTranscript": "Maria needs a new shirt for a family party. She goes to a clothing store with her mother. Maria sees a blue shirt that she really likes. The shirt is twenty-five dollars. She asks for a small size and tries it on. The shirt fits well, but the sleeves are a little long. Her mother finds a similar white shirt on sale. It costs only eighteen dollars. Maria tries it on and likes it very much. She buys the white shirt and a pair of black pants for the party.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Maria needs a new shirt for a family party."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "She goes to a clothing store with her mother."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Maria sees a blue shirt that she really likes."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "The shirt is twenty-five dollars."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "She asks for a small size and tries it on."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "The shirt fits well, but the sleeves are a little long."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Her mother finds a similar white shirt on sale."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "It costs only eighteen dollars."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "Maria tries it on and likes it very much."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "She buys the white shirt and a pair of black pants for the party."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "Maria",
+          "needs",
+          "shirt",
+          "family",
+          "party",
+          "clothing"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-clothes-and-shopping-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Maria needs a new shirt for a family party."
+              },
+              {
+                "id": "o2",
+                "text": "She buys the white shirt and a pair of black pants for the party."
+              },
+              {
+                "id": "o3",
+                "text": "Maria tries it on and likes it very much."
+              },
+              {
+                "id": "o4",
+                "text": "It costs only eighteen dollars."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "She buys the white shirt and a pair of black pants for the party."
+              },
+              {
+                "id": "o2",
+                "text": "Maria tries it on and likes it very much."
+              },
+              {
+                "id": "o3",
+                "text": "It costs only eighteen dollars."
+              },
+              {
+                "id": "o4",
+                "text": "The shirt is twenty-five dollars."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "She goes to a clothing store with her mother."
+              },
+              {
+                "id": "o2",
+                "text": "Maria sees a blue shirt that she really likes."
+              },
+              {
+                "id": "o3",
+                "text": "Her mother finds a similar white shirt on sale."
+              },
+              {
+                "id": "o4",
+                "text": "Maria needs a new shirt for a family party."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Maria sees a blue shirt that she really likes."
+              },
+              {
+                "id": "o2",
+                "text": "She buys the white shirt and a pair of black pants for the party."
+              },
+              {
+                "id": "o3",
+                "text": "Maria needs a new shirt for a family party."
+              },
+              {
+                "id": "o4",
+                "text": "She goes to a clothing store with her mother."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Say out loud a shopping question: ask the price and color of an item."
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "Maria needs a new shirt for a family party.",
+          "She buys the white shirt and a pair of black pants for the party.",
+          "Maria tries it on and likes it very much.",
+          "It costs only eighteen dollars."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Practice the shopping dialogue with a partner (customer/shop assistant), then switch roles."
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "She buys the white shirt and a pair of black pants for the party.",
+          "Maria tries it on and likes it very much.",
+          "It costs only eighteen dollars.",
+          "The shirt is twenty-five dollars."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "She goes to a clothing store with her mother.",
+          "Maria sees a blue shirt that she really likes.",
+          "Her mother finds a similar white shirt on sale.",
+          "Maria needs a new shirt for a family party."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "Maria sees a blue shirt that she really likes.",
+          "She buys the white shirt and a pair of black pants for the party.",
+          "Maria needs a new shirt for a family party.",
+          "She goes to a clothing store with her mother."
+        ]
       }
     ]
   },
@@ -67150,32 +66899,42 @@
     ]
   },
   {
-    "slug": "english-a1-clothes-and-shopping-writing",
+    "slug": "english-a1-clothes-and-shopping-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "clothes-and-shopping",
-    "title": "Write About Your Clothes",
+    "title": "Go Shopping",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 113,
-    "estimatedMinutes": 12,
-    "description": "Write sentences describing what you are wearing today.",
-    "intro": "Write sentences describing what you are wearing today.",
-    "mission": "Write 3-4 sentences describing the clothes you are wearing today, including colors.",
+    "xpReward": 20,
+    "orderIndex": 112,
+    "estimatedMinutes": 8,
+    "description": "Practice a shopping conversation for clothes.",
+    "intro": "Practice a shopping conversation for clothes.",
+    "mission": "Act out a shopping scene: ask the price of an item of clothing and its size or color.",
     "grammar": "",
     "phrases": [
-      "I am wearing...",
-      "It is... (color)",
-      "My favorite clothes are...",
-      "I like..."
+      "How much is this?",
+      "Do you have it in...?",
+      "What size is it?",
+      "Can I try it on?"
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Model",
-        "line": "Today I am wearing a blue shirt and black pants. I am also wearing white shoes. My favorite color is blue.",
-        "translation": "Hoy llevo una camisa azul y pantalones negros. También llevo zapatos blancos. Mi color favorito es el azul."
+        "speaker": "You",
+        "line": "How much is this shirt?",
+        "translation": "¿Cuánto cuesta esta camisa?"
+      },
+      {
+        "speaker": "Partner",
+        "line": "It's twelve dollars. What size do you need?",
+        "translation": "Cuesta doce dólares. ¿Qué talla necesitas?"
+      },
+      {
+        "speaker": "You",
+        "line": "Small, please. Do you have it in blue?",
+        "translation": "Pequeña, por favor. ¿La tienes en azul?"
       }
     ],
     "reading": null,
@@ -67183,8 +66942,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Write 3-4 sentences describing the clothes you are wearing today, with colors."
+        "type": "speaking",
+        "prompt": "Say out loud a shopping question: ask the price and color of an item."
+      },
+      {
+        "type": "practice",
+        "prompt": "Practice the shopping dialogue with a partner (customer/shop assistant), then switch roles."
       }
     ]
   },
@@ -67412,319 +67175,41 @@
     ]
   },
   {
-    "slug": "english-a1-clothes-and-shopping-grammar",
+    "slug": "english-a1-clothes-and-shopping-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "clothes-and-shopping",
-    "title": "This / That / These / Those",
+    "title": "Write About Your Clothes",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 114,
-    "estimatedMinutes": 8,
-    "description": "Learn demonstratives and \"How much...?\" for shopping.",
-    "intro": "Learn demonstratives and \"How much...?\" for shopping.",
-    "mission": "",
-    "grammar": "Goal: point to things while shopping using this/that/these/those, and ask about price.\n\nRule: demonstratives depend on two things - is it near or far, and is it one thing or more than one? This (near, singular), these (near, plural), that (far, singular), those (far, plural).\n\nPattern: This/That + singular noun. These/Those + plural noun. How much + is/are + demonstrative + noun?\n\nExamples:\n1. This shirt is blue.\n2. These shoes are nice.\n3. That dress (over there) is red.\n4. Those pants are new.\n5. How much is this T-shirt?\n6. How much are these shoes?\n7. I like that jacket.\n8. Those shoes are too small.\n\nAffirmative: This/That/These/Those + is/are + adjective or noun. Example: \"This shirt is blue.\"\n\nNegative: add not after is/are. Example: \"This shirt isn't blue.\" \"Those shoes aren't expensive.\"\n\nQuestions: \"How much is/are...?\" for price; \"Is/Are this/that/these/those...?\" for yes/no questions. Example: \"Is that dress red?\" \"Are these shoes yours?\"\n\nContractions: isn't = is not, aren't = are not, that's = that is.\n\nCommon mistakes: ✗ \"This shoes are nice\" → ✓ \"These shoes are nice\" (shoes is plural, so \"these\", not \"this\"). ✗ \"How much is these shoes?\" → ✓ \"How much are these shoes?\" (plural noun needs \"are\"). ✗ \"Those shirt\" → ✓ \"That shirt\" (singular noun needs \"that\", not \"those\").\n\nCompare: this/that = one thing (singular verb \"is\"); these/those = more than one thing (plural verb \"are\"). Near = this/these; far = that/those.\n\nMini practice: complete. \"___ shoes (in my hands) are white.\" → These. \"___ jacket (across the store) is nice.\" → That. \"How much ___ this shirt?\" → is.\n\nSummary: use this/these for things close to you and that/those for things farther away; match singular nouns with this/that + is, and plural nouns with these/those + are.",
+    "xpReward": 25,
+    "orderIndex": 113,
+    "estimatedMinutes": 12,
+    "description": "Write sentences describing what you are wearing today.",
+    "intro": "Write sentences describing what you are wearing today.",
+    "mission": "Write 3-4 sentences describing the clothes you are wearing today, including colors.",
+    "grammar": "",
     "phrases": [
-      "this shirt",
-      "these shoes",
-      "that dress (over there)",
-      "How much is/are...?"
+      "I am wearing...",
+      "It is... (color)",
+      "My favorite clothes are...",
+      "I like..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "Today I am wearing a blue shirt and black pants. I am also wearing white shoes. My favorite color is blue.",
+        "translation": "Hoy llevo una camisa azul y pantalones negros. También llevo zapatos blancos. Mi color favorito es el azul."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-clothes-and-shopping-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "___ shirt (in my hand) is blue.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o2",
-                "text": "These"
-              },
-              {
-                "id": "o3",
-                "text": "Those"
-              },
-              {
-                "id": "o4",
-                "text": "That"
-              },
-              {
-                "id": "o1",
-                "text": "This"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "___ shoes (over there) are nice.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "This"
-              },
-              {
-                "id": "o2",
-                "text": "That"
-              },
-              {
-                "id": "o3",
-                "text": "Those"
-              },
-              {
-                "id": "o4",
-                "text": "It"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "How much ___ this T-shirt?",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "is"
-              },
-              {
-                "id": "o2",
-                "text": "are"
-              },
-              {
-                "id": "o3",
-                "text": "am"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How much ___ these shoes?",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "is"
-              },
-              {
-                "id": "o2",
-                "text": "are"
-              },
-              {
-                "id": "o3",
-                "text": "am"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"This shoes are nice.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "It should be \"These shoes are nice\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"This shoes is nice\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"That shoes are nice\""
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Choose the correct negative sentence.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "This shirt don't blue."
-              },
-              {
-                "id": "o2",
-                "text": "This shirt isn't blue."
-              },
-              {
-                "id": "o3",
-                "text": "This shirt not is blue."
-              },
-              {
-                "id": "o4",
-                "text": "This shirt aren't blue."
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "Which question is correct?",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "That dress is red?"
-              },
-              {
-                "id": "o2",
-                "text": "Is that dress red?"
-              },
-              {
-                "id": "o3",
-                "text": "Is red that dress?"
-              },
-              {
-                "id": "o4",
-                "text": "That is dress red?"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "A jacket far away from you: \"I like ___ jacket.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "this"
-              },
-              {
-                "id": "o2",
-                "text": "these"
-              },
-              {
-                "id": "o3",
-                "text": "that"
-              },
-              {
-                "id": "o4",
-                "text": "those"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "Choose the sentence equivalent to \"Those shoes are not expensive.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Those shoes isn't expensive."
-              },
-              {
-                "id": "o2",
-                "text": "Those shoes aren't expensive."
-              },
-              {
-                "id": "o3",
-                "text": "Those shoes not expensive."
-              },
-              {
-                "id": "o4",
-                "text": "That shoes aren't expensive."
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "Complete the dialogue: A: \"How much are those pants?\" B: \"___ twenty dollars.\"",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "They're"
-              },
-              {
-                "id": "o2",
-                "text": "It's"
-              },
-              {
-                "id": "o3",
-                "text": "This is"
-              },
-              {
-                "id": "o4",
-                "text": "That is"
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "___ shirt (in my hand) is blue.",
-        "options": [
-          "This",
-          "These",
-          "Those",
-          "That"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ shoes (over there) are nice.",
-        "options": [
-          "This",
-          "That",
-          "Those",
-          "It"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How much ___ this T-shirt?",
-        "options": [
-          "is",
-          "are",
-          "am",
-          "be"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "How much ___ these shoes?",
-        "options": [
-          "is",
-          "are",
-          "am",
-          "be"
-        ]
+        "type": "writing",
+        "prompt": "Write 3-4 sentences describing the clothes you are wearing today, with colors."
       }
     ]
   },
@@ -69037,96 +68522,318 @@
     ]
   },
   {
-    "slug": "english-a1-clothes-and-shopping-vocabulary",
+    "slug": "english-a1-clothes-and-shopping-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "clothes-and-shopping",
-    "title": "Clothes and Colors",
+    "title": "This / That / These / Those",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 20,
-    "orderIndex": 115,
-    "estimatedMinutes": 6,
-    "description": "Words for clothing items and colors.",
-    "intro": "Words for clothing items and colors.",
+    "orderIndex": 114,
+    "estimatedMinutes": 8,
+    "description": "Learn demonstratives and \"How much...?\" for shopping.",
+    "intro": "Learn demonstratives and \"How much...?\" for shopping.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Shirt",
-        "translation": "Camisa",
-        "example": "I bought a blue shirt."
-      },
-      {
-        "word": "Pants",
-        "translation": "Pantalones",
-        "example": "These black pants are new."
-      },
-      {
-        "word": "Shoes",
-        "translation": "Zapatos",
-        "example": "My shoes are white."
-      },
-      {
-        "word": "Dress",
-        "translation": "Vestido",
-        "example": "She is wearing a red dress."
-      },
-      {
-        "word": "Size",
-        "translation": "Talla",
-        "example": "What size do you need?"
-      },
-      {
-        "word": "Price",
-        "translation": "Precio",
-        "example": "What is the price of this shirt?"
-      },
-      {
-        "word": "Wear",
-        "translation": "Llevar puesto",
-        "example": "I wear a jacket in winter."
-      },
-      {
-        "word": "Color",
-        "translation": "Color",
-        "example": "What is your favorite color?"
-      }
+    "grammar": "Goal: point to things while shopping using this/that/these/those, and ask about price.\n\nRule: demonstratives depend on two things - is it near or far, and is it one thing or more than one? This (near, singular), these (near, plural), that (far, singular), those (far, plural).\n\nPattern: This/That + singular noun. These/Those + plural noun. How much + is/are + demonstrative + noun?\n\nExamples:\n1. This shirt is blue.\n2. These shoes are nice.\n3. That dress (over there) is red.\n4. Those pants are new.\n5. How much is this T-shirt?\n6. How much are these shoes?\n7. I like that jacket.\n8. Those shoes are too small.\n\nAffirmative: This/That/These/Those + is/are + adjective or noun. Example: \"This shirt is blue.\"\n\nNegative: add not after is/are. Example: \"This shirt isn't blue.\" \"Those shoes aren't expensive.\"\n\nQuestions: \"How much is/are...?\" for price; \"Is/Are this/that/these/those...?\" for yes/no questions. Example: \"Is that dress red?\" \"Are these shoes yours?\"\n\nContractions: isn't = is not, aren't = are not, that's = that is.\n\nCommon mistakes: ✗ \"This shoes are nice\" → ✓ \"These shoes are nice\" (shoes is plural, so \"these\", not \"this\"). ✗ \"How much is these shoes?\" → ✓ \"How much are these shoes?\" (plural noun needs \"are\"). ✗ \"Those shirt\" → ✓ \"That shirt\" (singular noun needs \"that\", not \"those\").\n\nCompare: this/that = one thing (singular verb \"is\"); these/those = more than one thing (plural verb \"are\"). Near = this/these; far = that/those.\n\nMini practice: complete. \"___ shoes (in my hands) are white.\" → These. \"___ jacket (across the store) is nice.\" → That. \"How much ___ this shirt?\" → is.\n\nSummary: use this/these for things close to you and that/those for things farther away; match singular nouns with this/that + is, and plural nouns with these/those + are.",
+    "phrases": [
+      "this shirt",
+      "these shoes",
+      "that dress (over there)",
+      "How much is/are...?"
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-clothes-and-shopping-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "___ shirt (in my hand) is blue.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o2",
+                "text": "These"
+              },
+              {
+                "id": "o3",
+                "text": "Those"
+              },
+              {
+                "id": "o4",
+                "text": "That"
+              },
+              {
+                "id": "o1",
+                "text": "This"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "___ shoes (over there) are nice.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "This"
+              },
+              {
+                "id": "o2",
+                "text": "That"
+              },
+              {
+                "id": "o3",
+                "text": "Those"
+              },
+              {
+                "id": "o4",
+                "text": "It"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "How much ___ this T-shirt?",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "is"
+              },
+              {
+                "id": "o2",
+                "text": "are"
+              },
+              {
+                "id": "o3",
+                "text": "am"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How much ___ these shoes?",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "is"
+              },
+              {
+                "id": "o2",
+                "text": "are"
+              },
+              {
+                "id": "o3",
+                "text": "am"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"This shoes are nice.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "It should be \"These shoes are nice\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"This shoes is nice\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"That shoes are nice\""
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Choose the correct negative sentence.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "This shirt don't blue."
+              },
+              {
+                "id": "o2",
+                "text": "This shirt isn't blue."
+              },
+              {
+                "id": "o3",
+                "text": "This shirt not is blue."
+              },
+              {
+                "id": "o4",
+                "text": "This shirt aren't blue."
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "Which question is correct?",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "That dress is red?"
+              },
+              {
+                "id": "o2",
+                "text": "Is that dress red?"
+              },
+              {
+                "id": "o3",
+                "text": "Is red that dress?"
+              },
+              {
+                "id": "o4",
+                "text": "That is dress red?"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "A jacket far away from you: \"I like ___ jacket.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "this"
+              },
+              {
+                "id": "o2",
+                "text": "these"
+              },
+              {
+                "id": "o3",
+                "text": "that"
+              },
+              {
+                "id": "o4",
+                "text": "those"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "Choose the sentence equivalent to \"Those shoes are not expensive.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Those shoes isn't expensive."
+              },
+              {
+                "id": "o2",
+                "text": "Those shoes aren't expensive."
+              },
+              {
+                "id": "o3",
+                "text": "Those shoes not expensive."
+              },
+              {
+                "id": "o4",
+                "text": "That shoes aren't expensive."
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "Complete the dialogue: A: \"How much are those pants?\" B: \"___ twenty dollars.\"",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "They're"
+              },
+              {
+                "id": "o2",
+                "text": "It's"
+              },
+              {
+                "id": "o3",
+                "text": "This is"
+              },
+              {
+                "id": "o4",
+                "text": "That is"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "What does \"Size\" mean?",
+        "prompt": "___ shirt (in my hand) is blue.",
         "options": [
-          "Talla",
-          "Precio",
-          "Color",
-          "Vestido"
+          "This",
+          "These",
+          "Those",
+          "That"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "What does \"Wear\" mean?",
+        "prompt": "___ shoes (over there) are nice.",
         "options": [
-          "Comprar",
-          "Vender",
-          "Llevar puesto",
-          "Lavar"
+          "This",
+          "That",
+          "Those",
+          "It"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "What does \"Price\" mean?",
+        "prompt": "How much ___ this T-shirt?",
         "options": [
-          "Precio",
-          "Color",
-          "Talla",
-          "Zapatos"
+          "is",
+          "are",
+          "am",
+          "be"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How much ___ these shoes?",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
         ]
       }
     ]
@@ -70388,121 +70095,96 @@
     ]
   },
   {
-    "slug": "english-a1-weather-and-travel-reading",
+    "slug": "english-a1-clothes-and-shopping-vocabulary",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "weather-and-travel",
-    "title": "Our Trip to the Mountains",
+    "skill": "vocabulary",
+    "unitId": "clothes-and-shopping",
+    "title": "Clothes and Colors",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 120,
-    "estimatedMinutes": 10,
-    "description": "A family takes a trip and talks about the weather.",
-    "intro": "A family takes a trip and talks about the weather.",
+    "xpReward": 20,
+    "orderIndex": 115,
+    "estimatedMinutes": 6,
+    "description": "Words for clothing items and colors.",
+    "intro": "Words for clothing items and colors.",
     "mission": "",
     "grammar": "",
     "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Our Trip to the Mountains",
-      "parts": [
-        "Next month, my family is going to travel to the mountains. The weather there is usually cool, not hot like the beach. In the mountains, it sometimes rains in the afternoon, so we need to check the weather before we go. I am already thinking about what to pack.",
-        "We are going to pack jackets and warm clothes because the nights are cold. My father is going to drive, and the trip takes about three hours. My mother is going to bring snacks and water for the journey. We are also going to bring a camera to take photos.",
-        "I am very excited because it is going to be my first time in the mountains! My brother says there are beautiful views and many trails for walking. We are going to stay in a small cabin near a lake. I can't wait for our trip!"
-      ],
-      "questions": [
-        "Where is the family going to travel?",
-        "What is the weather like there?",
-        "How long does the trip take?"
-      ],
-      "ordering": {
-        "prompt": "Put the events of the story in order.",
-        "events": [
-          "The family checks the weather and packs jackets.",
-          "Father drives the family to the mountains.",
-          "The family arrives at the small cabin.",
-          "The family walks on the mountain trails."
-        ]
+    "vocabulary": [
+      {
+        "word": "Shirt",
+        "translation": "Camisa",
+        "example": "I bought a blue shirt."
       },
-      "text": "Next month, my family is going to travel to the mountains. The weather there is usually cool, not hot like the beach. In the mountains, it sometimes rains in the afternoon, so we need to check the weather before we go. I am already thinking about what to pack.\n\nWe are going to pack jackets and warm clothes because the nights are cold. My father is going to drive, and the trip takes about three hours. My mother is going to bring snacks and water for the journey. We are also going to bring a camera to take photos.\n\nI am very excited because it is going to be my first time in the mountains! My brother says there are beautiful views and many trails for walking. We are going to stay in a small cabin near a lake. I can't wait for our trip!\n\nThe text does not ask a beginner to say everything perfectly. It asks for one clear action at a time. Reading slowly, noticing a useful word and using it in a short answer is enough for a first practice. With each return to the topic, the learner understands a little more and can add one new detail to the conversation."
-    },
+      {
+        "word": "Pants",
+        "translation": "Pantalones",
+        "example": "These black pants are new."
+      },
+      {
+        "word": "Shoes",
+        "translation": "Zapatos",
+        "example": "My shoes are white."
+      },
+      {
+        "word": "Dress",
+        "translation": "Vestido",
+        "example": "She is wearing a red dress."
+      },
+      {
+        "word": "Size",
+        "translation": "Talla",
+        "example": "What size do you need?"
+      },
+      {
+        "word": "Price",
+        "translation": "Precio",
+        "example": "What is the price of this shirt?"
+      },
+      {
+        "word": "Wear",
+        "translation": "Llevar puesto",
+        "example": "I wear a jacket in winter."
+      },
+      {
+        "word": "Color",
+        "translation": "Color",
+        "example": "What is your favorite color?"
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Where is the family going?",
+        "prompt": "What does \"Size\" mean?",
         "options": [
-          "The beach",
-          "The mountains",
-          "Another country",
-          "The city"
+          "Talla",
+          "Precio",
+          "Color",
+          "Vestido"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "What is the weather usually like there?",
+        "prompt": "What does \"Wear\" mean?",
         "options": [
-          "Very hot",
-          "Cool",
-          "Rainy every day",
-          "Snowy"
+          "Comprar",
+          "Vender",
+          "Llevar puesto",
+          "Lavar"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "How long does the trip take?",
+        "prompt": "What does \"Price\" mean?",
         "options": [
-          "One hour",
-          "Two hours",
-          "Three hours",
-          "A whole day"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Where are they going to stay?",
-        "options": [
-          "A hotel",
-          "A small cabin",
-          "A tent",
-          "Their car"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The nights in the mountains are cold.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: This is not the writer's first time in the mountains.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "True or false: The family is going to bring a camera.",
-        "options": [
-          "True",
-          "False"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the best word: My brother says there are beautiful ___ and many trails.",
-        "options": [
-          "views",
-          "shoes",
-          "phones",
-          "prices"
+          "Precio",
+          "Color",
+          "Talla",
+          "Zapatos"
         ]
       }
     ]
@@ -71002,263 +70684,104 @@
     ]
   },
   {
-    "slug": "english-a1-weather-and-travel-listening",
+    "slug": "english-a1-weather-and-travel-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "weather-and-travel",
-    "title": "A Day at the Beach",
+    "title": "The First Ascent of Mount Everest",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 25,
-    "orderIndex": 121,
+    "orderIndex": 120,
     "estimatedMinutes": 10,
-    "description": "Official English A1 listening story.",
-    "intro": "Listen to Sofia and Marco checking the weather before planning a weekend trip.",
+    "description": "A real story at English A1 level.",
+    "intro": "A real story at English A1 level.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "What's the weather like?",
-      "It's sunny/rainy/cold.",
-      "It's going to rain.",
-      "Let's..."
-    ],
-    "vocabulary": [
-      {
-        "word": "Saturday",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "morning",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "weather",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "sunny",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Sofia",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "family",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "It is Saturday morning, and the weather is sunny and warm. Sofia and her family decide to go to the beach. They pack towels, water, food, and sunscreen. The weather forecast says it may rain in the afternoon, so they also take an umbrella. They leave home at nine o’clock and arrive at the beach one hour later. Sofia swims in the sea and plays with her brother. At two o’clock, dark clouds appear. The family packs their things and goes home before the rain begins.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "A Day at the Beach",
-      "mainTranscript": "It is Saturday morning, and the weather is sunny and warm. Sofia and her family decide to go to the beach. They pack towels, water, food, and sunscreen. The weather forecast says it may rain in the afternoon, so they also take an umbrella. They leave home at nine o’clock and arrive at the beach one hour later. Sofia swims in the sea and plays with her brother. At two o’clock, dark clouds appear. The family packs their things and goes home before the rain begins.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "It is Saturday morning, and the weather is sunny and warm."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Sofia and her family decide to go to the beach."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "They pack towels, water, food, and sunscreen."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "The weather forecast says it may rain in the afternoon, so they also take an umbrella."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "They leave home at nine o’clock and arrive at the beach one hour later."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Sofia swims in the sea and plays with her brother."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "At two o’clock, dark clouds appear."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "The family packs their things and goes home before the rain begins."
-        }
+    "reading": {
+      "title": "The First Ascent of Mount Everest",
+      "parts": [
+        "Mount Everest is the highest mountain on Earth. It is located in the Himalayas, on the border between Nepal and Tibet.",
+        "In 1953, Edmund Hillary from New Zealand and Tenzing Norgay from Nepal reached the summit together. They faced cold weather, strong winds and low oxygen.",
+        "Their achievement was a major moment in the history of exploration. Today, Everest is visited by experienced climbers from many countries."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "en-US",
-        "focusWords": [
-          "Saturday",
-          "morning",
-          "weather",
-          "sunny",
-          "Sofia",
-          "family"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "english-a1-weather-and-travel-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Which detail opens the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "It is Saturday morning, and the weather is sunny and warm."
-              },
-              {
-                "id": "o2",
-                "text": "The family packs their things and goes home before the rain begins."
-              },
-              {
-                "id": "o3",
-                "text": "At two o’clock, dark clouds appear."
-              },
-              {
-                "id": "o4",
-                "text": "Sofia swims in the sea and plays with her brother."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "What happens next in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "The family packs their things and goes home before the rain begins."
-              },
-              {
-                "id": "o2",
-                "text": "At two o’clock, dark clouds appear."
-              },
-              {
-                "id": "o3",
-                "text": "Sofia swims in the sea and plays with her brother."
-              },
-              {
-                "id": "o4",
-                "text": "They pack towels, water, food, and sunscreen."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Which event happens later in the story?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Sofia and her family decide to go to the beach."
-              },
-              {
-                "id": "o2",
-                "text": "The family packs their things and goes home before the rain begins."
-              },
-              {
-                "id": "o3",
-                "text": "They leave home at nine o’clock and arrive at the beach one hour later."
-              },
-              {
-                "id": "o4",
-                "text": "It is Saturday morning, and the weather is sunny and warm."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "How does the story end?",
-            "options": [
-              {
-                "id": "o1",
-                "text": "They pack towels, water, food, and sunscreen."
-              },
-              {
-                "id": "o2",
-                "text": "The family packs their things and goes home before the rain begins."
-              },
-              {
-                "id": "o3",
-                "text": "It is Saturday morning, and the weather is sunny and warm."
-              },
-              {
-                "id": "o4",
-                "text": "Sofia and her family decide to go to the beach."
-              }
-            ]
-          }
+      "questions": [
+        "Where is Mount Everest located?",
+        "Who reached the summit in 1953?",
+        "What difficulties did the climbers face?",
+        "Is this a real-world story?",
+        "What kind of information does the story provide?"
+      ],
+      "ordering": {
+        "prompt": "Put the events of the story in order.",
+        "events": [
+          "The family checks the weather and packs jackets.",
+          "Father drives the family to the mountains.",
+          "The family arrives at the small cabin.",
+          "The family walks on the mountain trails."
         ]
       },
-      "grammarTest": null
+      "text": "Mount Everest is the highest mountain on Earth. It is located in the Himalayas, on the border between Nepal and Tibet.\n\nIn 1953, Edmund Hillary from New Zealand and Tenzing Norgay from Nepal reached the summit together. They faced cold weather, strong winds and low oxygen.\n\nTheir achievement was a major moment in the history of exploration. Today, Everest is visited by experienced climbers from many countries.",
+      "illustration": {
+        "alt": "Mount Everest beneath clouds"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Which detail opens the story?",
+        "prompt": "Where is Mount Everest located?",
         "options": [
-          "It is Saturday morning, and the weather is sunny and warm.",
-          "The family packs their things and goes home before the rain begins.",
-          "At two o’clock, dark clouds appear.",
-          "Sofia swims in the sea and plays with her brother."
-        ]
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Mount Everest is the highest mountain on Earth. It is located in the Himalayas, on the border between Nepal and Tibet. In 1953, Edmund Hillary from New Zealand and Tenzing Norgay from Nepal reached the summit together. They faced cold weather, strong winds and low oxygen. Their achievement was a major moment in the history of exploration. Today, Everest is visited by experienced climbers from many countries."
       },
       {
         "type": "mcq",
-        "prompt": "What happens next in the story?",
+        "prompt": "Who reached the summit in 1953?",
         "options": [
-          "The family packs their things and goes home before the rain begins.",
-          "At two o’clock, dark clouds appear.",
-          "Sofia swims in the sea and plays with her brother.",
-          "They pack towels, water, food, and sunscreen."
-        ]
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Mount Everest is the highest mountain on Earth. It is located in the Himalayas, on the border between Nepal and Tibet. In 1953, Edmund Hillary from New Zealand and Tenzing Norgay from Nepal reached the summit together. They faced cold weather, strong winds and low oxygen. Their achievement was a major moment in the history of exploration. Today, Everest is visited by experienced climbers from many countries."
       },
       {
         "type": "mcq",
-        "prompt": "Which event happens later in the story?",
+        "prompt": "What difficulties did the climbers face?",
         "options": [
-          "Sofia and her family decide to go to the beach.",
-          "The family packs their things and goes home before the rain begins.",
-          "They leave home at nine o’clock and arrive at the beach one hour later.",
-          "It is Saturday morning, and the weather is sunny and warm."
-        ]
+          "It is explained in the story",
+          "It is not mentioned",
+          "It is a guess",
+          "It is fictional"
+        ],
+        "evidence": "Mount Everest is the highest mountain on Earth. It is located in the Himalayas, on the border between Nepal and Tibet. In 1953, Edmund Hillary from New Zealand and Tenzing Norgay from Nepal reached the summit together. They faced cold weather, strong winds and low oxygen. Their achievement was a major moment in the history of exploration. Today, Everest is visited by experienced climbers from many countries."
       },
       {
         "type": "mcq",
-        "prompt": "How does the story end?",
+        "prompt": "The reading describes a real person or event.",
         "options": [
-          "They pack towels, water, food, and sunscreen.",
-          "The family packs their things and goes home before the rain begins.",
-          "It is Saturday morning, and the weather is sunny and warm.",
-          "Sofia and her family decide to go to the beach."
-        ]
+          "True",
+          "False"
+        ],
+        "evidence": "Mount Everest is the highest mountain on Earth. It is located in the Himalayas, on the border between Nepal and Tibet. In 1953, Edmund Hillary from New Zealand and Tenzing Norgay from Nepal reached the summit together. They faced cold weather, strong winds and low oxygen. Their achievement was a major moment in the history of exploration. Today, Everest is visited by experienced climbers from many countries."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The information in the reading is useful for learning English.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "evidence": "Mount Everest is the highest mountain on Earth. It is located in the Himalayas, on the border between Nepal and Tibet. In 1953, Edmund Hillary from New Zealand and Tenzing Norgay from Nepal reached the summit together. They faced cold weather, strong winds and low oxygen. Their achievement was a major moment in the history of exploration. Today, Everest is visited by experienced climbers from many countries."
       }
     ]
   },
@@ -72107,55 +71630,263 @@
     ]
   },
   {
-    "slug": "english-a1-weather-and-travel-speaking",
+    "slug": "english-a1-weather-and-travel-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "weather-and-travel",
-    "title": "Talk About the Weather and Plans",
+    "title": "A Day at the Beach",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 122,
-    "estimatedMinutes": 8,
-    "description": "Practice describing the weather and travel plans.",
-    "intro": "Practice describing the weather and travel plans.",
-    "mission": "Tell a partner what the weather is like today and one place you are going to visit soon.",
+    "xpReward": 25,
+    "orderIndex": 121,
+    "estimatedMinutes": 10,
+    "description": "Official English A1 listening story.",
+    "intro": "Listen to Sofia and Marco checking the weather before planning a weekend trip.",
+    "mission": "",
     "grammar": "",
     "phrases": [
-      "It's sunny/rainy/cold/hot today.",
-      "I'm going to travel to...",
       "What's the weather like?",
-      "I'm going to pack..."
+      "It's sunny/rainy/cold.",
+      "It's going to rain.",
+      "Let's..."
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "You",
-        "line": "It's sunny today. I'm going to go to the park.",
-        "translation": "Hoy está soleado. Voy a ir al parque."
+        "word": "Saturday",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Partner",
-        "line": "What are you going to wear?",
-        "translation": "¿Qué vas a usar?"
+        "word": "morning",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "You",
-        "line": "I'm going to wear a T-shirt because it's hot.",
-        "translation": "Voy a usar una camiseta porque hace calor."
+        "word": "weather",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "sunny",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Sofia",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "family",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "It is Saturday morning, and the weather is sunny and warm. Sofia and her family decide to go to the beach. They pack towels, water, food, and sunscreen. The weather forecast says it may rain in the afternoon, so they also take an umbrella. They leave home at nine o’clock and arrive at the beach one hour later. Sofia swims in the sea and plays with her brother. At two o’clock, dark clouds appear. The family packs their things and goes home before the rain begins.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "A Day at the Beach",
+      "mainTranscript": "It is Saturday morning, and the weather is sunny and warm. Sofia and her family decide to go to the beach. They pack towels, water, food, and sunscreen. The weather forecast says it may rain in the afternoon, so they also take an umbrella. They leave home at nine o’clock and arrive at the beach one hour later. Sofia swims in the sea and plays with her brother. At two o’clock, dark clouds appear. The family packs their things and goes home before the rain begins.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "It is Saturday morning, and the weather is sunny and warm."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Sofia and her family decide to go to the beach."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "They pack towels, water, food, and sunscreen."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "The weather forecast says it may rain in the afternoon, so they also take an umbrella."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "They leave home at nine o’clock and arrive at the beach one hour later."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Sofia swims in the sea and plays with her brother."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "At two o’clock, dark clouds appear."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "The family packs their things and goes home before the rain begins."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "en-US",
+        "focusWords": [
+          "Saturday",
+          "morning",
+          "weather",
+          "sunny",
+          "Sofia",
+          "family"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "english-a1-weather-and-travel-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Which detail opens the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "It is Saturday morning, and the weather is sunny and warm."
+              },
+              {
+                "id": "o2",
+                "text": "The family packs their things and goes home before the rain begins."
+              },
+              {
+                "id": "o3",
+                "text": "At two o’clock, dark clouds appear."
+              },
+              {
+                "id": "o4",
+                "text": "Sofia swims in the sea and plays with her brother."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "What happens next in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "The family packs their things and goes home before the rain begins."
+              },
+              {
+                "id": "o2",
+                "text": "At two o’clock, dark clouds appear."
+              },
+              {
+                "id": "o3",
+                "text": "Sofia swims in the sea and plays with her brother."
+              },
+              {
+                "id": "o4",
+                "text": "They pack towels, water, food, and sunscreen."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Which event happens later in the story?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Sofia and her family decide to go to the beach."
+              },
+              {
+                "id": "o2",
+                "text": "The family packs their things and goes home before the rain begins."
+              },
+              {
+                "id": "o3",
+                "text": "They leave home at nine o’clock and arrive at the beach one hour later."
+              },
+              {
+                "id": "o4",
+                "text": "It is Saturday morning, and the weather is sunny and warm."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "How does the story end?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "They pack towels, water, food, and sunscreen."
+              },
+              {
+                "id": "o2",
+                "text": "The family packs their things and goes home before the rain begins."
+              },
+              {
+                "id": "o3",
+                "text": "It is Saturday morning, and the weather is sunny and warm."
+              },
+              {
+                "id": "o4",
+                "text": "Sofia and her family decide to go to the beach."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Say out loud today's weather and one travel or weekend plan."
+        "type": "mcq",
+        "prompt": "Which detail opens the story?",
+        "options": [
+          "It is Saturday morning, and the weather is sunny and warm.",
+          "The family packs their things and goes home before the rain begins.",
+          "At two o’clock, dark clouds appear.",
+          "Sofia swims in the sea and plays with her brother."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Ask a partner \"What are you going to do this weekend?\" and listen to their plan."
+        "type": "mcq",
+        "prompt": "What happens next in the story?",
+        "options": [
+          "The family packs their things and goes home before the rain begins.",
+          "At two o’clock, dark clouds appear.",
+          "Sofia swims in the sea and plays with her brother.",
+          "They pack towels, water, food, and sunscreen."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which event happens later in the story?",
+        "options": [
+          "Sofia and her family decide to go to the beach.",
+          "The family packs their things and goes home before the rain begins.",
+          "They leave home at nine o’clock and arrive at the beach one hour later.",
+          "It is Saturday morning, and the weather is sunny and warm."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does the story end?",
+        "options": [
+          "They pack towels, water, food, and sunscreen.",
+          "The family packs their things and goes home before the rain begins.",
+          "It is Saturday morning, and the weather is sunny and warm.",
+          "Sofia and her family decide to go to the beach."
+        ]
       }
     ]
   },
@@ -72445,32 +72176,42 @@
     ]
   },
   {
-    "slug": "english-a1-weather-and-travel-writing",
+    "slug": "english-a1-weather-and-travel-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "weather-and-travel",
-    "title": "Write About a Trip",
+    "title": "Talk About the Weather and Plans",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 123,
-    "estimatedMinutes": 12,
-    "description": "Write sentences about a future trip using \"going to\".",
-    "intro": "Write sentences about a future trip using \"going to\".",
-    "mission": "Write 3-4 sentences about a trip you are going to take, including the weather and what you are going to pack.",
+    "xpReward": 20,
+    "orderIndex": 122,
+    "estimatedMinutes": 8,
+    "description": "Practice describing the weather and travel plans.",
+    "intro": "Practice describing the weather and travel plans.",
+    "mission": "Tell a partner what the weather is like today and one place you are going to visit soon.",
     "grammar": "",
     "phrases": [
+      "It's sunny/rainy/cold/hot today.",
       "I'm going to travel to...",
-      "The weather is going to be...",
-      "I'm going to pack...",
-      "I am excited because..."
+      "What's the weather like?",
+      "I'm going to pack..."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Model",
-        "line": "Next month I am going to travel to the mountains. The weather is going to be cool. I am going to pack a jacket.",
-        "translation": "El próximo mes voy a viajar a las montañas. El clima va a estar fresco. Voy a empacar una chaqueta."
+        "speaker": "You",
+        "line": "It's sunny today. I'm going to go to the park.",
+        "translation": "Hoy está soleado. Voy a ir al parque."
+      },
+      {
+        "speaker": "Partner",
+        "line": "What are you going to wear?",
+        "translation": "¿Qué vas a usar?"
+      },
+      {
+        "speaker": "You",
+        "line": "I'm going to wear a T-shirt because it's hot.",
+        "translation": "Voy a usar una camiseta porque hace calor."
       }
     ],
     "reading": null,
@@ -72478,8 +72219,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Write 3-4 sentences about a trip you are going to take, using \"going to\"."
+        "type": "speaking",
+        "prompt": "Say out loud today's weather and one travel or weekend plan."
+      },
+      {
+        "type": "practice",
+        "prompt": "Ask a partner \"What are you going to do this weekend?\" and listen to their plan."
       }
     ]
   },
@@ -72707,319 +72452,41 @@
     ]
   },
   {
-    "slug": "english-a1-weather-and-travel-grammar",
+    "slug": "english-a1-weather-and-travel-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "weather-and-travel",
-    "title": "Present Continuous and \"Going To\" for Plans",
+    "title": "Write About a Trip",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 124,
-    "estimatedMinutes": 8,
-    "description": "Learn to describe the weather now and talk about future plans.",
-    "intro": "Learn to describe the weather now and talk about future plans.",
-    "mission": "",
-    "grammar": "Goal: describe what is happening right now (weather) and talk about future plans.\n\nRule: the present continuous (is/am/are + verb-ing) describes something happening at this moment, including weather. \"Going to\" + base verb talks about a plan or intention for the future. Both need the correct form of \"to be\" before the main verb.\n\nPattern: Subject + am/is/are + verb-ing (now). Subject + am/is/are + going to + base verb (future plan).\n\nExamples:\n1. It is raining right now.\n2. It is snowing in the mountains.\n3. I am going to travel next month.\n4. She is going to pack a jacket.\n5. We are going to visit the beach.\n6. Look! It is getting cloudy.\n7. They are going to stay home because it's cold.\n8. He is packing his bag now.\n\nAffirmative: subject + am/is/are + verb-ing OR going to + verb. Example: \"We are going to visit the mountains.\"\n\nNegative: add not after am/is/are. Example: \"It isn't raining now.\" \"I am not going to travel this weekend.\"\n\nQuestions: Am/Is/Are + subject + verb-ing/going to + verb...? Example: \"Is it raining?\" \"Are you going to pack a jacket?\"\n\nContractions: it's = it is, I'm = I am, isn't = is not, aren't = are not.\n\nCommon mistakes: ✗ \"It rain now\" → ✓ \"It is raining now\" (need \"to be\" + verb-ing). ✗ \"She going to pack\" → ✓ \"She is going to pack\" (don't forget \"is/am/are\"). ✗ \"We going visit\" → ✓ \"We are going to visit\" (need \"to\" between going and the verb).\n\nCompare: present continuous for NOW (It is raining = happening this second); \"going to\" for a PLAN (I am going to travel = decided before, will happen later).\n\nMini practice: complete. \"Look outside, it (rain) ___ .\" → is raining. \"Next week, we (visit) ___ the mountains.\" → are going to visit.\n\nSummary: use is/am/are + verb-ing for what is happening now (including weather); use is/am/are + going to + verb for future plans.",
+    "xpReward": 25,
+    "orderIndex": 123,
+    "estimatedMinutes": 12,
+    "description": "Write sentences about a future trip using \"going to\".",
+    "intro": "Write sentences about a future trip using \"going to\".",
+    "mission": "Write 3-4 sentences about a trip you are going to take, including the weather and what you are going to pack.",
+    "grammar": "",
     "phrases": [
-      "It is raining.",
-      "It is snowing.",
-      "I am going to travel.",
-      "She is going to pack..."
+      "I'm going to travel to...",
+      "The weather is going to be...",
+      "I'm going to pack...",
+      "I am excited because..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Model",
+        "line": "Next month I am going to travel to the mountains. The weather is going to be cool. I am going to pack a jacket.",
+        "translation": "El próximo mes voy a viajar a las montañas. El clima va a estar fresco. Voy a empacar una chaqueta."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "english-a1-weather-and-travel-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Look outside - it ___ raining right now.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o2",
-                "text": "are"
-              },
-              {
-                "id": "o3",
-                "text": "am"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              },
-              {
-                "id": "o1",
-                "text": "is"
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Next week, we ___ going to visit the mountains.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "is"
-              },
-              {
-                "id": "o2",
-                "text": "am"
-              },
-              {
-                "id": "o3",
-                "text": "are"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "She ___ going to pack a jacket because it's cold.",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "am"
-              },
-              {
-                "id": "o2",
-                "text": "is"
-              },
-              {
-                "id": "o3",
-                "text": "are"
-              },
-              {
-                "id": "o4",
-                "text": "be"
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Choose the correct sentence for \"now\".",
-            "difficulty": "easy",
-            "options": [
-              {
-                "id": "o1",
-                "text": "It rain today."
-              },
-              {
-                "id": "o2",
-                "text": "It is rain today."
-              },
-              {
-                "id": "o3",
-                "text": "It is raining today."
-              },
-              {
-                "id": "o4",
-                "text": "It raining today."
-              }
-            ]
-          },
-          {
-            "id": "q5",
-            "type": "mcq",
-            "prompt": "Find the mistake: \"We going to visit the beach.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "There is no mistake"
-              },
-              {
-                "id": "o2",
-                "text": "It should be \"We are going to visit the beach\""
-              },
-              {
-                "id": "o3",
-                "text": "It should be \"We goes to visit the beach\""
-              },
-              {
-                "id": "o4",
-                "text": "It should be \"We go to visit the beach\""
-              }
-            ]
-          },
-          {
-            "id": "q6",
-            "type": "mcq",
-            "prompt": "Choose the correct negative sentence.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "It don't raining now."
-              },
-              {
-                "id": "o2",
-                "text": "It isn't raining now."
-              },
-              {
-                "id": "o3",
-                "text": "It not is raining now."
-              },
-              {
-                "id": "o4",
-                "text": "It doesn't raining now."
-              }
-            ]
-          },
-          {
-            "id": "q7",
-            "type": "mcq",
-            "prompt": "Which question is correct?",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Is it raining?"
-              },
-              {
-                "id": "o2",
-                "text": "It is raining?"
-              },
-              {
-                "id": "o3",
-                "text": "Is raining it?"
-              },
-              {
-                "id": "o4",
-                "text": "It raining is?"
-              }
-            ]
-          },
-          {
-            "id": "q8",
-            "type": "mcq",
-            "prompt": "A: \"Are you going to pack a jacket?\" B: \"Yes, ___.\"",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "I is"
-              },
-              {
-                "id": "o2",
-                "text": "I am"
-              },
-              {
-                "id": "o3",
-                "text": "I do"
-              },
-              {
-                "id": "o4",
-                "text": "I are"
-              }
-            ]
-          },
-          {
-            "id": "q9",
-            "type": "mcq",
-            "prompt": "Choose the sentence that describes a future plan, not something happening now.",
-            "difficulty": "medium",
-            "options": [
-              {
-                "id": "o1",
-                "text": "It is snowing in the mountains."
-              },
-              {
-                "id": "o2",
-                "text": "I am going to travel next month."
-              },
-              {
-                "id": "o3",
-                "text": "Look, it is raining."
-              },
-              {
-                "id": "o4",
-                "text": "She is packing her bag right now."
-              }
-            ]
-          },
-          {
-            "id": "q10",
-            "type": "mcq",
-            "prompt": "What is the short form of \"it is\" in \"It's raining\"?",
-            "difficulty": "hard",
-            "options": [
-              {
-                "id": "o1",
-                "text": "it is"
-              },
-              {
-                "id": "o2",
-                "text": "its"
-              },
-              {
-                "id": "o3",
-                "text": "it's"
-              },
-              {
-                "id": "o4",
-                "text": "it are"
-              }
-            ]
-          }
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "Look outside - it ___ raining right now.",
-        "options": [
-          "is",
-          "are",
-          "am",
-          "be"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Next week, we ___ going to visit the mountains.",
-        "options": [
-          "is",
-          "am",
-          "are",
-          "be"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "She ___ going to pack a jacket because it's cold.",
-        "options": [
-          "am",
-          "is",
-          "are",
-          "be"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Choose the correct sentence for \"now\".",
-        "options": [
-          "It rain today.",
-          "It is rain today.",
-          "It is raining today.",
-          "It raining today."
-        ]
+        "type": "writing",
+        "prompt": "Write 3-4 sentences about a trip you are going to take, using \"going to\"."
       }
     ]
   },
@@ -74332,96 +73799,318 @@
     ]
   },
   {
-    "slug": "english-a1-weather-and-travel-vocabulary",
+    "slug": "english-a1-weather-and-travel-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "weather-and-travel",
-    "title": "Weather and Travel Words",
+    "title": "Present Continuous and \"Going To\" for Plans",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 20,
-    "orderIndex": 125,
-    "estimatedMinutes": 6,
-    "description": "Words for weather conditions and travel.",
-    "intro": "Words for weather conditions and travel.",
+    "orderIndex": 124,
+    "estimatedMinutes": 8,
+    "description": "Learn to describe the weather now and talk about future plans.",
+    "intro": "Learn to describe the weather now and talk about future plans.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Sunny",
-        "translation": "Soleado",
-        "example": "It's sunny today."
-      },
-      {
-        "word": "Rainy",
-        "translation": "Lluvioso",
-        "example": "Tomorrow is going to be rainy."
-      },
-      {
-        "word": "Cold",
-        "translation": "Frío",
-        "example": "It's cold in the mountains."
-      },
-      {
-        "word": "Hot",
-        "translation": "Caluroso",
-        "example": "It's very hot at the beach."
-      },
-      {
-        "word": "Trip",
-        "translation": "Viaje",
-        "example": "Our trip is next month."
-      },
-      {
-        "word": "Pack",
-        "translation": "Empacar",
-        "example": "I need to pack my bag."
-      },
-      {
-        "word": "Beach",
-        "translation": "Playa",
-        "example": "We are going to the beach."
-      },
-      {
-        "word": "Mountain",
-        "translation": "Montaña",
-        "example": "The mountains are beautiful."
-      }
+    "grammar": "Goal: describe what is happening right now (weather) and talk about future plans.\n\nRule: the present continuous (is/am/are + verb-ing) describes something happening at this moment, including weather. \"Going to\" + base verb talks about a plan or intention for the future. Both need the correct form of \"to be\" before the main verb.\n\nPattern: Subject + am/is/are + verb-ing (now). Subject + am/is/are + going to + base verb (future plan).\n\nExamples:\n1. It is raining right now.\n2. It is snowing in the mountains.\n3. I am going to travel next month.\n4. She is going to pack a jacket.\n5. We are going to visit the beach.\n6. Look! It is getting cloudy.\n7. They are going to stay home because it's cold.\n8. He is packing his bag now.\n\nAffirmative: subject + am/is/are + verb-ing OR going to + verb. Example: \"We are going to visit the mountains.\"\n\nNegative: add not after am/is/are. Example: \"It isn't raining now.\" \"I am not going to travel this weekend.\"\n\nQuestions: Am/Is/Are + subject + verb-ing/going to + verb...? Example: \"Is it raining?\" \"Are you going to pack a jacket?\"\n\nContractions: it's = it is, I'm = I am, isn't = is not, aren't = are not.\n\nCommon mistakes: ✗ \"It rain now\" → ✓ \"It is raining now\" (need \"to be\" + verb-ing). ✗ \"She going to pack\" → ✓ \"She is going to pack\" (don't forget \"is/am/are\"). ✗ \"We going visit\" → ✓ \"We are going to visit\" (need \"to\" between going and the verb).\n\nCompare: present continuous for NOW (It is raining = happening this second); \"going to\" for a PLAN (I am going to travel = decided before, will happen later).\n\nMini practice: complete. \"Look outside, it (rain) ___ .\" → is raining. \"Next week, we (visit) ___ the mountains.\" → are going to visit.\n\nSummary: use is/am/are + verb-ing for what is happening now (including weather); use is/am/are + going to + verb for future plans.",
+    "phrases": [
+      "It is raining.",
+      "It is snowing.",
+      "I am going to travel.",
+      "She is going to pack..."
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "english-a1-weather-and-travel-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Look outside - it ___ raining right now.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o2",
+                "text": "are"
+              },
+              {
+                "id": "o3",
+                "text": "am"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              },
+              {
+                "id": "o1",
+                "text": "is"
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Next week, we ___ going to visit the mountains.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "is"
+              },
+              {
+                "id": "o2",
+                "text": "am"
+              },
+              {
+                "id": "o3",
+                "text": "are"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "She ___ going to pack a jacket because it's cold.",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "am"
+              },
+              {
+                "id": "o2",
+                "text": "is"
+              },
+              {
+                "id": "o3",
+                "text": "are"
+              },
+              {
+                "id": "o4",
+                "text": "be"
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Choose the correct sentence for \"now\".",
+            "difficulty": "easy",
+            "options": [
+              {
+                "id": "o1",
+                "text": "It rain today."
+              },
+              {
+                "id": "o2",
+                "text": "It is rain today."
+              },
+              {
+                "id": "o3",
+                "text": "It is raining today."
+              },
+              {
+                "id": "o4",
+                "text": "It raining today."
+              }
+            ]
+          },
+          {
+            "id": "q5",
+            "type": "mcq",
+            "prompt": "Find the mistake: \"We going to visit the beach.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "There is no mistake"
+              },
+              {
+                "id": "o2",
+                "text": "It should be \"We are going to visit the beach\""
+              },
+              {
+                "id": "o3",
+                "text": "It should be \"We goes to visit the beach\""
+              },
+              {
+                "id": "o4",
+                "text": "It should be \"We go to visit the beach\""
+              }
+            ]
+          },
+          {
+            "id": "q6",
+            "type": "mcq",
+            "prompt": "Choose the correct negative sentence.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "It don't raining now."
+              },
+              {
+                "id": "o2",
+                "text": "It isn't raining now."
+              },
+              {
+                "id": "o3",
+                "text": "It not is raining now."
+              },
+              {
+                "id": "o4",
+                "text": "It doesn't raining now."
+              }
+            ]
+          },
+          {
+            "id": "q7",
+            "type": "mcq",
+            "prompt": "Which question is correct?",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Is it raining?"
+              },
+              {
+                "id": "o2",
+                "text": "It is raining?"
+              },
+              {
+                "id": "o3",
+                "text": "Is raining it?"
+              },
+              {
+                "id": "o4",
+                "text": "It raining is?"
+              }
+            ]
+          },
+          {
+            "id": "q8",
+            "type": "mcq",
+            "prompt": "A: \"Are you going to pack a jacket?\" B: \"Yes, ___.\"",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "I is"
+              },
+              {
+                "id": "o2",
+                "text": "I am"
+              },
+              {
+                "id": "o3",
+                "text": "I do"
+              },
+              {
+                "id": "o4",
+                "text": "I are"
+              }
+            ]
+          },
+          {
+            "id": "q9",
+            "type": "mcq",
+            "prompt": "Choose the sentence that describes a future plan, not something happening now.",
+            "difficulty": "medium",
+            "options": [
+              {
+                "id": "o1",
+                "text": "It is snowing in the mountains."
+              },
+              {
+                "id": "o2",
+                "text": "I am going to travel next month."
+              },
+              {
+                "id": "o3",
+                "text": "Look, it is raining."
+              },
+              {
+                "id": "o4",
+                "text": "She is packing her bag right now."
+              }
+            ]
+          },
+          {
+            "id": "q10",
+            "type": "mcq",
+            "prompt": "What is the short form of \"it is\" in \"It's raining\"?",
+            "difficulty": "hard",
+            "options": [
+              {
+                "id": "o1",
+                "text": "it is"
+              },
+              {
+                "id": "o2",
+                "text": "its"
+              },
+              {
+                "id": "o3",
+                "text": "it's"
+              },
+              {
+                "id": "o4",
+                "text": "it are"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "What does \"Rainy\" mean?",
+        "prompt": "Look outside - it ___ raining right now.",
         "options": [
-          "Soleado",
-          "Lluvioso",
-          "Frío",
-          "Caluroso"
+          "is",
+          "are",
+          "am",
+          "be"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "What does \"Pack\" mean?",
+        "prompt": "Next week, we ___ going to visit the mountains.",
         "options": [
-          "Viajar",
-          "Empacar",
-          "Llegar",
-          "Nadar"
+          "is",
+          "am",
+          "are",
+          "be"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "What does \"Mountain\" mean?",
+        "prompt": "She ___ going to pack a jacket because it's cold.",
         "options": [
-          "Playa",
-          "Ciudad",
-          "Montaña",
-          "Río"
+          "am",
+          "is",
+          "are",
+          "be"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct sentence for \"now\".",
+        "options": [
+          "It rain today.",
+          "It is rain today.",
+          "It is raining today.",
+          "It raining today."
         ]
       }
     ]
@@ -75681,6 +75370,101 @@
         "explanation": ""
       }
     ]
+  },
+  {
+    "slug": "english-a1-weather-and-travel-vocabulary",
+    "level": "A1",
+    "skill": "vocabulary",
+    "unitId": "weather-and-travel",
+    "title": "Weather and Travel Words",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 125,
+    "estimatedMinutes": 6,
+    "description": "Words for weather conditions and travel.",
+    "intro": "Words for weather conditions and travel.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [],
+    "vocabulary": [
+      {
+        "word": "Sunny",
+        "translation": "Soleado",
+        "example": "It's sunny today."
+      },
+      {
+        "word": "Rainy",
+        "translation": "Lluvioso",
+        "example": "Tomorrow is going to be rainy."
+      },
+      {
+        "word": "Cold",
+        "translation": "Frío",
+        "example": "It's cold in the mountains."
+      },
+      {
+        "word": "Hot",
+        "translation": "Caluroso",
+        "example": "It's very hot at the beach."
+      },
+      {
+        "word": "Trip",
+        "translation": "Viaje",
+        "example": "Our trip is next month."
+      },
+      {
+        "word": "Pack",
+        "translation": "Empacar",
+        "example": "I need to pack my bag."
+      },
+      {
+        "word": "Beach",
+        "translation": "Playa",
+        "example": "We are going to the beach."
+      },
+      {
+        "word": "Mountain",
+        "translation": "Montaña",
+        "example": "The mountains are beautiful."
+      }
+    ],
+    "dialogue": [],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "What does \"Rainy\" mean?",
+        "options": [
+          "Soleado",
+          "Lluvioso",
+          "Frío",
+          "Caluroso"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Pack\" mean?",
+        "options": [
+          "Viajar",
+          "Empacar",
+          "Llegar",
+          "Nadar"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "What does \"Mountain\" mean?",
+        "options": [
+          "Playa",
+          "Ciudad",
+          "Montaña",
+          "Río"
+        ]
+      }
+    ]
   }
 ];
 
@@ -75711,36 +75495,6 @@
         "household activities"
       ],
       "scenario": "Una semana normal se vuelve especial cuando recibes una visita inesperada."
-    }
-  },
-  {
-    "id": "hello",
-    "slug": "hello",
-    "level": "A1",
-    "title": "Introducing Yourself",
-    "titleEs": "Presentarte",
-    "description": "Greetings, introductions and the alphabet.",
-    "order": 1,
-    "unitOverview": {
-      "objective": "Presentarte, saludar y conocer a otras personas.",
-      "outcomes": [
-        "decir tu nombre",
-        "preguntar el nombre de otra persona",
-        "usar saludos formales e informales",
-        "deletrear información básica"
-      ],
-      "grammar": [
-        "verb to be",
-        "subject pronouns",
-        "basic questions"
-      ],
-      "vocabulary": [
-        "greetings",
-        "names",
-        "classroom expressions",
-        "numbers 0–20"
-      ],
-      "scenario": "Tu primer día en una clase de inglés."
     }
   },
   {
@@ -75858,6 +75612,36 @@
     }
   },
   {
+    "id": "hello",
+    "slug": "hello",
+    "level": "A1",
+    "title": "Introducing Yourself",
+    "titleEs": "Presentarte",
+    "description": "Greetings, introductions and the alphabet.",
+    "order": 1,
+    "unitOverview": {
+      "objective": "Presentarte, saludar y conocer a otras personas.",
+      "outcomes": [
+        "decir tu nombre",
+        "preguntar el nombre de otra persona",
+        "usar saludos formales e informales",
+        "deletrear información básica"
+      ],
+      "grammar": [
+        "verb to be",
+        "subject pronouns",
+        "basic questions"
+      ],
+      "vocabulary": [
+        "greetings",
+        "names",
+        "classroom expressions",
+        "numbers 0–20"
+      ],
+      "scenario": "Tu primer día en una clase de inglés."
+    }
+  },
+  {
     "id": "family-and-relationships",
     "slug": "family-and-relationships",
     "level": "A2",
@@ -75884,16 +75668,6 @@
       ],
       "scenario": "La familia de Sarah se reúne cada mes para un gran almuerzo dominical, y hoy Sarah lleva a alguien nuevo."
     }
-  },
-  {
-    "id": "about-me",
-    "slug": "about-me",
-    "level": "A1",
-    "title": "About Me",
-    "titleEs": "Sobre mí",
-    "description": "Name, age, nationality and feelings.",
-    "order": 2,
-    "unitOverview": null
   },
   {
     "id": "plastic-pollution-cities",
@@ -76010,6 +75784,16 @@
     }
   },
   {
+    "id": "about-me",
+    "slug": "about-me",
+    "level": "A1",
+    "title": "About Me",
+    "titleEs": "Sobre mí",
+    "description": "Name, age, nationality and feelings.",
+    "order": 2,
+    "unitOverview": null
+  },
+  {
     "id": "home-and-neighborhood",
     "slug": "home-and-neighborhood",
     "level": "A2",
@@ -76036,16 +75820,6 @@
       ],
       "scenario": "Sarah visita el piso nuevo de Lucy en Leeds por primera vez y descubre su vecindario."
     }
-  },
-  {
-    "id": "family-and-friends",
-    "slug": "family-and-friends",
-    "level": "A1",
-    "title": "My Family and Friends",
-    "titleEs": "Mi familia y amigos",
-    "description": "Family members, possessive 's, and describing people.",
-    "order": 3,
-    "unitOverview": null
   },
   {
     "id": "climate-change-daily-decisions",
@@ -76162,6 +75936,16 @@
     }
   },
   {
+    "id": "family-and-friends",
+    "slug": "family-and-friends",
+    "level": "A1",
+    "title": "My Family and Friends",
+    "titleEs": "Mi familia y amigos",
+    "description": "Family members, possessive 's, and describing people.",
+    "order": 3,
+    "unitOverview": null
+  },
+  {
     "id": "food-and-shopping",
     "slug": "food-and-shopping",
     "level": "A2",
@@ -76188,16 +75972,6 @@
       ],
       "scenario": "Sarah cocina cena para Daniel por primera vez, y todo empieza con una lista de compras."
     }
-  },
-  {
-    "id": "my-school",
-    "slug": "my-school",
-    "level": "A1",
-    "title": "My School",
-    "titleEs": "Mi escuela",
-    "description": "School objects, subjects and classroom language.",
-    "order": 4,
-    "unitOverview": null
   },
   {
     "id": "corruption-public-trust",
@@ -76314,6 +76088,16 @@
     }
   },
   {
+    "id": "my-school",
+    "slug": "my-school",
+    "level": "A1",
+    "title": "My School",
+    "titleEs": "Mi escuela",
+    "description": "School objects, subjects and classroom language.",
+    "order": 4,
+    "unitOverview": null
+  },
+  {
     "id": "past-experiences",
     "slug": "past-experiences",
     "level": "A2",
@@ -76339,16 +76123,6 @@
       ],
       "scenario": "Daniel le pregunta a Sarah sobre su viaje más memorable, y ella le cuenta la historia de una mochila por Europa."
     }
-  },
-  {
-    "id": "daily-routine",
-    "slug": "daily-routine",
-    "level": "A1",
-    "title": "My Daily Routine",
-    "titleEs": "Mi rutina diaria",
-    "description": "Daily activities and the present simple.",
-    "order": 5,
-    "unitOverview": null
   },
   {
     "id": "fourth-of-july",
@@ -76465,6 +76239,16 @@
     }
   },
   {
+    "id": "daily-routine",
+    "slug": "daily-routine",
+    "level": "A1",
+    "title": "My Daily Routine",
+    "titleEs": "Mi rutina diaria",
+    "description": "Daily activities and the present simple.",
+    "order": 5,
+    "unitOverview": null
+  },
+  {
     "id": "travel-and-transportation",
     "slug": "travel-and-transportation",
     "level": "A2",
@@ -76490,16 +76274,6 @@
       ],
       "scenario": "Sarah y Daniel planean su primer viaje juntos, comparando ciudades, hoteles y formas de transporte."
     }
-  },
-  {
-    "id": "time-and-dates",
-    "slug": "time-and-dates",
-    "level": "A1",
-    "title": "Time and Dates",
-    "titleEs": "La hora y las fechas",
-    "description": "Telling time, days, months and prepositions of time.",
-    "order": 6,
-    "unitOverview": null
   },
   {
     "id": "migration-cultural-identity",
@@ -76616,6 +76390,16 @@
     }
   },
   {
+    "id": "time-and-dates",
+    "slug": "time-and-dates",
+    "level": "A1",
+    "title": "Time and Dates",
+    "titleEs": "La hora y las fechas",
+    "description": "Telling time, days, months and prepositions of time.",
+    "order": 6,
+    "unitOverview": null
+  },
+  {
     "id": "health-and-healthy-habits",
     "slug": "health-and-healthy-habits",
     "level": "A2",
@@ -76642,16 +76426,6 @@
       ],
       "scenario": "Sarah se resfría después del viaje a Edimburgo, visita al médico, y decide adoptar hábitos más saludables."
     }
-  },
-  {
-    "id": "food-and-drinks",
-    "slug": "food-and-drinks",
-    "level": "A1",
-    "title": "Food and Drinks",
-    "titleEs": "Comidas y bebidas",
-    "description": "Food vocabulary, likes/dislikes, and countable/uncountable nouns.",
-    "order": 7,
-    "unitOverview": null
   },
   {
     "id": "housing-inequality",
@@ -76768,6 +76542,16 @@
     }
   },
   {
+    "id": "food-and-drinks",
+    "slug": "food-and-drinks",
+    "level": "A1",
+    "title": "Food and Drinks",
+    "titleEs": "Comidas y bebidas",
+    "description": "Food vocabulary, likes/dislikes, and countable/uncountable nouns.",
+    "order": 7,
+    "unitOverview": null
+  },
+  {
     "id": "plans-and-celebrations",
     "slug": "plans-and-celebrations",
     "level": "A2",
@@ -76794,16 +76578,6 @@
       ],
       "scenario": "Sarah organiza una fiesta sorpresa de cumpleaños para Daniel, con la ayuda de Lucy y el resto de la familia."
     }
-  },
-  {
-    "id": "my-home",
-    "slug": "my-home",
-    "level": "A1",
-    "title": "My Home",
-    "titleEs": "Mi hogar",
-    "description": "Rooms, furniture, and prepositions of place.",
-    "order": 8,
-    "unitOverview": null
   },
   {
     "id": "ai-and-employment",
@@ -76920,6 +76694,16 @@
     }
   },
   {
+    "id": "my-home",
+    "slug": "my-home",
+    "level": "A1",
+    "title": "My Home",
+    "titleEs": "Mi hogar",
+    "description": "Rooms, furniture, and prepositions of place.",
+    "order": 8,
+    "unitOverview": null
+  },
+  {
     "id": "school-and-work",
     "slug": "school-and-work",
     "level": "A2",
@@ -76945,16 +76729,6 @@
       ],
       "scenario": "A Sarah le ofrecen liderar un proyecto importante en su trabajo, y demuestra que puede con el reto."
     }
-  },
-  {
-    "id": "my-town",
-    "slug": "my-town",
-    "level": "A1",
-    "title": "My Town",
-    "titleEs": "Mi ciudad",
-    "description": "Places in town and giving directions.",
-    "order": 9,
-    "unitOverview": null
   },
   {
     "id": "fast-fashion-hidden-costs",
@@ -77071,6 +76845,16 @@
     }
   },
   {
+    "id": "my-town",
+    "slug": "my-town",
+    "level": "A1",
+    "title": "My Town",
+    "titleEs": "Mi ciudad",
+    "description": "Places in town and giving directions.",
+    "order": 9,
+    "unitOverview": null
+  },
+  {
     "id": "stories-and-achievements",
     "slug": "stories-and-achievements",
     "level": "A2",
@@ -77096,16 +76880,6 @@
       ],
       "scenario": "En Nochevieja, Sarah y Daniel repasan todo lo que han vivido y logrado juntos a lo largo del año."
     }
-  },
-  {
-    "id": "free-time",
-    "slug": "free-time",
-    "level": "A1",
-    "title": "Free Time",
-    "titleEs": "Tiempo libre",
-    "description": "Hobbies, sports and adverbs of frequency.",
-    "order": 10,
-    "unitOverview": null
   },
   {
     "id": "education-social-mobility",
@@ -77222,13 +76996,13 @@
     }
   },
   {
-    "id": "clothes-and-shopping",
-    "slug": "clothes-and-shopping",
+    "id": "free-time",
+    "slug": "free-time",
     "level": "A1",
-    "title": "Clothes and Shopping",
-    "titleEs": "Ropa y compras",
-    "description": "Clothing items, colors and shopping dialogues.",
-    "order": 11,
+    "title": "Free Time",
+    "titleEs": "Tiempo libre",
+    "description": "Hobbies, sports and adverbs of frequency.",
+    "order": 10,
     "unitOverview": null
   },
   {
@@ -77346,13 +77120,13 @@
     }
   },
   {
-    "id": "weather-and-travel",
-    "slug": "weather-and-travel",
+    "id": "clothes-and-shopping",
+    "slug": "clothes-and-shopping",
     "level": "A1",
-    "title": "Weather and Travel",
-    "titleEs": "El clima y los viajes",
-    "description": "Weather expressions, seasons, and travel plans.",
-    "order": 12,
+    "title": "Clothes and Shopping",
+    "titleEs": "Ropa y compras",
+    "description": "Clothing items, colors and shopping dialogues.",
+    "order": 11,
     "unitOverview": null
   },
   {
@@ -77468,6 +77242,16 @@
       ],
       "scenario": "Sarah begins a professional course while Daniel helps international guests understand local information."
     }
+  },
+  {
+    "id": "weather-and-travel",
+    "slug": "weather-and-travel",
+    "level": "A1",
+    "title": "Weather and Travel",
+    "titleEs": "El clima y los viajes",
+    "description": "Weather expressions, seasons, and travel plans.",
+    "order": 12,
+    "unitOverview": null
   }
 ];
 })();

@@ -43,17 +43,17 @@
       ],
       [
         "Mission",
-        "Une courte biographie de Zinédine Zidane, en trois parties."
+        "Une histoire réelle adaptée au niveau français A1."
       ]
     ],
     "reading": {
       "title": "Français A1 Reading",
-      "text": "Chaque mois, des milliers de visiteurs voyagent de Tours à Paris. Beaucoup de touristes vont visiter la tour Eiffel, le Louvre et Notre-Dame. Avant de partir, il est utile de regarder la météo sur son téléphone. « Il va faire beau et il va faire seize degrés, » dit souvent l'application. « Parfait, » disent les voyageurs prudents, « mais nous allons quand même prendre des parapluies, au cas où ! » La tour Eiffel, disent les guides touristiques, est magnifique à toutes les saisons.\n\nLe jour du départ, il fait souvent beau, mais un peu frais le matin. Les voyageurs prennent le train à la gare de Tours. Le voyage dure environ une heure. Dans le train, on peut regarder le paysage : des champs, des rivières et de petits villages. « Le train arrive à Paris vers midi, » annonce souvent le contrôleur. Beaucoup de jeunes voyageurs sont très excités, parce que c'est parfois leur premier voyage à Paris.\n\nÀ Paris, il commence parfois à pleuvoir un peu l'après-midi, mais cela n'empêche pas les visiteurs de voir la tour Eiffel. « Il pleut, mais ce n'est pas grave, » disent souvent les touristes en riant, « nous avons des parapluies ! » Pour beaucoup de voyageurs, ce trajet Tours-Paris devient l'un des meilleurs souvenirs de leur année, un moment qu'ils gardent dans leur cœur pour toujours.",
+      "text": "L’Everest est la plus haute montagne du monde. Elle se trouve dans l’Himalaya, à la frontière entre le Népal et le Tibet.\n\nEn 1953, Edmund Hillary de Nouvelle-Zélande et Tenzing Norgay du Népal atteignent ensemble le sommet.\n\nLes deux hommes affrontent le froid, le vent et le manque d’oxygène. Leur succès reste un moment important de l’histoire de l’alpinisme.",
       "questions": [
-        "Où voyagent les touristes dans ce texte ?",
-        "Comment voyagent-ils de Tours à Paris ?",
-        "Combien de temps dure le voyage en train ?",
-        "Quel temps fait-il parfois l'après-midi à Paris ?"
+        "Où se trouve l’Everest ?",
+        "Qui atteint le sommet en 1953 ?",
+        "Quels dangers rencontrent les deux hommes ?",
+        "Pourquoi leur réussite est-elle importante ?"
       ]
     }
   },
@@ -341,97 +341,6 @@
 
   window.ANDERGO_LANGUAGE_WORLDS.lessons = window.ANDERGO_LANGUAGE_WORLDS.lessons || {};
   window.ANDERGO_LANGUAGE_WORLDS.lessons.french = [
-  {
-    "slug": "french-a1-bonjour-et-bienvenue-reading",
-    "level": "A1",
-    "skill": "reading",
-    "unitId": "bonjour-et-bienvenue",
-    "title": "Zinédine Zidane, un champion français",
-    "accessTier": "free",
-    "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 10,
-    "estimatedMinutes": 10,
-    "description": "Une courte biographie de Zinédine Zidane, en trois parties.",
-    "intro": "Une courte biographie de Zinédine Zidane, en trois parties.",
-    "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Zinédine Zidane, un champion français",
-      "illustration": {
-        "src": "/assets/readings/french/a1/bienvenue-a-tours.webp",
-        "alt": "Zinédine Zidane, footballeur français"
-      },
-      "parts": [
-        "Bonjour ! Voici l'histoire de Zinédine Zidane. Il s'appelle Zinédine, mais tout le monde dit « Zizou ». Il vient de Marseille, une grande ville en France. Sa famille vient d'Algérie. Zinédine est né en 1972. Aujourd'hui, il est très célèbre. Il est footballeur et entraîneur. Quand il est jeune, il joue au football dans la rue avec ses amis, dans le quartier de La Castellane, à Marseille. Il est timide, mais sur le terrain, il est déjà très fort. Les gens du quartier disent : « Ce garçon est spécial. »",
-        "À dix-sept ans, Zinédine quitte Marseille pour jouer dans un grand club, à Cannes. Plus tard, il joue pour la France, à la Coupe du Monde. En 1998, la France est championne du monde de football ! Zinédine marque deux buts dans le match final. Toute la France est heureuse. Il dit : « Bonjour à tous, merci pour votre soutien ! » Les journalistes l'appellent un héros national. Il est fier de sa famille et de ses origines.",
-        "Après sa carrière de joueur, Zinédine devient entraîneur. Il travaille en Espagne, avec un grand club, le Real Madrid. Sous sa direction, l'équipe gagne plusieurs titres importants. Zinédine est un exemple pour beaucoup de jeunes en France : un enfant d'un quartier populaire qui devient une légende du sport. Aujourd'hui, son nom reste un symbole de réussite et de travail."
-      ],
-      "questions": [
-        "Comment appelle-t-on Zinédine Zidane ?",
-        "D'où vient la famille de Zinédine Zidane ?",
-        "Dans quel quartier joue-t-il au football, enfant ?",
-        "Qu'est-ce que Zidane fait en 1998 ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "Zinédine joue au football dans la rue, à Marseille.",
-          "Il quitte Marseille pour jouer à Cannes.",
-          "La France est championne du monde en 1998.",
-          "Zinédine devient entraîneur du Real Madrid."
-        ]
-      },
-      "text": "Bonjour ! Voici l'histoire de Zinédine Zidane. Il s'appelle Zinédine, mais tout le monde dit « Zizou ». Il vient de Marseille, une grande ville en France. Sa famille vient d'Algérie. Zinédine est né en 1972. Aujourd'hui, il est très célèbre. Il est footballeur et entraîneur. Quand il est jeune, il joue au football dans la rue avec ses amis, dans le quartier de La Castellane, à Marseille. Il est timide, mais sur le terrain, il est déjà très fort. Les gens du quartier disent : « Ce garçon est spécial. »\n\nÀ dix-sept ans, Zinédine quitte Marseille pour jouer dans un grand club, à Cannes. Plus tard, il joue pour la France, à la Coupe du Monde. En 1998, la France est championne du monde de football ! Zinédine marque deux buts dans le match final. Toute la France est heureuse. Il dit : « Bonjour à tous, merci pour votre soutien ! » Les journalistes l'appellent un héros national. Il est fier de sa famille et de ses origines.\n\nAprès sa carrière de joueur, Zinédine devient entraîneur. Il travaille en Espagne, avec un grand club, le Real Madrid. Sous sa direction, l'équipe gagne plusieurs titres importants. Zinédine est un exemple pour beaucoup de jeunes en France : un enfant d'un quartier populaire qui devient une légende du sport. Aujourd'hui, son nom reste un symbole de réussite et de travail."
-    },
-    "transcript": "",
-    "extra": null,
-    "exercises": [
-      {
-        "type": "mcq",
-        "prompt": "Comment appelle-t-on Zinédine Zidane ?",
-        "options": [
-          "Zizou",
-          "Zizo",
-          "Zidou",
-          "Zizi"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "D'où vient la famille de Zinédine Zidane ?",
-        "options": [
-          "De France",
-          "D'Algérie",
-          "Du Maroc",
-          "D'Espagne"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Dans quel quartier joue-t-il au football, enfant ?",
-        "options": [
-          "La Castellane, à Marseille",
-          "Le centre de Cannes",
-          "Le centre de Tours",
-          "Un quartier de Madrid"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Qu'est-ce que Zidane fait en 1998 ?",
-        "options": [
-          "Il devient entraîneur",
-          "Il marque deux buts en finale de Coupe du Monde",
-          "Il quitte le football",
-          "Il déménage en Algérie"
-        ]
-      }
-    ]
-  },
   {
     "slug": "french-a2-les-achats-reading",
     "level": "A2",
@@ -939,273 +848,97 @@
     ]
   },
   {
-    "slug": "french-a1-bonjour-et-bienvenue-listening",
+    "slug": "french-a1-bonjour-et-bienvenue-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "bonjour-et-bienvenue",
-    "title": "Bienvenue à Tours !",
+    "title": "Zinédine Zidane, un champion français",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 25,
-    "orderIndex": 11,
+    "orderIndex": 10,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Léa et Camila devant l'école, le premier jour. Fais attention à la façon de se saluer et de se présenter.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Comment tu t'appelles ?",
-      "Enchanté(e).",
-      "Comment ça va ?",
-      "À bientôt !"
-    ],
-    "vocabulary": [
-      {
-        "word": "Bonjour",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "m’appelle",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Camila",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "dominicaine",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Aujourd’hui",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Tours",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Bonjour ! Je m’appelle Camila et je suis dominicaine. Aujourd’hui, je suis à Tours pour mon premier jour d’école. Je suis un peu nerveuse, mais je suis aussi très contente. Dans la classe, il y a Léa, Karim et plusieurs autres élèves. Léa est française et Karim est marocain. Ils sont très sympathiques. La professeure dit : « Vous êtes tous les bienvenus. » Nous sommes dans la même classe et nous sommes prêts à apprendre le français. À la fin de la journée, je dis au revoir à mes nouveaux amis.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Bienvenue à Tours !",
-      "mainTranscript": "Bonjour ! Je m’appelle Camila et je suis dominicaine. Aujourd’hui, je suis à Tours pour mon premier jour d’école. Je suis un peu nerveuse, mais je suis aussi très contente. Dans la classe, il y a Léa, Karim et plusieurs autres élèves. Léa est française et Karim est marocain. Ils sont très sympathiques. La professeure dit : « Vous êtes tous les bienvenus. » Nous sommes dans la même classe et nous sommes prêts à apprendre le français. À la fin de la journée, je dis au revoir à mes nouveaux amis.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Bonjour !"
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Je m’appelle Camila et je suis dominicaine."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Je suis un peu nerveuse, mais je suis aussi très contente."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Dans la classe, il y a Léa, Karim et plusieurs autres élèves."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Léa est française et Karim est marocain."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Ils sont très sympathiques."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "La professeure dit : « Vous êtes tous les bienvenus."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "» Nous sommes dans la même classe et nous sommes prêts à apprendre le français."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "À la fin de la journée, je dis au revoir à mes nouveaux amis."
-        }
-      ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "Bonjour",
-          "m’appelle",
-          "Camila",
-          "dominicaine",
-          "Aujourd’hui",
-          "Tours"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
+    "reading": {
+      "title": "Zinédine Zidane, un champion français",
+      "illustration": {
+        "src": "/assets/readings/french/a1/bienvenue-a-tours.webp",
+        "alt": "Zinédine Zidane célèbre une victoire avec l’équipe de France"
       },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-bonjour-et-bienvenue-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Bienvenue à Tours ! » ? “Bonjour…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Bonjour !"
-              },
-              {
-                "id": "o2",
-                "text": "Je m’appelle Camila et je suis dominicaine."
-              },
-              {
-                "id": "o3",
-                "text": "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
-              },
-              {
-                "id": "o4",
-                "text": "Je suis un peu nerveuse, mais je suis aussi très contente."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Bienvenue à Tours ! » ? “Je suis un peu…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Bonjour !"
-              },
-              {
-                "id": "o2",
-                "text": "Je suis un peu nerveuse, mais je suis aussi très contente."
-              },
-              {
-                "id": "o3",
-                "text": "Je m’appelle Camila et je suis dominicaine."
-              },
-              {
-                "id": "o4",
-                "text": "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Bienvenue à Tours ! » ? “La professeure dit…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Bonjour !"
-              },
-              {
-                "id": "o2",
-                "text": "Je m’appelle Camila et je suis dominicaine."
-              },
-              {
-                "id": "o3",
-                "text": "La professeure dit : « Vous êtes tous les bienvenus."
-              },
-              {
-                "id": "o4",
-                "text": "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Bienvenue à Tours ! » ? “La professeure dit Vous êtes tous les…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Bonjour !"
-              },
-              {
-                "id": "o2",
-                "text": "Je m’appelle Camila et je suis dominicaine."
-              },
-              {
-                "id": "o3",
-                "text": "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
-              },
-              {
-                "id": "o4",
-                "text": "La professeure dit : « Vous êtes tous les bienvenus. » Nous sommes dans la même classe et nous sommes prêts à apprendre le français."
-              }
-            ]
-          }
+      "parts": [
+        "Zinédine Zidane est né à Marseille en 1972. Il grandit à La Castellane avec sa famille. Quand il est enfant, il joue au football dans la rue avec ses amis.",
+        "Zidane devient un joueur célèbre. En 1998, il marque deux buts en finale de la Coupe du monde. La France gagne le match et devient championne du monde.",
+        "Après sa carrière de joueur, Zidane devient entraîneur. Il dirige notamment le Real Madrid en Espagne. Son parcours montre que le travail et la persévérance peuvent mener au succès."
+      ],
+      "questions": [
+        "Où Zidane est-il né ?",
+        "Que se passe-t-il en 1998 ?",
+        "Que fait Zidane après sa carrière de joueur ?",
+        "Quel club espagnol Zidane entraîne-t-il ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "Zinédine joue au football dans la rue, à Marseille.",
+          "Il quitte Marseille pour jouer à Cannes.",
+          "La France est championne du monde en 1998.",
+          "Zinédine devient entraîneur du Real Madrid."
         ]
       },
-      "grammarTest": null
+      "text": "Zinédine Zidane est né à Marseille en 1972. Il grandit à La Castellane avec sa famille. Quand il est enfant, il joue au football dans la rue avec ses amis.\n\nZidane devient un joueur célèbre. En 1998, il marque deux buts en finale de la Coupe du monde. La France gagne le match et devient championne du monde.\n\nAprès sa carrière de joueur, Zidane devient entraîneur. Il dirige notamment le Real Madrid en Espagne. Son parcours montre que le travail et la persévérance peuvent mener au succès."
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Bienvenue à Tours ! » ? “Bonjour…”",
+        "prompt": "Où Zidane est-il né ?",
         "options": [
-          "Bonjour !",
-          "Je m’appelle Camila et je suis dominicaine.",
-          "Aujourd’hui, je suis à Tours pour mon premier jour d’école.",
-          "Je suis un peu nerveuse, mais je suis aussi très contente."
-        ]
+          "À Marseille",
+          "À Lyon",
+          "À Paris",
+          "À Bordeaux"
+        ],
+        "evidence": "Zinédine Zidane est né à Marseille en 1972. Il grandit à La Castellane avec sa famille. Quand il est enfant, il joue au football dans la rue avec ses amis. Zidane devient un joueur célèbre. En 1998, il marque deux buts en finale de la Coupe du monde. La France gagne le match et devient championne du monde. Après sa carrière de joueur, Zidane devient entraîneur. Il dirige notamment le Real Madrid en Espagne. Son parcours montre que le travail et la persévérance peuvent mener au succès."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Bienvenue à Tours ! » ? “Je suis un peu…”",
+        "prompt": "Que se passe-t-il en 1998 ?",
         "options": [
-          "Bonjour !",
-          "Je suis un peu nerveuse, mais je suis aussi très contente.",
-          "Je m’appelle Camila et je suis dominicaine.",
-          "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
-        ]
+          "La France devient championne du monde",
+          "Zidane quitte le football",
+          "Zidane déménage",
+          "La finale est annulée"
+        ],
+        "evidence": "Zinédine Zidane est né à Marseille en 1972. Il grandit à La Castellane avec sa famille. Quand il est enfant, il joue au football dans la rue avec ses amis. Zidane devient un joueur célèbre. En 1998, il marque deux buts en finale de la Coupe du monde. La France gagne le match et devient championne du monde. Après sa carrière de joueur, Zidane devient entraîneur. Il dirige notamment le Real Madrid en Espagne. Son parcours montre que le travail et la persévérance peuvent mener au succès."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Bienvenue à Tours ! » ? “La professeure dit…”",
+        "prompt": "Que fait Zidane après sa carrière de joueur ?",
         "options": [
-          "Bonjour !",
-          "Je m’appelle Camila et je suis dominicaine.",
-          "La professeure dit : « Vous êtes tous les bienvenus.",
-          "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
-        ]
+          "Il devient entraîneur",
+          "Il devient acteur",
+          "Il ouvre un restaurant",
+          "Il arrête toute activité"
+        ],
+        "evidence": "Zinédine Zidane est né à Marseille en 1972. Il grandit à La Castellane avec sa famille. Quand il est enfant, il joue au football dans la rue avec ses amis. Zidane devient un joueur célèbre. En 1998, il marque deux buts en finale de la Coupe du monde. La France gagne le match et devient championne du monde. Après sa carrière de joueur, Zidane devient entraîneur. Il dirige notamment le Real Madrid en Espagne. Son parcours montre que le travail et la persévérance peuvent mener au succès."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Bienvenue à Tours ! » ? “La professeure dit Vous êtes tous les…”",
+        "prompt": "Quel club espagnol Zidane entraîne-t-il ?",
         "options": [
-          "Bonjour !",
-          "Je m’appelle Camila et je suis dominicaine.",
-          "Aujourd’hui, je suis à Tours pour mon premier jour d’école.",
-          "La professeure dit : « Vous êtes tous les bienvenus. » Nous sommes dans la même classe et nous sommes prêts à apprendre le français."
-        ]
+          "Le Real Madrid",
+          "Le FC Barcelone",
+          "Le FC Séville",
+          "Le FC Valencia"
+        ],
+        "evidence": "Zinédine Zidane est né à Marseille en 1972. Il grandit à La Castellane avec sa famille. Quand il est enfant, il joue au football dans la rue avec ses amis. Zidane devient un joueur célèbre. En 1998, il marque deux buts en finale de la Coupe du monde. La France gagne le match et devient championne du monde. Après sa carrière de joueur, Zidane devient entraîneur. Il dirige notamment le Real Madrid en Espagne. Son parcours montre que le travail et la persévérance peuvent mener au succès."
       }
     ]
   },
@@ -2427,61 +2160,273 @@
     ]
   },
   {
-    "slug": "french-a1-bonjour-et-bienvenue-speaking",
+    "slug": "french-a1-bonjour-et-bienvenue-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "bonjour-et-bienvenue",
-    "title": "Dis bonjour !",
+    "title": "Bienvenue à Tours !",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 12,
-    "estimatedMinutes": 8,
-    "description": "Salue un/une camarade et présente-toi à voix haute.",
-    "intro": "Salue un/une camarade et présente-toi à voix haute.",
-    "mission": "Salue un/une camarade, présente-toi avec ton prénom et demande comment il/elle va.",
+    "xpReward": 25,
+    "orderIndex": 11,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Léa et Camila devant l'école, le premier jour. Fais attention à la façon de se saluer et de se présenter.",
+    "mission": "",
     "grammar": "",
     "phrases": [
-      "Bonjour ! / Salut !",
-      "Je m'appelle...",
+      "Comment tu t'appelles ?",
       "Enchanté(e).",
       "Comment ça va ?",
-      "Ça va bien, merci."
+      "À bientôt !"
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Bonjour ! Je m'appelle...",
-        "translation": "Hola, me llamo..."
+        "word": "Bonjour",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Salut ! Je m'appelle... Enchanté(e).",
-        "translation": "Hola, me llamo... Encantado/a."
+        "word": "m’appelle",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Enchanté(e) aussi. Comment ça va ?",
-        "translation": "Encantado/a también. ¿Cómo estás?"
+        "word": "Camila",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Ça va bien, merci. Et toi ?",
-        "translation": "Estoy bien, gracias. ¿Y tú?"
+        "word": "dominicaine",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Aujourd’hui",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Tours",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Bonjour ! Je m’appelle Camila et je suis dominicaine. Aujourd’hui, je suis à Tours pour mon premier jour d’école. Je suis un peu nerveuse, mais je suis aussi très contente. Dans la classe, il y a Léa, Karim et plusieurs autres élèves. Léa est française et Karim est marocain. Ils sont très sympathiques. La professeure dit : « Vous êtes tous les bienvenus. » Nous sommes dans la même classe et nous sommes prêts à apprendre le français. À la fin de la journée, je dis au revoir à mes nouveaux amis.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Bienvenue à Tours !",
+      "mainTranscript": "Bonjour ! Je m’appelle Camila et je suis dominicaine. Aujourd’hui, je suis à Tours pour mon premier jour d’école. Je suis un peu nerveuse, mais je suis aussi très contente. Dans la classe, il y a Léa, Karim et plusieurs autres élèves. Léa est française et Karim est marocain. Ils sont très sympathiques. La professeure dit : « Vous êtes tous les bienvenus. » Nous sommes dans la même classe et nous sommes prêts à apprendre le français. À la fin de la journée, je dis au revoir à mes nouveaux amis.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Bonjour !"
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Je m’appelle Camila et je suis dominicaine."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Je suis un peu nerveuse, mais je suis aussi très contente."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Dans la classe, il y a Léa, Karim et plusieurs autres élèves."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Léa est française et Karim est marocain."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Ils sont très sympathiques."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "La professeure dit : « Vous êtes tous les bienvenus."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "» Nous sommes dans la même classe et nous sommes prêts à apprendre le français."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "À la fin de la journée, je dis au revoir à mes nouveaux amis."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "Bonjour",
+          "m’appelle",
+          "Camila",
+          "dominicaine",
+          "Aujourd’hui",
+          "Tours"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-bonjour-et-bienvenue-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Je m’appelle Camila et je suis dominicaine."
+              },
+              {
+                "id": "o2",
+                "text": "À la fin de la journée, je dis au revoir à mes nouveaux amis."
+              },
+              {
+                "id": "o3",
+                "text": "» Nous sommes dans la même classe et nous sommes prêts à apprendre le français."
+              },
+              {
+                "id": "o4",
+                "text": "La professeure dit : « Vous êtes tous les bienvenus."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "À la fin de la journée, je dis au revoir à mes nouveaux amis."
+              },
+              {
+                "id": "o2",
+                "text": "» Nous sommes dans la même classe et nous sommes prêts à apprendre le français."
+              },
+              {
+                "id": "o3",
+                "text": "La professeure dit : « Vous êtes tous les bienvenus."
+              },
+              {
+                "id": "o4",
+                "text": "Je suis un peu nerveuse, mais je suis aussi très contente."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
+              },
+              {
+                "id": "o2",
+                "text": "Je suis un peu nerveuse, mais je suis aussi très contente."
+              },
+              {
+                "id": "o3",
+                "text": "Ils sont très sympathiques."
+              },
+              {
+                "id": "o4",
+                "text": "Je m’appelle Camila et je suis dominicaine."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Je suis un peu nerveuse, mais je suis aussi très contente."
+              },
+              {
+                "id": "o2",
+                "text": "À la fin de la journée, je dis au revoir à mes nouveaux amis."
+              },
+              {
+                "id": "o3",
+                "text": "Je m’appelle Camila et je suis dominicaine."
+              },
+              {
+                "id": "o4",
+                "text": "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Dis à voix haute : « Bonjour, je m'appelle... » et termine la phrase avec ton prénom."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Je m’appelle Camila et je suis dominicaine.",
+          "À la fin de la journée, je dis au revoir à mes nouveaux amis.",
+          "» Nous sommes dans la même classe et nous sommes prêts à apprendre le français.",
+          "La professeure dit : « Vous êtes tous les bienvenus."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Pratique le dialogue de salutation avec un/une camarade, puis échangez les rôles."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "À la fin de la journée, je dis au revoir à mes nouveaux amis.",
+          "» Nous sommes dans la même classe et nous sommes prêts à apprendre le français.",
+          "La professeure dit : « Vous êtes tous les bienvenus.",
+          "Je suis un peu nerveuse, mais je suis aussi très contente."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Aujourd’hui, je suis à Tours pour mon premier jour d’école.",
+          "Je suis un peu nerveuse, mais je suis aussi très contente.",
+          "Ils sont très sympathiques.",
+          "Je m’appelle Camila et je suis dominicaine."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Je suis un peu nerveuse, mais je suis aussi très contente.",
+          "À la fin de la journée, je dis au revoir à mes nouveaux amis.",
+          "Je m’appelle Camila et je suis dominicaine.",
+          "Aujourd’hui, je suis à Tours pour mon premier jour d’école."
+        ]
       }
     ]
   },
@@ -2803,31 +2748,48 @@
     ]
   },
   {
-    "slug": "french-a1-bonjour-et-bienvenue-writing",
+    "slug": "french-a1-bonjour-et-bienvenue-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "bonjour-et-bienvenue",
-    "title": "Écris ta présentation",
+    "title": "Dis bonjour !",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 13,
-    "estimatedMinutes": 12,
-    "description": "Écris trois phrases simples pour te présenter.",
-    "intro": "Écris trois phrases simples pour te présenter.",
-    "mission": "Écris 3 phrases : ton prénom, comment tu vas aujourd'hui, et une salutation à un ami.",
+    "xpReward": 20,
+    "orderIndex": 12,
+    "estimatedMinutes": 8,
+    "description": "Salue un/une camarade et présente-toi à voix haute.",
+    "intro": "Salue un/une camarade et présente-toi à voix haute.",
+    "mission": "Salue un/une camarade, présente-toi avec ton prénom et demande comment il/elle va.",
     "grammar": "",
     "phrases": [
+      "Bonjour ! / Salut !",
       "Je m'appelle...",
-      "Je vais bien.",
-      "Bonjour, ...!"
+      "Enchanté(e).",
+      "Comment ça va ?",
+      "Ça va bien, merci."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Je m'appelle Camila. Je vais bien aujourd'hui. Bonjour, Léa !",
-        "translation": "Me llamo Camila. Estoy bien hoy. ¡Hola, Léa!"
+        "speaker": "Toi",
+        "line": "Bonjour ! Je m'appelle...",
+        "translation": "Hola, me llamo..."
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Salut ! Je m'appelle... Enchanté(e).",
+        "translation": "Hola, me llamo... Encantado/a."
+      },
+      {
+        "speaker": "Toi",
+        "line": "Enchanté(e) aussi. Comment ça va ?",
+        "translation": "Encantado/a también. ¿Cómo estás?"
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Ça va bien, merci. Et toi ?",
+        "translation": "Estoy bien, gracias. ¿Y tú?"
       }
     ],
     "reading": null,
@@ -2835,8 +2797,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Écris 3 phrases courtes pour te présenter, avec « Je m'appelle... », « Je vais... » et « Bonjour, ...! »"
+        "type": "speaking",
+        "prompt": "Dis à voix haute : « Bonjour, je m'appelle... » et termine la phrase avec ton prénom."
+      },
+      {
+        "type": "practice",
+        "prompt": "Pratique le dialogue de salutation avec un/une camarade, puis échangez les rôles."
       }
     ]
   },
@@ -3093,285 +3059,40 @@
     ]
   },
   {
-    "slug": "french-a1-bonjour-et-bienvenue-grammar",
+    "slug": "french-a1-bonjour-et-bienvenue-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "bonjour-et-bienvenue",
-    "title": "Le verbe être et les pronoms sujets",
+    "title": "Écris ta présentation",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 14,
-    "estimatedMinutes": 8,
-    "description": "Les pronoms sujets et le verbe être au présent, tu et vous.",
-    "intro": "Les pronoms sujets et le verbe être au présent, tu et vous.",
-    "mission": "",
-    "grammar": "Les pronoms sujets sont je, tu, il/elle, nous, vous, ils/elles. Le verbe être change selon le sujet : je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. On utilise tu avec un ami ou un enfant, et vous avec un adulte ou pour être poli. Exemple : « Je suis Camila. Tu es Léa. Vous êtes Madame Dubois. »",
+    "xpReward": 25,
+    "orderIndex": 13,
+    "estimatedMinutes": 12,
+    "description": "Écris trois phrases simples pour te présenter.",
+    "intro": "Écris trois phrases simples pour te présenter.",
+    "mission": "Écris 3 phrases : ton prénom, comment tu vas aujourd'hui, et une salutation à un ami.",
+    "grammar": "",
     "phrases": [
-      "Je suis...",
-      "Tu es...",
-      "Il/Elle est...",
-      "Nous sommes...",
-      "Vous êtes...",
-      "Ils/Elles sont..."
+      "Je m'appelle...",
+      "Je vais bien.",
+      "Bonjour, ...!"
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Je m'appelle Camila. Je vais bien aujourd'hui. Bonjour, Léa !",
+        "translation": "Me llamo Camila. Estoy bien hoy. ¡Hola, Léa!"
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-bonjour-et-bienvenue-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-bonjour-et-bienvenue-grammar-q1",
-            "type": "mcq",
-            "prompt": "Je ___ dominicaine.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "suis"
-              },
-              {
-                "id": "b",
-                "text": "es"
-              },
-              {
-                "id": "c",
-                "text": "est"
-              },
-              {
-                "id": "d",
-                "text": "sommes"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-bonjour-et-bienvenue-grammar-q2",
-            "type": "mcq",
-            "prompt": "Tu ___ nouvelle à l'école.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "suis"
-              },
-              {
-                "id": "b",
-                "text": "es"
-              },
-              {
-                "id": "c",
-                "text": "est"
-              },
-              {
-                "id": "d",
-                "text": "êtes"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-bonjour-et-bienvenue-grammar-q3",
-            "type": "mcq",
-            "prompt": "Madame Dubois ___ la professeure.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "suis"
-              },
-              {
-                "id": "b",
-                "text": "es"
-              },
-              {
-                "id": "c",
-                "text": "est"
-              },
-              {
-                "id": "d",
-                "text": "sont"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-bonjour-et-bienvenue-grammar-q4",
-            "type": "mcq",
-            "prompt": "Léa et Karim ___ mes amis.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "est"
-              },
-              {
-                "id": "b",
-                "text": "es"
-              },
-              {
-                "id": "c",
-                "text": "sommes"
-              },
-              {
-                "id": "d",
-                "text": "sont"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-bonjour-et-bienvenue-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Je es dominicaine. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Je suis dominicaine."
-              },
-              {
-                "id": "b",
-                "text": "Je es dominicaine."
-              },
-              {
-                "id": "c",
-                "text": "Je est dominicaine."
-              },
-              {
-                "id": "d",
-                "text": "Je sommes dominicaine."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-bonjour-et-bienvenue-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Tu suis nouvelle à l'école. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Tu suis nouvelle à l'école."
-              },
-              {
-                "id": "b",
-                "text": "Tu es nouvelle à l'école."
-              },
-              {
-                "id": "c",
-                "text": "Tu est nouvelle à l'école."
-              },
-              {
-                "id": "d",
-                "text": "Tu êtes nouvelle à l'école."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-bonjour-et-bienvenue-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Madame Dubois suis la professeure. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Madame Dubois suis la professeure."
-              },
-              {
-                "id": "b",
-                "text": "Madame Dubois es la professeure."
-              },
-              {
-                "id": "c",
-                "text": "Madame Dubois est la professeure."
-              },
-              {
-                "id": "d",
-                "text": "Madame Dubois sont la professeure."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-bonjour-et-bienvenue-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Léa et Karim est mes amis. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Léa et Karim est mes amis."
-              },
-              {
-                "id": "b",
-                "text": "Léa et Karim es mes amis."
-              },
-              {
-                "id": "c",
-                "text": "Léa et Karim sommes mes amis."
-              },
-              {
-                "id": "d",
-                "text": "Léa et Karim sont mes amis."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Le verbe être et les pronoms sujets",
-        "definition": "Les pronoms sujets sont je, tu, il/elle, nous, vous, ils/elles. Le verbe être change selon le sujet : je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. On utilise tu avec un ami ou un enfant, et vous avec un adulte ou pour être poli. Exemple : « Je suis Camila. Tu es Léa. Vous êtes Madame Dubois. »",
-        "structure": "Forme à observer : Le verbe être et les pronoms sujets. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Les pronoms sujets et le verbe être au présent, tu et vous.",
-        "examples": [
-          "Je suis dominicaine.",
-          "Tu es nouvelle à l'école.",
-          "Madame Dubois est la professeure.",
-          "Léa et Karim sont mes amis."
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "Je ___ dominicaine.",
-        "options": [
-          "suis",
-          "es",
-          "est",
-          "sommes"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Tu ___ nouvelle à l'école.",
-        "options": [
-          "suis",
-          "es",
-          "est",
-          "êtes"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Madame Dubois ___ la professeure.",
-        "options": [
-          "suis",
-          "es",
-          "est",
-          "sont"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Léa et Karim ___ mes amis.",
-        "options": [
-          "est",
-          "es",
-          "sommes",
-          "sont"
-        ]
+        "type": "writing",
+        "prompt": "Écris 3 phrases courtes pour te présenter, avec « Je m'appelle... », « Je vais... » et « Bonjour, ...! »"
       }
     ]
   },
@@ -4933,296 +4654,272 @@
     ]
   },
   {
-    "slug": "french-a1-bonjour-et-bienvenue-vocabulary",
+    "slug": "french-a1-bonjour-et-bienvenue-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "bonjour-et-bienvenue",
-    "title": "Les mots de bienvenue",
+    "title": "Le verbe être et les pronoms sujets",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 20,
-    "orderIndex": 15,
-    "estimatedMinutes": 6,
-    "description": "Le vocabulaire essentiel pour saluer et se présenter.",
-    "intro": "Le vocabulaire essentiel pour saluer et se présenter.",
+    "orderIndex": 14,
+    "estimatedMinutes": 8,
+    "description": "Les pronoms sujets et le verbe être au présent, tu et vous.",
+    "intro": "Les pronoms sujets et le verbe être au présent, tu et vous.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "Bonjour",
-        "translation": "Buenos días / Hola",
-        "example": "Bonjour, madame !",
-        "directSupport": {
-          "definition": "Un mot pour saluer quelqu'un pendant la journée.",
-          "simpleDefinition": "Un mot pour dire bonjour.",
-          "opposites": [
-            "Au revoir"
-          ],
-          "contextExamples": [
-            "Bonjour, madame !",
-            "Bonjour, comment allez-vous ?"
-          ]
-        }
-      },
-      {
-        "word": "Salut",
-        "translation": "Hola (familiar)",
-        "example": "Salut, Karim !",
-        "directSupport": {
-          "definition": "Une façon simple et amicale de dire bonjour.",
-          "simpleDefinition": "Bonjour, en langage familier.",
-          "opposites": [
-            "Au revoir"
-          ],
-          "usageNote": "Utilisé avec les amis ou la famille.",
-          "contextExamples": [
-            "Salut, Karim !",
-            "Salut, ça va ?"
-          ]
-        }
-      },
-      {
-        "word": "Merci",
-        "translation": "Gracias",
-        "example": "Merci beaucoup, Léa.",
-        "directSupport": {
-          "definition": "Un mot pour remercier quelqu'un.",
-          "simpleDefinition": "Un mot de remerciement.",
-          "contextExamples": [
-            "Merci beaucoup, Léa.",
-            "Merci pour ton aide."
-          ]
-        }
-      },
-      {
-        "word": "S'il te plaît",
-        "translation": "Por favor (familiar)",
-        "example": "Répète, s'il te plaît.",
-        "directSupport": {
-          "definition": "Une expression polie utilisée pour demander quelque chose.",
-          "simpleDefinition": "Un mot poli pour demander quelque chose.",
-          "usageNote": "Forme familière - utilisée avec les amis ou la famille.",
-          "contextExamples": [
-            "Répète, s'il te plaît.",
-            "Aide-moi, s'il te plaît."
-          ]
-        }
-      },
-      {
-        "word": "Enchanté(e)",
-        "translation": "Encantado/a",
-        "example": "Enchantée, Camila.",
-        "directSupport": {
-          "definition": "Une expression polie que l'on dit en rencontrant quelqu'un pour la première fois.",
-          "simpleDefinition": "Ce qu'on dit à une nouvelle rencontre.",
-          "contextExamples": [
-            "Enchantée, Camila.",
-            "Enchanté de vous rencontrer."
-          ]
-        }
-      },
-      {
-        "word": "Au revoir",
-        "translation": "Adiós",
-        "example": "Au revoir, à demain !",
-        "directSupport": {
-          "definition": "Un mot que l'on dit en quittant quelqu'un.",
-          "simpleDefinition": "Un mot pour dire au revoir.",
-          "synonyms": [
-            "À bientôt"
-          ],
-          "opposites": [
-            "Bonjour"
-          ],
-          "contextExamples": [
-            "Au revoir, à demain !",
-            "Au revoir et bonne journée."
-          ]
-        }
-      },
-      {
-        "word": "À bientôt",
-        "translation": "Hasta pronto",
-        "example": "À bientôt, Léa !",
-        "directSupport": {
-          "definition": "Une façon de dire au revoir quand on va revoir la personne bientôt.",
-          "simpleDefinition": "Au revoir, à une prochaine fois.",
-          "synonyms": [
-            "Au revoir"
-          ],
-          "contextExamples": [
-            "À bientôt, Léa !",
-            "À bientôt, j'espère."
-          ]
-        }
-      },
-      {
-        "word": "Comment ça va ?",
-        "translation": "¿Cómo estás?",
-        "example": "Comment ça va, Karim ?",
-        "directSupport": {
-          "definition": "Une question pour demander comment quelqu'un se sent.",
-          "simpleDefinition": "Une question pour savoir si tout va bien.",
-          "contextExamples": [
-            "Comment ça va, Karim ?",
-            "Salut ! Comment ça va ?"
-          ]
-        }
-      },
-      {
-        "word": "Ça va bien",
-        "translation": "Estoy bien",
-        "example": "Ça va bien, merci.",
-        "directSupport": {
-          "definition": "Une réponse pour dire que tout va bien.",
-          "simpleDefinition": "Une réponse qui veut dire « tout va bien ».",
-          "contextExamples": [
-            "Ça va bien, merci.",
-            "Ça va bien, et toi ?"
-          ]
-        }
-      },
-      {
-        "word": "Le prénom",
-        "translation": "El nombre de pila",
-        "example": "Mon prénom, c'est Camila.",
-        "directSupport": {
-          "definition": "Le nom que l'on donne à une personne à sa naissance.",
-          "simpleDefinition": "Le premier nom d'une personne.",
-          "contextExamples": [
-            "Mon prénom, c'est Camila.",
-            "Quel est ton prénom ?"
-          ]
-        }
-      },
-      {
-        "word": "La salle de classe",
-        "translation": "El salón de clase",
-        "example": "La salle de classe est grande.",
-        "directSupport": {
-          "definition": "La pièce où les élèves étudient avec le professeur.",
-          "simpleDefinition": "La pièce où l'on a cours.",
-          "contextExamples": [
-            "La salle de classe est grande.",
-            "Nous sommes dans la salle de classe."
-          ]
-        }
-      },
-      {
-        "word": "Le professeur / la professeure",
-        "translation": "El profesor / la profesora",
-        "example": "Madame Dubois est ma professeure.",
-        "directSupport": {
-          "definition": "La personne qui enseigne aux élèves.",
-          "simpleDefinition": "La personne qui enseigne à l'école.",
-          "synonyms": [
-            "Enseignant(e)"
-          ],
-          "opposites": [
-            "L'élève"
-          ],
-          "contextExamples": [
-            "Madame Dubois est ma professeure.",
-            "Le professeur explique la leçon."
-          ]
-        }
-      },
-      {
-        "word": "L'élève",
-        "translation": "El/la estudiante",
-        "example": "Karim est un bon élève.",
-        "directSupport": {
-          "definition": "Une personne qui apprend à l'école.",
-          "simpleDefinition": "Une personne qui étudie à l'école.",
-          "opposites": [
-            "Le professeur"
-          ],
-          "contextExamples": [
-            "Karim est un bon élève.",
-            "L'élève écoute le professeur."
-          ]
-        }
-      },
-      {
-        "word": "L'ami(e)",
-        "translation": "El amigo / la amiga",
-        "example": "Léa est mon amie.",
-        "directSupport": {
-          "definition": "Une personne que l'on aime bien et en qui on a confiance.",
-          "simpleDefinition": "Une personne que l'on aime bien.",
-          "opposites": [
-            "Un inconnu / une inconnue"
-          ],
-          "contextExamples": [
-            "Léa est mon amie.",
-            "C'est mon meilleur ami."
-          ]
-        }
-      },
-      {
-        "word": "Bienvenue",
-        "translation": "Bienvenida/o",
-        "example": "Bienvenue à Tours !",
-        "directSupport": {
-          "definition": "Un mot que l'on dit pour accueillir quelqu'un.",
-          "simpleDefinition": "Un mot pour accueillir quelqu'un.",
-          "contextExamples": [
-            "Bienvenue à Tours !",
-            "Bienvenue dans notre classe."
-          ]
-        }
-      },
-      {
-        "word": "Nouveau / nouvelle",
-        "translation": "Nuevo / nueva",
-        "example": "Je suis nouvelle à l'école.",
-        "directSupport": {
-          "definition": "Qui vient d'arriver ou qui n'existait pas avant.",
-          "simpleDefinition": "Qui vient d'arriver.",
-          "opposites": [
-            "Ancien(ne)"
-          ],
-          "contextExamples": [
-            "Je suis nouvelle à l'école.",
-            "Il y a un nouvel élève."
-          ]
-        }
-      }
+    "grammar": "Les pronoms sujets sont je, tu, il/elle, nous, vous, ils/elles. Le verbe être change selon le sujet : je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. On utilise tu avec un ami ou un enfant, et vous avec un adulte ou pour être poli. Exemple : « Je suis Camila. Tu es Léa. Vous êtes Madame Dubois. »",
+    "phrases": [
+      "Je suis...",
+      "Tu es...",
+      "Il/Elle est...",
+      "Nous sommes...",
+      "Vous êtes...",
+      "Ils/Elles sont..."
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-bonjour-et-bienvenue-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-bonjour-et-bienvenue-grammar-q1",
+            "type": "mcq",
+            "prompt": "Je ___ dominicaine.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "es"
+              },
+              {
+                "id": "b",
+                "text": "est"
+              },
+              {
+                "id": "c",
+                "text": "sommes"
+              },
+              {
+                "id": "d",
+                "text": "suis"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-bonjour-et-bienvenue-grammar-q2",
+            "type": "mcq",
+            "prompt": "Tu ___ nouvelle à l'école.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "suis"
+              },
+              {
+                "id": "b",
+                "text": "es"
+              },
+              {
+                "id": "c",
+                "text": "est"
+              },
+              {
+                "id": "d",
+                "text": "êtes"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-bonjour-et-bienvenue-grammar-q3",
+            "type": "mcq",
+            "prompt": "Madame Dubois ___ la professeure.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "suis"
+              },
+              {
+                "id": "b",
+                "text": "es"
+              },
+              {
+                "id": "c",
+                "text": "est"
+              },
+              {
+                "id": "d",
+                "text": "sont"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-bonjour-et-bienvenue-grammar-q4",
+            "type": "mcq",
+            "prompt": "Léa et Karim ___ mes amis.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "est"
+              },
+              {
+                "id": "b",
+                "text": "es"
+              },
+              {
+                "id": "c",
+                "text": "sommes"
+              },
+              {
+                "id": "d",
+                "text": "sont"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-bonjour-et-bienvenue-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Je suis dominicaine. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Je suis dominicaine."
+              },
+              {
+                "id": "b",
+                "text": "Je es dominicaine."
+              },
+              {
+                "id": "c",
+                "text": "Je est dominicaine."
+              },
+              {
+                "id": "d",
+                "text": "Je sommes dominicaine."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-bonjour-et-bienvenue-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Tu es nouvelle à l'école. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tu suis nouvelle à l'école."
+              },
+              {
+                "id": "b",
+                "text": "Tu es nouvelle à l'école."
+              },
+              {
+                "id": "c",
+                "text": "Tu est nouvelle à l'école."
+              },
+              {
+                "id": "d",
+                "text": "Tu êtes nouvelle à l'école."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-bonjour-et-bienvenue-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Madame Dubois est la professeure. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Madame Dubois suis la professeure."
+              },
+              {
+                "id": "b",
+                "text": "Madame Dubois es la professeure."
+              },
+              {
+                "id": "c",
+                "text": "Madame Dubois est la professeure."
+              },
+              {
+                "id": "d",
+                "text": "Madame Dubois sont la professeure."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-bonjour-et-bienvenue-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Léa et Karim sont mes amis. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Léa et Karim est mes amis."
+              },
+              {
+                "id": "b",
+                "text": "Léa et Karim es mes amis."
+              },
+              {
+                "id": "c",
+                "text": "Léa et Karim sommes mes amis."
+              },
+              {
+                "id": "d",
+                "text": "Léa et Karim sont mes amis."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « merci » ?",
+        "prompt": "Je ___ dominicaine.",
         "options": [
-          "Hola",
-          "Gracias",
-          "Adiós",
-          "Por favor"
+          "suis",
+          "es",
+          "est",
+          "sommes"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « au revoir » ?",
+        "prompt": "Tu ___ nouvelle à l'école.",
         "options": [
-          "Bienvenida",
-          "Encantado",
-          "Adiós",
-          "Buenos días"
+          "suis",
+          "es",
+          "est",
+          "êtes"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « la salle de classe » ?",
+        "prompt": "Madame Dubois ___ la professeure.",
         "options": [
-          "El salón de clase",
-          "El profesor",
-          "El amigo",
-          "El nombre"
+          "suis",
+          "es",
+          "est",
+          "sont"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Léa et Karim ___ mes amis.",
+        "options": [
+          "est",
+          "es",
+          "sommes",
+          "sont"
         ]
       }
     ]
@@ -6362,107 +6059,296 @@
     ]
   },
   {
-    "slug": "french-a1-bonjour-et-bienvenue-dialogue",
+    "slug": "french-a1-bonjour-et-bienvenue-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "bonjour-et-bienvenue",
-    "title": "Une nouvelle camarade",
+    "title": "Les mots de bienvenue",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 20,
-    "orderIndex": 16,
-    "estimatedMinutes": 10,
-    "description": "Camila rencontre Léa devant l'école, le premier jour.",
-    "intro": "Camila arrive à l'école de Tours pour la première fois. Elle rencontre Léa, la fille de sa famille d'accueil, devant l'entrée.",
+    "orderIndex": 15,
+    "estimatedMinutes": 6,
+    "description": "Le vocabulaire essentiel pour saluer et se présenter.",
+    "intro": "Le vocabulaire essentiel pour saluer et se présenter.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Bienvenue à...",
-      "Ne t'inquiète pas.",
-      "Je te présente...",
-      "Enchanté(e)."
-    ],
+    "phrases": [],
     "vocabulary": [
       {
-        "word": "Je te présente...",
-        "translation": "Te presento a...",
-        "example": "Je te présente Karim."
+        "word": "Bonjour",
+        "translation": "Buenos días / Hola",
+        "example": "Bonjour, madame !",
+        "directSupport": {
+          "definition": "Un mot pour saluer quelqu'un pendant la journée.",
+          "simpleDefinition": "Un mot pour dire bonjour.",
+          "opposites": [
+            "Au revoir"
+          ],
+          "contextExamples": [
+            "Bonjour, madame !",
+            "Bonjour, comment allez-vous ?"
+          ]
+        }
       },
       {
-        "word": "Ne t'inquiète pas",
-        "translation": "No te preocupes",
-        "example": "Ne t'inquiète pas, tout va bien."
+        "word": "Salut",
+        "translation": "Hola (familiar)",
+        "example": "Salut, Karim !",
+        "directSupport": {
+          "definition": "Une façon simple et amicale de dire bonjour.",
+          "simpleDefinition": "Bonjour, en langage familier.",
+          "opposites": [
+            "Au revoir"
+          ],
+          "usageNote": "Utilisé avec les amis ou la famille.",
+          "contextExamples": [
+            "Salut, Karim !",
+            "Salut, ça va ?"
+          ]
+        }
+      },
+      {
+        "word": "Merci",
+        "translation": "Gracias",
+        "example": "Merci beaucoup, Léa.",
+        "directSupport": {
+          "definition": "Un mot pour remercier quelqu'un.",
+          "simpleDefinition": "Un mot de remerciement.",
+          "contextExamples": [
+            "Merci beaucoup, Léa.",
+            "Merci pour ton aide."
+          ]
+        }
+      },
+      {
+        "word": "S'il te plaît",
+        "translation": "Por favor (familiar)",
+        "example": "Répète, s'il te plaît.",
+        "directSupport": {
+          "definition": "Une expression polie utilisée pour demander quelque chose.",
+          "simpleDefinition": "Un mot poli pour demander quelque chose.",
+          "usageNote": "Forme familière - utilisée avec les amis ou la famille.",
+          "contextExamples": [
+            "Répète, s'il te plaît.",
+            "Aide-moi, s'il te plaît."
+          ]
+        }
+      },
+      {
+        "word": "Enchanté(e)",
+        "translation": "Encantado/a",
+        "example": "Enchantée, Camila.",
+        "directSupport": {
+          "definition": "Une expression polie que l'on dit en rencontrant quelqu'un pour la première fois.",
+          "simpleDefinition": "Ce qu'on dit à une nouvelle rencontre.",
+          "contextExamples": [
+            "Enchantée, Camila.",
+            "Enchanté de vous rencontrer."
+          ]
+        }
+      },
+      {
+        "word": "Au revoir",
+        "translation": "Adiós",
+        "example": "Au revoir, à demain !",
+        "directSupport": {
+          "definition": "Un mot que l'on dit en quittant quelqu'un.",
+          "simpleDefinition": "Un mot pour dire au revoir.",
+          "synonyms": [
+            "À bientôt"
+          ],
+          "opposites": [
+            "Bonjour"
+          ],
+          "contextExamples": [
+            "Au revoir, à demain !",
+            "Au revoir et bonne journée."
+          ]
+        }
+      },
+      {
+        "word": "À bientôt",
+        "translation": "Hasta pronto",
+        "example": "À bientôt, Léa !",
+        "directSupport": {
+          "definition": "Une façon de dire au revoir quand on va revoir la personne bientôt.",
+          "simpleDefinition": "Au revoir, à une prochaine fois.",
+          "synonyms": [
+            "Au revoir"
+          ],
+          "contextExamples": [
+            "À bientôt, Léa !",
+            "À bientôt, j'espère."
+          ]
+        }
+      },
+      {
+        "word": "Comment ça va ?",
+        "translation": "¿Cómo estás?",
+        "example": "Comment ça va, Karim ?",
+        "directSupport": {
+          "definition": "Une question pour demander comment quelqu'un se sent.",
+          "simpleDefinition": "Une question pour savoir si tout va bien.",
+          "contextExamples": [
+            "Comment ça va, Karim ?",
+            "Salut ! Comment ça va ?"
+          ]
+        }
+      },
+      {
+        "word": "Ça va bien",
+        "translation": "Estoy bien",
+        "example": "Ça va bien, merci.",
+        "directSupport": {
+          "definition": "Une réponse pour dire que tout va bien.",
+          "simpleDefinition": "Une réponse qui veut dire « tout va bien ».",
+          "contextExamples": [
+            "Ça va bien, merci.",
+            "Ça va bien, et toi ?"
+          ]
+        }
+      },
+      {
+        "word": "Le prénom",
+        "translation": "El nombre de pila",
+        "example": "Mon prénom, c'est Camila.",
+        "directSupport": {
+          "definition": "Le nom que l'on donne à une personne à sa naissance.",
+          "simpleDefinition": "Le premier nom d'une personne.",
+          "contextExamples": [
+            "Mon prénom, c'est Camila.",
+            "Quel est ton prénom ?"
+          ]
+        }
+      },
+      {
+        "word": "La salle de classe",
+        "translation": "El salón de clase",
+        "example": "La salle de classe est grande.",
+        "directSupport": {
+          "definition": "La pièce où les élèves étudient avec le professeur.",
+          "simpleDefinition": "La pièce où l'on a cours.",
+          "contextExamples": [
+            "La salle de classe est grande.",
+            "Nous sommes dans la salle de classe."
+          ]
+        }
+      },
+      {
+        "word": "Le professeur / la professeure",
+        "translation": "El profesor / la profesora",
+        "example": "Madame Dubois est ma professeure.",
+        "directSupport": {
+          "definition": "La personne qui enseigne aux élèves.",
+          "simpleDefinition": "La personne qui enseigne à l'école.",
+          "synonyms": [
+            "Enseignant(e)"
+          ],
+          "opposites": [
+            "L'élève"
+          ],
+          "contextExamples": [
+            "Madame Dubois est ma professeure.",
+            "Le professeur explique la leçon."
+          ]
+        }
+      },
+      {
+        "word": "L'élève",
+        "translation": "El/la estudiante",
+        "example": "Karim est un bon élève.",
+        "directSupport": {
+          "definition": "Une personne qui apprend à l'école.",
+          "simpleDefinition": "Une personne qui étudie à l'école.",
+          "opposites": [
+            "Le professeur"
+          ],
+          "contextExamples": [
+            "Karim est un bon élève.",
+            "L'élève écoute le professeur."
+          ]
+        }
+      },
+      {
+        "word": "L'ami(e)",
+        "translation": "El amigo / la amiga",
+        "example": "Léa est mon amie.",
+        "directSupport": {
+          "definition": "Une personne que l'on aime bien et en qui on a confiance.",
+          "simpleDefinition": "Une personne que l'on aime bien.",
+          "opposites": [
+            "Un inconnu / une inconnue"
+          ],
+          "contextExamples": [
+            "Léa est mon amie.",
+            "C'est mon meilleur ami."
+          ]
+        }
+      },
+      {
+        "word": "Bienvenue",
+        "translation": "Bienvenida/o",
+        "example": "Bienvenue à Tours !",
+        "directSupport": {
+          "definition": "Un mot que l'on dit pour accueillir quelqu'un.",
+          "simpleDefinition": "Un mot pour accueillir quelqu'un.",
+          "contextExamples": [
+            "Bienvenue à Tours !",
+            "Bienvenue dans notre classe."
+          ]
+        }
+      },
+      {
+        "word": "Nouveau / nouvelle",
+        "translation": "Nuevo / nueva",
+        "example": "Je suis nouvelle à l'école.",
+        "directSupport": {
+          "definition": "Qui vient d'arriver ou qui n'existait pas avant.",
+          "simpleDefinition": "Qui vient d'arriver.",
+          "opposites": [
+            "Ancien(ne)"
+          ],
+          "contextExamples": [
+            "Je suis nouvelle à l'école.",
+            "Il y a un nouvel élève."
+          ]
+        }
       }
     ],
-    "dialogue": [
-      {
-        "speaker": "Léa",
-        "line": "Bonjour, Camila ! Bienvenue à l'école.",
-        "translation": "Hola, Camila. Bienvenida a la escuela."
-      },
-      {
-        "speaker": "Camila",
-        "line": "Merci, Léa. Je suis un peu nerveuse.",
-        "translation": "Gracias, Léa. Estoy un poco nerviosa."
-      },
-      {
-        "speaker": "Léa",
-        "line": "Ne t'inquiète pas ! Je suis avec toi.",
-        "translation": "No te preocupes. Estoy contigo."
-      },
-      {
-        "speaker": "Camila",
-        "line": "Merci beaucoup. Tu es très gentille.",
-        "translation": "Muchas gracias. Eres muy amable."
-      },
-      {
-        "speaker": "Léa",
-        "line": "Viens, je te présente Karim, un camarade de classe.",
-        "translation": "Ven, te presento a Karim, un compañero de clase."
-      },
-      {
-        "speaker": "Karim",
-        "line": "Salut, Camila ! Enchanté.",
-        "translation": "¡Hola, Camila! Encantado."
-      },
-      {
-        "speaker": "Camila",
-        "line": "Enchantée, Karim !",
-        "translation": "¡Encantada, Karim!"
-      }
-    ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Qui présente Karim à Camila ?",
+        "prompt": "Que signifie « merci » ?",
         "options": [
-          "Madame Dubois",
-          "Léa",
-          "Le directeur",
-          "Personne"
+          "Hola",
+          "Gracias",
+          "Adiós",
+          "Por favor"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Comment se sent Camila au début du dialogue ?",
+        "prompt": "Que signifie « au revoir » ?",
         "options": [
-          "Fâchée",
-          "Un peu nerveuse",
-          "Fatiguée",
-          "Triste"
+          "Bienvenida",
+          "Encantado",
+          "Adiós",
+          "Buenos días"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que dit Léa pour rassurer Camila ?",
+        "prompt": "Que signifie « la salle de classe » ?",
         "options": [
-          "Ne t'inquiète pas",
-          "Au revoir",
-          "Bon appétit",
-          "Quelle heure est-il ?"
+          "El salón de clase",
+          "El profesor",
+          "El amigo",
+          "El nombre"
         ]
       }
     ]
@@ -6718,88 +6604,107 @@
     ]
   },
   {
-    "slug": "french-a1-je-me-presente-reading",
+    "slug": "french-a1-bonjour-et-bienvenue-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "je-me-presente",
-    "title": "Kylian Mbappé, une fiche de présentation",
+    "skill": "dialogue",
+    "unitId": "bonjour-et-bienvenue",
+    "title": "Une nouvelle camarade",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 20,
+    "xpReward": 20,
+    "orderIndex": 16,
     "estimatedMinutes": 10,
-    "description": "La fiche de présentation du footballeur Kylian Mbappé, en trois parties.",
-    "intro": "La fiche de présentation du footballeur Kylian Mbappé, en trois parties.",
+    "description": "Camila rencontre Léa devant l'école, le premier jour.",
+    "intro": "Camila arrive à l'école de Tours pour la première fois. Elle rencontre Léa, la fille de sa famille d'accueil, devant l'entrée.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Kylian Mbappé, une fiche de présentation",
-      "parts": [
-        "Aujourd'hui, nous allons faire la fiche de présentation d'un footballeur célèbre. Il s'appelle Kylian Mbappé. Il a vingt-cinq ans. Il est français, né à Paris, mais sa famille a des origines camerounaises et algériennes. Sur sa fiche, on peut écrire aussi ses centres d'intérêt : le football, bien sûr, mais aussi les jeux vidéo et la mode. Beaucoup de jeunes admirent sa fiche, parce qu'elle montre un parcours impressionnant.",
-        "Voici comment Kylian se présenterait lui-même : « Je m'appelle Kylian Mbappé. J'ai vingt-cinq ans. Je suis français, de Paris, mais ma famille vient aussi du Cameroun et d'Algérie. » Ses parents posent souvent une question aux jeunes joueurs : « D'où venez-vous, et quel est votre rêve ? » Kylian répond toujours : « Mon pays d'origine, c'est la France, et mon rêve, c'est le football. »",
-        "Sur les fiches des grands clubs de football, le nom de Kylian Mbappé apparaît souvent en premier. « Il n'est pas seul », disent ses entraîneurs. « Le football français a beaucoup de joueurs de plusieurs origines, et c'est une richesse. » Sa fiche de présentation ressemble à celle de nombreux champions français : des origines variées, un travail sérieux et une grande passion pour le sport."
-      ],
-      "questions": [
-        "Quel âge a Kylian Mbappé dans ce texte ?",
-        "Quelle est la nationalité de Kylian Mbappé ?",
-        "Où est né Kylian Mbappé ?",
-        "Quel est le métier de Kylian Mbappé ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "On présente la fiche de Kylian Mbappé.",
-          "Kylian se présente lui-même.",
-          "Ses parents posent une question aux jeunes joueurs.",
-          "Les entraîneurs parlent de la richesse du football français."
-        ]
+    "phrases": [
+      "Bienvenue à...",
+      "Ne t'inquiète pas.",
+      "Je te présente...",
+      "Enchanté(e)."
+    ],
+    "vocabulary": [
+      {
+        "word": "Je te présente...",
+        "translation": "Te presento a...",
+        "example": "Je te présente Karim."
       },
-      "text": "Aujourd'hui, nous allons faire la fiche de présentation d'un footballeur célèbre. Il s'appelle Kylian Mbappé. Il a vingt-cinq ans. Il est français, né à Paris, mais sa famille a des origines camerounaises et algériennes. Sur sa fiche, on peut écrire aussi ses centres d'intérêt : le football, bien sûr, mais aussi les jeux vidéo et la mode. Beaucoup de jeunes admirent sa fiche, parce qu'elle montre un parcours impressionnant.\n\nVoici comment Kylian se présenterait lui-même : « Je m'appelle Kylian Mbappé. J'ai vingt-cinq ans. Je suis français, de Paris, mais ma famille vient aussi du Cameroun et d'Algérie. » Ses parents posent souvent une question aux jeunes joueurs : « D'où venez-vous, et quel est votre rêve ? » Kylian répond toujours : « Mon pays d'origine, c'est la France, et mon rêve, c'est le football. »\n\nSur les fiches des grands clubs de football, le nom de Kylian Mbappé apparaît souvent en premier. « Il n'est pas seul », disent ses entraîneurs. « Le football français a beaucoup de joueurs de plusieurs origines, et c'est une richesse. » Sa fiche de présentation ressemble à celle de nombreux champions français : des origines variées, un travail sérieux et une grande passion pour le sport."
-    },
+      {
+        "word": "Ne t'inquiète pas",
+        "translation": "No te preocupes",
+        "example": "Ne t'inquiète pas, tout va bien."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "line": "Bonjour, Camila ! Bienvenue à l'école.",
+        "translation": "Hola, Camila. Bienvenida a la escuela."
+      },
+      {
+        "speaker": "Camila",
+        "line": "Merci, Léa. Je suis un peu nerveuse.",
+        "translation": "Gracias, Léa. Estoy un poco nerviosa."
+      },
+      {
+        "speaker": "Léa",
+        "line": "Ne t'inquiète pas ! Je suis avec toi.",
+        "translation": "No te preocupes. Estoy contigo."
+      },
+      {
+        "speaker": "Camila",
+        "line": "Merci beaucoup. Tu es très gentille.",
+        "translation": "Muchas gracias. Eres muy amable."
+      },
+      {
+        "speaker": "Léa",
+        "line": "Viens, je te présente Karim, un camarade de classe.",
+        "translation": "Ven, te presento a Karim, un compañero de clase."
+      },
+      {
+        "speaker": "Karim",
+        "line": "Salut, Camila ! Enchanté.",
+        "translation": "¡Hola, Camila! Encantado."
+      },
+      {
+        "speaker": "Camila",
+        "line": "Enchantée, Karim !",
+        "translation": "¡Encantada, Karim!"
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quel âge a Kylian Mbappé dans ce texte ?",
+        "prompt": "Qui présente Karim à Camila ?",
         "options": [
-          "Quinze ans",
-          "Vingt ans",
-          "Vingt-cinq ans",
-          "Trente ans"
+          "Madame Dubois",
+          "Léa",
+          "Le directeur",
+          "Personne"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Quelle est la nationalité de Kylian Mbappé ?",
+        "prompt": "Comment se sent Camila au début du dialogue ?",
         "options": [
-          "Camerounais seulement",
-          "Algérien seulement",
-          "Français, avec des origines camerounaises et algériennes",
-          "Espagnol"
+          "Fâchée",
+          "Un peu nerveuse",
+          "Fatiguée",
+          "Triste"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Où est né Kylian Mbappé ?",
+        "prompt": "Que dit Léa pour rassurer Camila ?",
         "options": [
-          "Au Cameroun",
-          "À Paris",
-          "En Algérie",
-          "À Marseille"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Quel est le métier de Kylian Mbappé ?",
-        "options": [
-          "Footballeur",
-          "Professeur",
-          "Cuisinier",
-          "Musicien"
+          "Ne t'inquiète pas",
+          "Au revoir",
+          "Bon appétit",
+          "Quelle heure est-il ?"
         ]
       }
     ]
@@ -7311,263 +7216,96 @@
     ]
   },
   {
-    "slug": "french-a1-je-me-presente-listening",
+    "slug": "french-a1-je-me-presente-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "je-me-presente",
-    "title": "Ma présentation",
+    "title": "Kylian Mbappé, un champion français",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 25,
-    "orderIndex": 21,
+    "orderIndex": 20,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Karim et Camila qui parlent de leur nationalité et de leur âge, pendant la récréation.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Quel âge as-tu ?",
-      "J'ai... ans.",
-      "D'où viens-tu ?",
-      "Je viens de..."
-    ],
-    "vocabulary": [
-      {
-        "word": "m’appelle",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Camila",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Rodríguez",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "dix-huit",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "dominicaine",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "j’habite",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans. Je suis dominicaine et j’habite maintenant à Tours. Je ne suis pas française, mais j’aime beaucoup la France. Je parle espagnol et un peu anglais. Je n’ai pas encore beaucoup de vocabulaire en français, mais j’étudie tous les jours. Je suis étudiante et je suis une personne calme et curieuse. J’aime la musique, la danse et les voyages. Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Ma présentation",
-      "mainTranscript": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans. Je suis dominicaine et j’habite maintenant à Tours. Je ne suis pas française, mais j’aime beaucoup la France. Je parle espagnol et un peu anglais. Je n’ai pas encore beaucoup de vocabulaire en français, mais j’étudie tous les jours. Je suis étudiante et je suis une personne calme et curieuse. J’aime la musique, la danse et les voyages. Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Je suis dominicaine et j’habite maintenant à Tours."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Je ne suis pas française, mais j’aime beaucoup la France."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Je parle espagnol et un peu anglais."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Je n’ai pas encore beaucoup de vocabulaire en français, mais j’étudie tous les jours."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Je suis étudiante et je suis une personne calme et curieuse."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "J’aime la musique, la danse et les voyages."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française."
-        }
+    "reading": {
+      "title": "Kylian Mbappé, un champion français",
+      "parts": [
+        "Kylian Mbappé est né à Bondy, près de Paris, en 1998. Il commence très jeune à jouer au football dans son quartier.",
+        "Il devient professionnel à Monaco puis joue pour le Paris-Saint-Germain. En 2018, il gagne la Coupe du monde avec l’équipe de France.",
+        "Mbappé est connu pour sa vitesse et ses buts. Il participe aussi à des actions pour aider les jeunes sportifs et les associations."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "m’appelle",
-          "Camila",
-          "Rodríguez",
-          "dix-huit",
-          "dominicaine",
-          "j’habite"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-je-me-presente-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma présentation » ? “Je m’appelle Camila…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
-              },
-              {
-                "id": "o2",
-                "text": "Je suis dominicaine et j’habite maintenant à Tours."
-              },
-              {
-                "id": "o3",
-                "text": "Je ne suis pas française, mais j’aime beaucoup la France."
-              },
-              {
-                "id": "o4",
-                "text": "Je parle espagnol et un peu anglais."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma présentation » ? “Je ne suis pas…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
-              },
-              {
-                "id": "o2",
-                "text": "Je ne suis pas française, mais j’aime beaucoup la France."
-              },
-              {
-                "id": "o3",
-                "text": "Je suis dominicaine et j’habite maintenant à Tours."
-              },
-              {
-                "id": "o4",
-                "text": "Je parle espagnol et un peu anglais."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma présentation » ? “Je suis étudiante et…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
-              },
-              {
-                "id": "o2",
-                "text": "Je suis dominicaine et j’habite maintenant à Tours."
-              },
-              {
-                "id": "o3",
-                "text": "Je suis étudiante et je suis une personne calme et curieuse."
-              },
-              {
-                "id": "o4",
-                "text": "Je ne suis pas française, mais j’aime beaucoup la France."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma présentation » ? “Mon objectif est simple je veux parler…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
-              },
-              {
-                "id": "o2",
-                "text": "Je suis dominicaine et j’habite maintenant à Tours."
-              },
-              {
-                "id": "o3",
-                "text": "Je ne suis pas française, mais j’aime beaucoup la France."
-              },
-              {
-                "id": "o4",
-                "text": "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française."
-              }
-            ]
-          }
+      "questions": [
+        "Où Mbappé est-il né ?",
+        "Avec quel club Mbappé joue-t-il longtemps ?",
+        "Que gagne-t-il en 2018 ?",
+        "Pourquoi Mbappé est-il connu ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "On présente la fiche de Kylian Mbappé.",
+          "Kylian se présente lui-même.",
+          "Ses parents posent une question aux jeunes joueurs.",
+          "Les entraîneurs parlent de la richesse du football français."
         ]
       },
-      "grammarTest": null
+      "text": "Kylian Mbappé est né à Bondy, près de Paris, en 1998. Il commence très jeune à jouer au football dans son quartier.\n\nIl devient professionnel à Monaco puis joue pour le Paris-Saint-Germain. En 2018, il gagne la Coupe du monde avec l’équipe de France.\n\nMbappé est connu pour sa vitesse et ses buts. Il participe aussi à des actions pour aider les jeunes sportifs et les associations.",
+      "illustration": {
+        "alt": "Kylian Mbappé avec le maillot de l’équipe de France"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma présentation » ? “Je m’appelle Camila…”",
+        "prompt": "Où Mbappé est-il né ?",
         "options": [
-          "Je m’appelle Camila Rodríguez et j’ai dix-huit ans.",
-          "Je suis dominicaine et j’habite maintenant à Tours.",
-          "Je ne suis pas française, mais j’aime beaucoup la France.",
-          "Je parle espagnol et un peu anglais."
-        ]
+          "À Bondy",
+          "À Marseille",
+          "À Lyon",
+          "À Tours"
+        ],
+        "evidence": "Kylian Mbappé est né à Bondy, près de Paris, en 1998. Il commence très jeune à jouer au football dans son quartier. Il devient professionnel à Monaco puis joue pour le Paris-Saint-Germain. En 2018, il gagne la Coupe du monde avec l’équipe de France. Mbappé est connu pour sa vitesse et ses buts. Il participe aussi à des actions pour aider les jeunes sportifs et les associations."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma présentation » ? “Je ne suis pas…”",
+        "prompt": "Avec quel club Mbappé joue-t-il longtemps ?",
         "options": [
-          "Je m’appelle Camila Rodríguez et j’ai dix-huit ans.",
-          "Je ne suis pas française, mais j’aime beaucoup la France.",
-          "Je suis dominicaine et j’habite maintenant à Tours.",
-          "Je parle espagnol et un peu anglais."
-        ]
+          "Le Paris-Saint-Germain",
+          "Le Real Madrid",
+          "Le FC Barcelone",
+          "L’Olympique lyonnais"
+        ],
+        "evidence": "Kylian Mbappé est né à Bondy, près de Paris, en 1998. Il commence très jeune à jouer au football dans son quartier. Il devient professionnel à Monaco puis joue pour le Paris-Saint-Germain. En 2018, il gagne la Coupe du monde avec l’équipe de France. Mbappé est connu pour sa vitesse et ses buts. Il participe aussi à des actions pour aider les jeunes sportifs et les associations."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma présentation » ? “Je suis étudiante et…”",
+        "prompt": "Que gagne-t-il en 2018 ?",
         "options": [
-          "Je m’appelle Camila Rodríguez et j’ai dix-huit ans.",
-          "Je suis dominicaine et j’habite maintenant à Tours.",
-          "Je suis étudiante et je suis une personne calme et curieuse.",
-          "Je ne suis pas française, mais j’aime beaucoup la France."
-        ]
+          "La Coupe du monde",
+          "Une médaille d’or olympique",
+          "Le Tour de France",
+          "Un prix littéraire"
+        ],
+        "evidence": "Kylian Mbappé est né à Bondy, près de Paris, en 1998. Il commence très jeune à jouer au football dans son quartier. Il devient professionnel à Monaco puis joue pour le Paris-Saint-Germain. En 2018, il gagne la Coupe du monde avec l’équipe de France. Mbappé est connu pour sa vitesse et ses buts. Il participe aussi à des actions pour aider les jeunes sportifs et les associations."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma présentation » ? “Mon objectif est simple je veux parler…”",
+        "prompt": "Pourquoi Mbappé est-il connu ?",
         "options": [
-          "Je m’appelle Camila Rodríguez et j’ai dix-huit ans.",
-          "Je suis dominicaine et j’habite maintenant à Tours.",
-          "Je ne suis pas française, mais j’aime beaucoup la France.",
-          "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française."
-        ]
+          "Sa vitesse et ses buts",
+          "Ses chansons",
+          "Ses films",
+          "Ses peintures"
+        ],
+        "evidence": "Kylian Mbappé est né à Bondy, près de Paris, en 1998. Il commence très jeune à jouer au football dans son quartier. Il devient professionnel à Monaco puis joue pour le Paris-Saint-Germain. En 2018, il gagne la Coupe du monde avec l’équipe de France. Mbappé est connu pour sa vitesse et ses buts. Il participe aussi à des actions pour aider les jeunes sportifs et les associations."
       }
     ]
   },
@@ -8789,60 +8527,263 @@
     ]
   },
   {
-    "slug": "french-a1-je-me-presente-speaking",
+    "slug": "french-a1-je-me-presente-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "je-me-presente",
-    "title": "Présente-toi à un(e) camarade",
+    "title": "Ma présentation",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 22,
-    "estimatedMinutes": 8,
-    "description": "Présente ton prénom, ton âge et ta nationalité à voix haute.",
-    "intro": "Présente ton prénom, ton âge et ta nationalité à voix haute.",
-    "mission": "Présente ton prénom, ton âge et ta nationalité à un(e) camarade, puis pose-lui les mêmes questions.",
+    "xpReward": 25,
+    "orderIndex": 21,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Karim et Camila qui parlent de leur nationalité et de leur âge, pendant la récréation.",
+    "mission": "",
     "grammar": "",
     "phrases": [
-      "Comment tu t'appelles ?",
       "Quel âge as-tu ?",
+      "J'ai... ans.",
       "D'où viens-tu ?",
-      "Je suis..."
+      "Je viens de..."
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Je m'appelle... J'ai... ans.",
-        "translation": "Me llamo... Tengo... años."
+        "word": "m’appelle",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Moi, je m'appelle... Je suis...",
-        "translation": "Yo me llamo... Soy..."
+        "word": "Camila",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "D'où viens-tu ?",
-        "translation": "¿De dónde vienes?"
+        "word": "Rodríguez",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Je viens de...",
-        "translation": "Vengo de..."
+        "word": "dix-huit",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "dominicaine",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "j’habite",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans. Je suis dominicaine et j’habite maintenant à Tours. Je ne suis pas française, mais j’aime beaucoup la France. Je parle espagnol et un peu anglais. Je n’ai pas encore beaucoup de vocabulaire en français, mais j’étudie tous les jours. Je suis étudiante et je suis une personne calme et curieuse. J’aime la musique, la danse et les voyages. Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Ma présentation",
+      "mainTranscript": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans. Je suis dominicaine et j’habite maintenant à Tours. Je ne suis pas française, mais j’aime beaucoup la France. Je parle espagnol et un peu anglais. Je n’ai pas encore beaucoup de vocabulaire en français, mais j’étudie tous les jours. Je suis étudiante et je suis une personne calme et curieuse. J’aime la musique, la danse et les voyages. Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Je suis dominicaine et j’habite maintenant à Tours."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Je ne suis pas française, mais j’aime beaucoup la France."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Je parle espagnol et un peu anglais."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Je n’ai pas encore beaucoup de vocabulaire en français, mais j’étudie tous les jours."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Je suis étudiante et je suis une personne calme et curieuse."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "J’aime la musique, la danse et les voyages."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "m’appelle",
+          "Camila",
+          "Rodríguez",
+          "dix-huit",
+          "dominicaine",
+          "j’habite"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-je-me-presente-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
+              },
+              {
+                "id": "o2",
+                "text": "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française."
+              },
+              {
+                "id": "o3",
+                "text": "J’aime la musique, la danse et les voyages."
+              },
+              {
+                "id": "o4",
+                "text": "Je suis étudiante et je suis une personne calme et curieuse."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française."
+              },
+              {
+                "id": "o2",
+                "text": "J’aime la musique, la danse et les voyages."
+              },
+              {
+                "id": "o3",
+                "text": "Je suis étudiante et je suis une personne calme et curieuse."
+              },
+              {
+                "id": "o4",
+                "text": "Je ne suis pas française, mais j’aime beaucoup la France."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Je suis dominicaine et j’habite maintenant à Tours."
+              },
+              {
+                "id": "o2",
+                "text": "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française."
+              },
+              {
+                "id": "o3",
+                "text": "Je n’ai pas encore beaucoup de vocabulaire en français, mais j’étudie tous les jours."
+              },
+              {
+                "id": "o4",
+                "text": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Je ne suis pas française, mais j’aime beaucoup la France."
+              },
+              {
+                "id": "o2",
+                "text": "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française."
+              },
+              {
+                "id": "o3",
+                "text": "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
+              },
+              {
+                "id": "o4",
+                "text": "Je suis dominicaine et j’habite maintenant à Tours."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Dis à voix haute ton prénom, ton âge et ta nationalité."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Je m’appelle Camila Rodríguez et j’ai dix-huit ans.",
+          "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française.",
+          "J’aime la musique, la danse et les voyages.",
+          "Je suis étudiante et je suis une personne calme et curieuse."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Pose à un(e) camarade les questions « Quel âge as-tu ? » et « D'où viens-tu ? », puis échangez les rôles."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française.",
+          "J’aime la musique, la danse et les voyages.",
+          "Je suis étudiante et je suis une personne calme et curieuse.",
+          "Je ne suis pas française, mais j’aime beaucoup la France."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Je suis dominicaine et j’habite maintenant à Tours.",
+          "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française.",
+          "Je n’ai pas encore beaucoup de vocabulaire en français, mais j’étudie tous les jours.",
+          "Je m’appelle Camila Rodríguez et j’ai dix-huit ans."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Je ne suis pas française, mais j’aime beaucoup la France.",
+          "Mon objectif est simple : je veux parler français pour communiquer avec de nouvelles personnes et mieux découvrir la culture française.",
+          "Je m’appelle Camila Rodríguez et j’ai dix-huit ans.",
+          "Je suis dominicaine et j’habite maintenant à Tours."
+        ]
       }
     ]
   },
@@ -9159,32 +9100,47 @@
     ]
   },
   {
-    "slug": "french-a1-je-me-presente-writing",
+    "slug": "french-a1-je-me-presente-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "je-me-presente",
-    "title": "Ma fiche de présentation",
+    "title": "Présente-toi à un(e) camarade",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 25,
-    "orderIndex": 23,
-    "estimatedMinutes": 12,
-    "description": "Complète ta propre fiche de présentation.",
-    "intro": "Complète ta propre fiche de présentation.",
-    "mission": "Remplis ta fiche de présentation : prénom, âge, nationalité et une phrase sur tes centres d'intérêt (30 à 40 mots).",
+    "xpReward": 20,
+    "orderIndex": 22,
+    "estimatedMinutes": 8,
+    "description": "Présente ton prénom, ton âge et ta nationalité à voix haute.",
+    "intro": "Présente ton prénom, ton âge et ta nationalité à voix haute.",
+    "mission": "Présente ton prénom, ton âge et ta nationalité à un(e) camarade, puis pose-lui les mêmes questions.",
     "grammar": "",
     "phrases": [
-      "Je m'appelle...",
-      "J'ai... ans.",
-      "Je suis...",
-      "J'aime..."
+      "Comment tu t'appelles ?",
+      "Quel âge as-tu ?",
+      "D'où viens-tu ?",
+      "Je suis..."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Je m'appelle Camila. J'ai seize ans. Je suis dominicaine et j'habite à Tours. J'aime la musique et la danse.",
-        "translation": "Me llamo Camila. Tengo dieciséis años. Soy dominicana y vivo en Tours. Me gusta la música y el baile."
+        "speaker": "Toi",
+        "line": "Je m'appelle... J'ai... ans.",
+        "translation": "Me llamo... Tengo... años."
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Moi, je m'appelle... Je suis...",
+        "translation": "Yo me llamo... Soy..."
+      },
+      {
+        "speaker": "Toi",
+        "line": "D'où viens-tu ?",
+        "translation": "¿De dónde vienes?"
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Je viens de...",
+        "translation": "Vengo de..."
       }
     ],
     "reading": null,
@@ -9192,8 +9148,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Écris ta fiche de présentation (30 à 40 mots) : prénom, âge, nationalité et centres d'intérêt."
+        "type": "speaking",
+        "prompt": "Dis à voix haute ton prénom, ton âge et ta nationalité."
+      },
+      {
+        "type": "practice",
+        "prompt": "Pose à un(e) camarade les questions « Quel âge as-tu ? » et « D'où viens-tu ? », puis échangez les rôles."
       }
     ]
   },
@@ -9450,283 +9410,41 @@
     ]
   },
   {
-    "slug": "french-a1-je-me-presente-grammar",
+    "slug": "french-a1-je-me-presente-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "je-me-presente",
-    "title": "Avoir, s'appeler et la négation",
+    "title": "Ma fiche de présentation",
     "accessTier": "free",
     "isFree": true,
-    "xpReward": 20,
-    "orderIndex": 24,
-    "estimatedMinutes": 8,
-    "description": "Le verbe avoir, le verbe s'appeler, les nationalités et la négation ne...pas.",
-    "intro": "Le verbe avoir, le verbe s'appeler, les nationalités et la négation ne...pas.",
-    "mission": "",
-    "grammar": "Le verbe avoir : j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. On l'utilise pour l'âge : « J'ai seize ans. » Le verbe pronominal s'appeler : je m'appelle, tu t'appelles, il/elle s'appelle. Les nationalités s'écrivent en minuscule quand ce sont des adjectifs : je suis dominicaine, il est marocain. Pour poser des questions, on utilise comment (Comment tu t'appelles ?), où (Où habites-tu ?) et quel/quelle (Quel âge as-tu ?). La négation simple se forme avec ne...pas : « Je ne suis pas française. »",
+    "xpReward": 25,
+    "orderIndex": 23,
+    "estimatedMinutes": 12,
+    "description": "Complète ta propre fiche de présentation.",
+    "intro": "Complète ta propre fiche de présentation.",
+    "mission": "Remplis ta fiche de présentation : prénom, âge, nationalité et une phrase sur tes centres d'intérêt (30 à 40 mots).",
+    "grammar": "",
     "phrases": [
-      "J'ai... ans.",
       "Je m'appelle...",
-      "Je ne suis pas...",
-      "Quel âge as-tu ?"
+      "J'ai... ans.",
+      "Je suis...",
+      "J'aime..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Je m'appelle Camila. J'ai seize ans. Je suis dominicaine et j'habite à Tours. J'aime la musique et la danse.",
+        "translation": "Me llamo Camila. Tengo dieciséis años. Soy dominicana y vivo en Tours. Me gusta la música y el baile."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-je-me-presente-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-je-me-presente-grammar-q1",
-            "type": "mcq",
-            "prompt": "Tu ___ quinze ans.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "b",
-                "text": "as"
-              },
-              {
-                "id": "a",
-                "text": "ai"
-              },
-              {
-                "id": "c",
-                "text": "a"
-              },
-              {
-                "id": "d",
-                "text": "avons"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-je-me-presente-grammar-q2",
-            "type": "mcq",
-            "prompt": "Elle ___ Léa.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "m'appelle"
-              },
-              {
-                "id": "c",
-                "text": "s'appelle"
-              },
-              {
-                "id": "b",
-                "text": "t'appelles"
-              },
-              {
-                "id": "d",
-                "text": "s'appellent"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-je-me-presente-grammar-q3",
-            "type": "mcq",
-            "prompt": "Je ne ___ pas française.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "b",
-                "text": "es"
-              },
-              {
-                "id": "c",
-                "text": "est"
-              },
-              {
-                "id": "a",
-                "text": "suis"
-              },
-              {
-                "id": "d",
-                "text": "sommes"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-je-me-presente-grammar-q4",
-            "type": "mcq",
-            "prompt": "___ âge as-tu ?",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "b",
-                "text": "Quelle"
-              },
-              {
-                "id": "c",
-                "text": "Comment"
-              },
-              {
-                "id": "d",
-                "text": "Où"
-              },
-              {
-                "id": "a",
-                "text": "Quel"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-je-me-presente-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Tu ai quinze ans. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Tu as quinze ans."
-              },
-              {
-                "id": "a",
-                "text": "Tu ai quinze ans."
-              },
-              {
-                "id": "c",
-                "text": "Tu a quinze ans."
-              },
-              {
-                "id": "d",
-                "text": "Tu avons quinze ans."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-je-me-presente-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Elle m'appelle Léa. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Elle m'appelle Léa."
-              },
-              {
-                "id": "c",
-                "text": "Elle s'appelle Léa."
-              },
-              {
-                "id": "b",
-                "text": "Elle t'appelles Léa."
-              },
-              {
-                "id": "d",
-                "text": "Elle s'appellent Léa."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-je-me-presente-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Je ne es pas française. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Je ne es pas française."
-              },
-              {
-                "id": "c",
-                "text": "Je ne est pas française."
-              },
-              {
-                "id": "a",
-                "text": "Je ne suis pas française."
-              },
-              {
-                "id": "d",
-                "text": "Je ne sommes pas française."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-je-me-presente-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Quelle âge as-tu ? » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Quelle âge as-tu ?"
-              },
-              {
-                "id": "c",
-                "text": "Comment âge as-tu ?"
-              },
-              {
-                "id": "d",
-                "text": "Où âge as-tu ?"
-              },
-              {
-                "id": "a",
-                "text": "Quel âge as-tu ?"
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Avoir, s'appeler et la négation",
-        "definition": "Le verbe avoir : j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. On l'utilise pour l'âge : « J'ai seize ans. » Le verbe pronominal s'appeler : je m'appelle, tu t'appelles, il/elle s'appelle. Les nationalités s'écrivent en minuscule quand ce sont des adjectifs : je suis dominicaine, il est marocain. Pour poser des questions, on utilise comment (Comment tu t'appelles ?), où (Où habites-tu ?) et quel/quelle (Quel âge as-tu ?). La négation simple se forme avec ne...pas : « Je ne suis pas française. »",
-        "structure": "Forme à observer : Avoir, s'appeler et la négation. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Le verbe avoir, le verbe s'appeler, les nationalités et la négation ne...pas.",
-        "examples": [
-          "Tu as quinze ans.",
-          "Elle s'appelle Léa.",
-          "Je ne suis pas française.",
-          "Quel âge as-tu ?"
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "Tu ___ quinze ans.",
-        "options": [
-          "ai",
-          "as",
-          "a",
-          "avons"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Elle ___ Léa.",
-        "options": [
-          "m'appelle",
-          "t'appelles",
-          "s'appelle",
-          "s'appellent"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Je ne ___ pas française.",
-        "options": [
-          "suis",
-          "es",
-          "est",
-          "sommes"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ âge as-tu ?",
-        "options": [
-          "Quel",
-          "Quelle",
-          "Comment",
-          "Où"
-        ]
+        "type": "writing",
+        "prompt": "Écris ta fiche de présentation (30 à 40 mots) : prénom, âge, nationalité et centres d'intérêt."
       }
     ]
   },
@@ -11288,131 +11006,270 @@
     ]
   },
   {
-    "slug": "french-a1-je-me-presente-vocabulary",
+    "slug": "french-a1-je-me-presente-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "je-me-presente",
-    "title": "Les nationalités et les nombres",
+    "title": "Avoir, s'appeler et la négation",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 20,
-    "orderIndex": 25,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire des nationalités, des nombres et des centres d'intérêt.",
-    "intro": "Vocabulaire des nationalités, des nombres et des centres d'intérêt.",
+    "orderIndex": 24,
+    "estimatedMinutes": 8,
+    "description": "Le verbe avoir, le verbe s'appeler, les nationalités et la négation ne...pas.",
+    "intro": "Le verbe avoir, le verbe s'appeler, les nationalités et la négation ne...pas.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "dominicain(e)",
-        "translation": "dominicano/a",
-        "example": "Camila est dominicaine."
-      },
-      {
-        "word": "français(e)",
-        "translation": "francés/a",
-        "example": "Léa est française."
-      },
-      {
-        "word": "marocain(e)",
-        "translation": "marroquí",
-        "example": "Karim est marocain."
-      },
-      {
-        "word": "l'âge",
-        "translation": "la edad",
-        "example": "Quel âge as-tu ?"
-      },
-      {
-        "word": "un, deux, trois",
-        "translation": "uno, dos, tres",
-        "example": "J'ai un frère et deux sœurs."
-      },
-      {
-        "word": "quinze",
-        "translation": "quince",
-        "example": "Karim a quinze ans."
-      },
-      {
-        "word": "seize",
-        "translation": "dieciséis",
-        "example": "Camila a seize ans."
-      },
-      {
-        "word": "la nationalité",
-        "translation": "la nacionalidad",
-        "example": "Quelle est ta nationalité ?"
-      },
-      {
-        "word": "habiter",
-        "translation": "vivir / habitar",
-        "example": "J'habite à Tours."
-      },
-      {
-        "word": "né(e)",
-        "translation": "nacido/a",
-        "example": "Karim est né à Tours."
-      },
-      {
-        "word": "la langue",
-        "translation": "el idioma",
-        "example": "Karim parle trois langues."
-      },
-      {
-        "word": "le pays",
-        "translation": "el país",
-        "example": "Quel est ton pays d'origine ?"
-      },
-      {
-        "word": "le centre d'intérêt",
-        "translation": "el interés / la afición",
-        "example": "Mon centre d'intérêt, c'est la musique."
-      },
-      {
-        "word": "aimer",
-        "translation": "gustar / amar",
-        "example": "J'aime la danse."
-      },
-      {
-        "word": "la fiche de présentation",
-        "translation": "la ficha de presentación",
-        "example": "Nous remplissons notre fiche de présentation."
-      }
+    "grammar": "Le verbe avoir : j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. On l'utilise pour l'âge : « J'ai seize ans. » Le verbe pronominal s'appeler : je m'appelle, tu t'appelles, il/elle s'appelle. Les nationalités s'écrivent en minuscule quand ce sont des adjectifs : je suis dominicaine, il est marocain. Pour poser des questions, on utilise comment (Comment tu t'appelles ?), où (Où habites-tu ?) et quel/quelle (Quel âge as-tu ?). La négation simple se forme avec ne...pas : « Je ne suis pas française. »",
+    "phrases": [
+      "J'ai... ans.",
+      "Je m'appelle...",
+      "Je ne suis pas...",
+      "Quel âge as-tu ?"
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-je-me-presente-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-je-me-presente-grammar-q1",
+            "type": "mcq",
+            "prompt": "Tu ___ quinze ans.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "ai"
+              },
+              {
+                "id": "b",
+                "text": "a"
+              },
+              {
+                "id": "c",
+                "text": "as"
+              },
+              {
+                "id": "d",
+                "text": "avons"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-je-me-presente-grammar-q2",
+            "type": "mcq",
+            "prompt": "Elle ___ Léa.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "m'appelle"
+              },
+              {
+                "id": "b",
+                "text": "t'appelles"
+              },
+              {
+                "id": "c",
+                "text": "s'appelle"
+              },
+              {
+                "id": "d",
+                "text": "s'appellent"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-je-me-presente-grammar-q3",
+            "type": "mcq",
+            "prompt": "Je ne ___ pas française.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "suis"
+              },
+              {
+                "id": "b",
+                "text": "es"
+              },
+              {
+                "id": "c",
+                "text": "est"
+              },
+              {
+                "id": "d",
+                "text": "sommes"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-je-me-presente-grammar-q4",
+            "type": "mcq",
+            "prompt": "___ âge as-tu ?",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "Quelle"
+              },
+              {
+                "id": "b",
+                "text": "Comment"
+              },
+              {
+                "id": "c",
+                "text": "Où"
+              },
+              {
+                "id": "d",
+                "text": "Quel"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-je-me-presente-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Tu as quinze ans. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tu ai quinze ans."
+              },
+              {
+                "id": "b",
+                "text": "Tu as quinze ans."
+              },
+              {
+                "id": "c",
+                "text": "Tu a quinze ans."
+              },
+              {
+                "id": "d",
+                "text": "Tu avons quinze ans."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-je-me-presente-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Elle s'appelle Léa. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Elle m'appelle Léa."
+              },
+              {
+                "id": "b",
+                "text": "Elle t'appelles Léa."
+              },
+              {
+                "id": "c",
+                "text": "Elle s'appelle Léa."
+              },
+              {
+                "id": "d",
+                "text": "Elle s'appellent Léa."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-je-me-presente-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Je ne suis pas française. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Je ne suis pas française."
+              },
+              {
+                "id": "b",
+                "text": "Je ne es pas française."
+              },
+              {
+                "id": "c",
+                "text": "Je ne est pas française."
+              },
+              {
+                "id": "d",
+                "text": "Je ne sommes pas française."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-je-me-presente-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Quel âge as-tu ? » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Quel âge as-tu ?"
+              },
+              {
+                "id": "b",
+                "text": "Quelle âge as-tu ?"
+              },
+              {
+                "id": "c",
+                "text": "Comment âge as-tu ?"
+              },
+              {
+                "id": "d",
+                "text": "Où âge as-tu ?"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « le pays » ?",
+        "prompt": "Tu ___ quinze ans.",
         "options": [
-          "L'idioma",
-          "El país",
-          "La edad",
-          "El interés"
+          "ai",
+          "as",
+          "a",
+          "avons"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « habiter » ?",
+        "prompt": "Elle ___ Léa.",
         "options": [
-          "Vivir",
-          "Hablar",
-          "Gustar",
-          "Nacer"
+          "m'appelle",
+          "t'appelles",
+          "s'appelle",
+          "s'appellent"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « né(e) » ?",
+        "prompt": "Je ne ___ pas française.",
         "options": [
-          "Nacido/a",
-          "Vivido",
-          "Amado",
-          "Llamado"
+          "suis",
+          "es",
+          "est",
+          "sommes"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "___ âge as-tu ?",
+        "options": [
+          "Quel",
+          "Quelle",
+          "Comment",
+          "Où"
         ]
       }
     ]
@@ -12527,102 +12384,131 @@
     ]
   },
   {
-    "slug": "french-a1-je-me-presente-dialogue",
+    "slug": "french-a1-je-me-presente-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "je-me-presente",
-    "title": "À l'accueil",
+    "title": "Les nationalités et les nombres",
     "accessTier": "free",
     "isFree": true,
     "xpReward": 20,
-    "orderIndex": 26,
-    "estimatedMinutes": 10,
-    "description": "Camila s'inscrit à l'accueil de l'école et répond à des questions personnelles.",
-    "intro": "Camila arrive à l'accueil de l'école pour s'inscrire. La secrétaire lui pose des questions personnelles.",
+    "orderIndex": 25,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire des nationalités, des nombres et des centres d'intérêt.",
+    "intro": "Vocabulaire des nationalités, des nombres et des centres d'intérêt.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Comment tu t'appelles ?",
-      "Quel âge as-tu ?",
-      "D'où viens-tu ?",
-      "Je viens de..."
-    ],
+    "phrases": [],
     "vocabulary": [
       {
-        "word": "l'accueil",
-        "translation": "la recepción",
-        "example": "Je vais à l'accueil de l'école."
+        "word": "dominicain(e)",
+        "translation": "dominicano/a",
+        "example": "Camila est dominicaine."
+      },
+      {
+        "word": "français(e)",
+        "translation": "francés/a",
+        "example": "Léa est française."
+      },
+      {
+        "word": "marocain(e)",
+        "translation": "marroquí",
+        "example": "Karim est marocain."
+      },
+      {
+        "word": "l'âge",
+        "translation": "la edad",
+        "example": "Quel âge as-tu ?"
+      },
+      {
+        "word": "un, deux, trois",
+        "translation": "uno, dos, tres",
+        "example": "J'ai un frère et deux sœurs."
+      },
+      {
+        "word": "quinze",
+        "translation": "quince",
+        "example": "Karim a quinze ans."
+      },
+      {
+        "word": "seize",
+        "translation": "dieciséis",
+        "example": "Camila a seize ans."
+      },
+      {
+        "word": "la nationalité",
+        "translation": "la nacionalidad",
+        "example": "Quelle est ta nationalité ?"
+      },
+      {
+        "word": "habiter",
+        "translation": "vivir / habitar",
+        "example": "J'habite à Tours."
+      },
+      {
+        "word": "né(e)",
+        "translation": "nacido/a",
+        "example": "Karim est né à Tours."
+      },
+      {
+        "word": "la langue",
+        "translation": "el idioma",
+        "example": "Karim parle trois langues."
+      },
+      {
+        "word": "le pays",
+        "translation": "el país",
+        "example": "Quel est ton pays d'origine ?"
+      },
+      {
+        "word": "le centre d'intérêt",
+        "translation": "el interés / la afición",
+        "example": "Mon centre d'intérêt, c'est la musique."
+      },
+      {
+        "word": "aimer",
+        "translation": "gustar / amar",
+        "example": "J'aime la danse."
+      },
+      {
+        "word": "la fiche de présentation",
+        "translation": "la ficha de presentación",
+        "example": "Nous remplissons notre fiche de présentation."
       }
     ],
-    "dialogue": [
-      {
-        "speaker": "Secrétaire",
-        "line": "Bonjour ! Comment tu t'appelles ?",
-        "translation": "Hola. ¿Cómo te llamas?"
-      },
-      {
-        "speaker": "Camila",
-        "line": "Je m'appelle Camila Ramírez.",
-        "translation": "Me llamo Camila Ramírez."
-      },
-      {
-        "speaker": "Secrétaire",
-        "line": "Quel âge as-tu ?",
-        "translation": "¿Cuántos años tienes?"
-      },
-      {
-        "speaker": "Camila",
-        "line": "J'ai seize ans.",
-        "translation": "Tengo dieciséis años."
-      },
-      {
-        "speaker": "Secrétaire",
-        "line": "D'où viens-tu ?",
-        "translation": "¿De dónde vienes?"
-      },
-      {
-        "speaker": "Camila",
-        "line": "Je viens de la République dominicaine.",
-        "translation": "Vengo de República Dominicana."
-      },
-      {
-        "speaker": "Secrétaire",
-        "line": "Parfait, merci. Bienvenue à l'école !",
-        "translation": "Perfecto, gracias. ¡Bienvenida a la escuela!"
-      }
-    ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Où se passe ce dialogue ?",
+        "prompt": "Que signifie « le pays » ?",
         "options": [
-          "Dans la classe",
-          "À l'accueil de l'école",
-          "Chez Léa",
-          "Au café"
+          "L'idioma",
+          "El país",
+          "La edad",
+          "El interés"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Quel âge dit Camila ?",
+        "prompt": "Que signifie « habiter » ?",
         "options": [
-          "Quinze ans",
-          "Seize ans",
-          "Dix-sept ans",
-          "Quatorze ans"
+          "Vivir",
+          "Hablar",
+          "Gustar",
+          "Nacer"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "D'où vient Camila ?",
+        "prompt": "Que signifie « né(e) » ?",
         "options": [
-          "Du Maroc",
-          "De France",
-          "De la République dominicaine",
-          "D'Espagne"
+          "Nacido/a",
+          "Vivido",
+          "Amado",
+          "Llamado"
         ]
       }
     ]
@@ -12873,88 +12759,102 @@
     ]
   },
   {
-    "slug": "french-a1-ma-famille-et-mes-amis-reading",
+    "slug": "french-a1-je-me-presente-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "ma-famille-et-mes-amis",
-    "title": "La famille Curie, une famille de savants",
-    "accessTier": "premium",
-    "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 30,
+    "skill": "dialogue",
+    "unitId": "je-me-presente",
+    "title": "À l'accueil",
+    "accessTier": "free",
+    "isFree": true,
+    "xpReward": 20,
+    "orderIndex": 26,
     "estimatedMinutes": 10,
-    "description": "La famille Curie, célèbre pour ses découvertes scientifiques, en trois parties.",
-    "intro": "La famille Curie, célèbre pour ses découvertes scientifiques, en trois parties.",
+    "description": "Camila s'inscrit à l'accueil de l'école et répond à des questions personnelles.",
+    "intro": "Camila arrive à l'accueil de l'école pour s'inscrire. La secrétaire lui pose des questions personnelles.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "La famille Curie, une famille de savants",
-      "parts": [
-        "Aujourd'hui, nous allons présenter une famille très célèbre en France : la famille Curie. Marie Curie est née en Pologne, mais elle habite en France avec sa famille. Son mari s'appelle Pierre Curie. Il est physicien et il est très patient. Marie est aussi physicienne et chimiste. Ensemble, ils ont deux filles : Irène et Ève. Irène a dix-sept ans et elle adore les sciences, comme ses parents. Ève, elle, préfère la musique et l'écriture.",
-        "Marie Curie est très accueillante avec ses étudiants à l'université. Elle est professeure de physique, la première femme professeure à la Sorbonne, à Paris ! Pierre Curie est chercheur dans un laboratoire, alors les journées de la famille sont toujours très occupées. Irène est fille studieuse, donc elle est très contente d'apprendre les sciences avec ses parents. Le chien de la famille s'appelle Cannelle et il dort toujours près du laboratoire.",
-        "Les deux filles de Marie et Pierre sont très différentes, mais toutes les deux sont importantes pour la famille. Irène devient plus tard une grande scientifique, comme sa mère. Marie dit souvent à ses filles : « La science n'a pas de patrie, mais elle donne une grande famille dans le monde entier. » Aujourd'hui, la famille Curie reste un symbole de travail et de découverte en France."
-      ],
-      "questions": [
-        "Comment s'appelle la fille aînée de Marie Curie ?",
-        "Quel est le métier de Pierre Curie ?",
-        "Quel âge a Irène dans le texte ?",
-        "Comment s'appelle le chien de la famille Curie ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "On présente la famille Curie.",
-          "On décrit le métier de Marie et de Pierre.",
-          "On présente les deux filles, Irène et Ève.",
-          "Marie parle de la science à ses filles."
-        ]
+    "phrases": [
+      "Comment tu t'appelles ?",
+      "Quel âge as-tu ?",
+      "D'où viens-tu ?",
+      "Je viens de..."
+    ],
+    "vocabulary": [
+      {
+        "word": "l'accueil",
+        "translation": "la recepción",
+        "example": "Je vais à l'accueil de l'école."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "Secrétaire",
+        "line": "Bonjour ! Comment tu t'appelles ?",
+        "translation": "Hola. ¿Cómo te llamas?"
       },
-      "text": "Aujourd'hui, nous allons présenter une famille très célèbre en France : la famille Curie. Marie Curie est née en Pologne, mais elle habite en France avec sa famille. Son mari s'appelle Pierre Curie. Il est physicien et il est très patient. Marie est aussi physicienne et chimiste. Ensemble, ils ont deux filles : Irène et Ève. Irène a dix-sept ans et elle adore les sciences, comme ses parents. Ève, elle, préfère la musique et l'écriture.\n\nMarie Curie est très accueillante avec ses étudiants à l'université. Elle est professeure de physique, la première femme professeure à la Sorbonne, à Paris ! Pierre Curie est chercheur dans un laboratoire, alors les journées de la famille sont toujours très occupées. Irène est fille studieuse, donc elle est très contente d'apprendre les sciences avec ses parents. Le chien de la famille s'appelle Cannelle et il dort toujours près du laboratoire.\n\nLes deux filles de Marie et Pierre sont très différentes, mais toutes les deux sont importantes pour la famille. Irène devient plus tard une grande scientifique, comme sa mère. Marie dit souvent à ses filles : « La science n'a pas de patrie, mais elle donne une grande famille dans le monde entier. » Aujourd'hui, la famille Curie reste un symbole de travail et de découverte en France."
-    },
+      {
+        "speaker": "Camila",
+        "line": "Je m'appelle Camila Ramírez.",
+        "translation": "Me llamo Camila Ramírez."
+      },
+      {
+        "speaker": "Secrétaire",
+        "line": "Quel âge as-tu ?",
+        "translation": "¿Cuántos años tienes?"
+      },
+      {
+        "speaker": "Camila",
+        "line": "J'ai seize ans.",
+        "translation": "Tengo dieciséis años."
+      },
+      {
+        "speaker": "Secrétaire",
+        "line": "D'où viens-tu ?",
+        "translation": "¿De dónde vienes?"
+      },
+      {
+        "speaker": "Camila",
+        "line": "Je viens de la République dominicaine.",
+        "translation": "Vengo de República Dominicana."
+      },
+      {
+        "speaker": "Secrétaire",
+        "line": "Parfait, merci. Bienvenue à l'école !",
+        "translation": "Perfecto, gracias. ¡Bienvenida a la escuela!"
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Comment s'appelle la fille aînée de Marie Curie ?",
+        "prompt": "Où se passe ce dialogue ?",
         "options": [
-          "Irène",
-          "Ève",
-          "Cannelle",
-          "Rosa"
+          "Dans la classe",
+          "À l'accueil de l'école",
+          "Chez Léa",
+          "Au café"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Quel est le métier de Pierre Curie ?",
+        "prompt": "Quel âge dit Camila ?",
         "options": [
-          "Professeur de musique",
-          "Physicien",
-          "Cuisinier",
-          "Architecte"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Quel âge a Irène dans le texte ?",
-        "options": [
-          "Dix ans",
+          "Quinze ans",
           "Seize ans",
           "Dix-sept ans",
-          "Vingt ans"
+          "Quatorze ans"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Comment s'appelle le chien de la famille Curie ?",
+        "prompt": "D'où vient Camila ?",
         "options": [
-          "Minou",
-          "Rex",
-          "Cannelle",
-          "Fido"
+          "Du Maroc",
+          "De France",
+          "De la République dominicaine",
+          "D'Espagne"
         ]
       }
     ]
@@ -13450,273 +13350,96 @@
     ]
   },
   {
-    "slug": "french-a1-ma-famille-et-mes-amis-listening",
+    "slug": "french-a1-ma-famille-et-mes-amis-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "ma-famille-et-mes-amis",
-    "title": "Ma famille et ma famille d’accueil",
+    "title": "Marie Curie et sa famille de savants",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 31,
+    "orderIndex": 30,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Camila qui montre à Léa une photo de sa famille et lui présente chaque personne.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Voici mon/ma...",
-      "C'est mon/ma...",
-      "Ta famille a l'air...",
-      "Mon petit frère / ma grande sœur"
-    ],
-    "vocabulary": [
-      {
-        "word": "famille",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "habite",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "République",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "dominicaine",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "s’appelle",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Margarita",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Ma famille habite en République dominicaine. Ma mère s’appelle Margarita et mon père s’appelle José. Mon frère aime le football et ma petite sœur adore la musique. Mes parents me téléphonent souvent. À Tours, j’habite avec la famille Lambert. Leur maison est confortable et leurs enfants sont très gentils. Léa est ma nouvelle amie et Paul est son petit frère. Son école est près de la maison. Madame Lambert est patiente et monsieur Lambert est toujours souriant. Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Ma famille et ma famille d’accueil",
-      "mainTranscript": "Ma famille habite en République dominicaine. Ma mère s’appelle Margarita et mon père s’appelle José. Mon frère aime le football et ma petite sœur adore la musique. Mes parents me téléphonent souvent. À Tours, j’habite avec la famille Lambert. Leur maison est confortable et leurs enfants sont très gentils. Léa est ma nouvelle amie et Paul est son petit frère. Son école est près de la maison. Madame Lambert est patiente et monsieur Lambert est toujours souriant. Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Ma famille habite en République dominicaine."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Ma mère s’appelle Margarita et mon père s’appelle José."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Mon frère aime le football et ma petite sœur adore la musique."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Mes parents me téléphonent souvent."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "À Tours, j’habite avec la famille Lambert."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Leur maison est confortable et leurs enfants sont très gentils."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Léa est ma nouvelle amie et Paul est son petit frère."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Son école est près de la maison."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "Madame Lambert est patiente et monsieur Lambert est toujours souriant."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France."
-        }
+    "reading": {
+      "title": "Marie Curie et sa famille de savants",
+      "parts": [
+        "Marie Curie est née à Varsovie, en Pologne, en 1867. Elle déménage à Paris pour étudier les sciences et travaille avec son mari, Pierre Curie.",
+        "Marie et Pierre étudient la radioactivité. Ils découvrent deux éléments chimiques : le polonium et le radium.",
+        "Marie reçoit deux prix Nobel. Sa fille Irène Joliot-Curie reçoit aussi un prix Nobel avec son mari pour leurs travaux scientifiques."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "famille",
-          "habite",
-          "République",
-          "dominicaine",
-          "s’appelle",
-          "Margarita"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-ma-famille-et-mes-amis-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma famille et ma famille d’accueil » ? “Ma famille habite…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ma famille habite en République dominicaine."
-              },
-              {
-                "id": "o2",
-                "text": "Ma mère s’appelle Margarita et mon père s’appelle José."
-              },
-              {
-                "id": "o3",
-                "text": "Mon frère aime le football et ma petite sœur adore la musique."
-              },
-              {
-                "id": "o4",
-                "text": "Mes parents me téléphonent souvent."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma famille et ma famille d’accueil » ? “Mes parents me…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ma famille habite en République dominicaine."
-              },
-              {
-                "id": "o2",
-                "text": "Mes parents me téléphonent souvent."
-              },
-              {
-                "id": "o3",
-                "text": "Ma mère s’appelle Margarita et mon père s’appelle José."
-              },
-              {
-                "id": "o4",
-                "text": "Mon frère aime le football et ma petite sœur adore la musique."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma famille et ma famille d’accueil » ? “Léa est ma nouvelle…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ma famille habite en République dominicaine."
-              },
-              {
-                "id": "o2",
-                "text": "Ma mère s’appelle Margarita et mon père s’appelle José."
-              },
-              {
-                "id": "o3",
-                "text": "Léa est ma nouvelle amie et Paul est son petit frère."
-              },
-              {
-                "id": "o4",
-                "text": "Mon frère aime le football et ma petite sœur adore la musique."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma famille et ma famille d’accueil » ? “Ma famille me manque mais…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ma famille habite en République dominicaine."
-              },
-              {
-                "id": "o2",
-                "text": "Ma mère s’appelle Margarita et mon père s’appelle José."
-              },
-              {
-                "id": "o3",
-                "text": "Mon frère aime le football et ma petite sœur adore la musique."
-              },
-              {
-                "id": "o4",
-                "text": "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France."
-              }
-            ]
-          }
+      "questions": [
+        "Où Marie Curie est-elle née ?",
+        "Avec qui travaille-t-elle à Paris ?",
+        "Quels éléments découvrent Marie et Pierre ?",
+        "Qui reçoit aussi un prix Nobel dans la famille ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "On présente la famille Curie.",
+          "On décrit le métier de Marie et de Pierre.",
+          "On présente les deux filles, Irène et Ève.",
+          "Marie parle de la science à ses filles."
         ]
       },
-      "grammarTest": null
+      "text": "Marie Curie est née à Varsovie, en Pologne, en 1867. Elle déménage à Paris pour étudier les sciences et travaille avec son mari, Pierre Curie.\n\nMarie et Pierre étudient la radioactivité. Ils découvrent deux éléments chimiques : le polonium et le radium.\n\nMarie reçoit deux prix Nobel. Sa fille Irène Joliot-Curie reçoit aussi un prix Nobel avec son mari pour leurs travaux scientifiques.",
+      "illustration": {
+        "alt": "Marie Curie dans son laboratoire"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma famille et ma famille d’accueil » ? “Ma famille habite…”",
+        "prompt": "Où Marie Curie est-elle née ?",
         "options": [
-          "Ma famille habite en République dominicaine.",
-          "Ma mère s’appelle Margarita et mon père s’appelle José.",
-          "Mon frère aime le football et ma petite sœur adore la musique.",
-          "Mes parents me téléphonent souvent."
-        ]
+          "À Varsovie",
+          "À Paris",
+          "À Londres",
+          "À Madrid"
+        ],
+        "evidence": "Marie Curie est née à Varsovie, en Pologne, en 1867. Elle déménage à Paris pour étudier les sciences et travaille avec son mari, Pierre Curie. Marie et Pierre étudient la radioactivité. Ils découvrent deux éléments chimiques : le polonium et le radium. Marie reçoit deux prix Nobel. Sa fille Irène Joliot-Curie reçoit aussi un prix Nobel avec son mari pour leurs travaux scientifiques."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma famille et ma famille d’accueil » ? “Mes parents me…”",
+        "prompt": "Avec qui travaille-t-elle à Paris ?",
         "options": [
-          "Ma famille habite en République dominicaine.",
-          "Mes parents me téléphonent souvent.",
-          "Ma mère s’appelle Margarita et mon père s’appelle José.",
-          "Mon frère aime le football et ma petite sœur adore la musique."
-        ]
+          "Avec Pierre Curie",
+          "Avec Zinédine Zidane",
+          "Avec Victor Hugo",
+          "Avec Coco Chanel"
+        ],
+        "evidence": "Marie Curie est née à Varsovie, en Pologne, en 1867. Elle déménage à Paris pour étudier les sciences et travaille avec son mari, Pierre Curie. Marie et Pierre étudient la radioactivité. Ils découvrent deux éléments chimiques : le polonium et le radium. Marie reçoit deux prix Nobel. Sa fille Irène Joliot-Curie reçoit aussi un prix Nobel avec son mari pour leurs travaux scientifiques."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma famille et ma famille d’accueil » ? “Léa est ma nouvelle…”",
+        "prompt": "Quels éléments découvrent Marie et Pierre ?",
         "options": [
-          "Ma famille habite en République dominicaine.",
-          "Ma mère s’appelle Margarita et mon père s’appelle José.",
-          "Léa est ma nouvelle amie et Paul est son petit frère.",
-          "Mon frère aime le football et ma petite sœur adore la musique."
-        ]
+          "Le polonium et le radium",
+          "L’or et l’argent",
+          "Le fer et le cuivre",
+          "L’eau et l’air"
+        ],
+        "evidence": "Marie Curie est née à Varsovie, en Pologne, en 1867. Elle déménage à Paris pour étudier les sciences et travaille avec son mari, Pierre Curie. Marie et Pierre étudient la radioactivité. Ils découvrent deux éléments chimiques : le polonium et le radium. Marie reçoit deux prix Nobel. Sa fille Irène Joliot-Curie reçoit aussi un prix Nobel avec son mari pour leurs travaux scientifiques."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma famille et ma famille d’accueil » ? “Ma famille me manque mais…”",
+        "prompt": "Qui reçoit aussi un prix Nobel dans la famille ?",
         "options": [
-          "Ma famille habite en République dominicaine.",
-          "Ma mère s’appelle Margarita et mon père s’appelle José.",
-          "Mon frère aime le football et ma petite sœur adore la musique.",
-          "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France."
-        ]
+          "Irène Joliot-Curie",
+          "Kylian Mbappé",
+          "Marie Antoinette",
+          "Claude Monet"
+        ],
+        "evidence": "Marie Curie est née à Varsovie, en Pologne, en 1867. Elle déménage à Paris pour étudier les sciences et travaille avec son mari, Pierre Curie. Marie et Pierre étudient la radioactivité. Ils découvrent deux éléments chimiques : le polonium et le radium. Marie reçoit deux prix Nobel. Sa fille Irène Joliot-Curie reçoit aussi un prix Nobel avec son mari pour leurs travaux scientifiques."
       }
     ]
   },
@@ -14948,55 +14671,273 @@
     ]
   },
   {
-    "slug": "french-a1-ma-famille-et-mes-amis-speaking",
+    "slug": "french-a1-ma-famille-et-mes-amis-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "ma-famille-et-mes-amis",
-    "title": "Présente ta famille",
+    "title": "Ma famille et ma famille d’accueil",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 32,
-    "estimatedMinutes": 8,
-    "description": "Décris à voix haute trois membres de ta famille.",
-    "intro": "Décris à voix haute trois membres de ta famille.",
-    "mission": "Décris trois membres de ta famille : qui ils sont, leur âge ou leur métier.",
+    "xpReward": 25,
+    "orderIndex": 31,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Camila qui montre à Léa une photo de sa famille et lui présente chaque personne.",
+    "mission": "",
     "grammar": "",
     "phrases": [
-      "Mon père / ma mère...",
-      "Mon frère / ma sœur...",
-      "Il/Elle s'appelle...",
-      "Il/Elle a... ans."
+      "Voici mon/ma...",
+      "C'est mon/ma...",
+      "Ta famille a l'air...",
+      "Mon petit frère / ma grande sœur"
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Voici ma mère. Elle s'appelle...",
-        "translation": "Esta es mi madre. Se llama..."
+        "word": "famille",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Et ton père, comment il s'appelle ?",
-        "translation": "Y tu padre, ¿cómo se llama?"
+        "word": "habite",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Il s'appelle... Il a... ans.",
-        "translation": "Se llama... Tiene... años."
+        "word": "République",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "dominicaine",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "s’appelle",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Margarita",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Ma famille habite en République dominicaine. Ma mère s’appelle Margarita et mon père s’appelle José. Mon frère aime le football et ma petite sœur adore la musique. Mes parents me téléphonent souvent. À Tours, j’habite avec la famille Lambert. Leur maison est confortable et leurs enfants sont très gentils. Léa est ma nouvelle amie et Paul est son petit frère. Son école est près de la maison. Madame Lambert est patiente et monsieur Lambert est toujours souriant. Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Ma famille et ma famille d’accueil",
+      "mainTranscript": "Ma famille habite en République dominicaine. Ma mère s’appelle Margarita et mon père s’appelle José. Mon frère aime le football et ma petite sœur adore la musique. Mes parents me téléphonent souvent. À Tours, j’habite avec la famille Lambert. Leur maison est confortable et leurs enfants sont très gentils. Léa est ma nouvelle amie et Paul est son petit frère. Son école est près de la maison. Madame Lambert est patiente et monsieur Lambert est toujours souriant. Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Ma famille habite en République dominicaine."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Ma mère s’appelle Margarita et mon père s’appelle José."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Mon frère aime le football et ma petite sœur adore la musique."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Mes parents me téléphonent souvent."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "À Tours, j’habite avec la famille Lambert."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Leur maison est confortable et leurs enfants sont très gentils."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Léa est ma nouvelle amie et Paul est son petit frère."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Son école est près de la maison."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "Madame Lambert est patiente et monsieur Lambert est toujours souriant."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "famille",
+          "habite",
+          "République",
+          "dominicaine",
+          "s’appelle",
+          "Margarita"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-ma-famille-et-mes-amis-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ma famille habite en République dominicaine."
+              },
+              {
+                "id": "o2",
+                "text": "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France."
+              },
+              {
+                "id": "o3",
+                "text": "Madame Lambert est patiente et monsieur Lambert est toujours souriant."
+              },
+              {
+                "id": "o4",
+                "text": "Son école est près de la maison."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France."
+              },
+              {
+                "id": "o2",
+                "text": "Madame Lambert est patiente et monsieur Lambert est toujours souriant."
+              },
+              {
+                "id": "o3",
+                "text": "Son école est près de la maison."
+              },
+              {
+                "id": "o4",
+                "text": "Mes parents me téléphonent souvent."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ma mère s’appelle Margarita et mon père s’appelle José."
+              },
+              {
+                "id": "o2",
+                "text": "Mon frère aime le football et ma petite sœur adore la musique."
+              },
+              {
+                "id": "o3",
+                "text": "Léa est ma nouvelle amie et Paul est son petit frère."
+              },
+              {
+                "id": "o4",
+                "text": "Ma famille habite en République dominicaine."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Mon frère aime le football et ma petite sœur adore la musique."
+              },
+              {
+                "id": "o2",
+                "text": "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France."
+              },
+              {
+                "id": "o3",
+                "text": "Ma famille habite en République dominicaine."
+              },
+              {
+                "id": "o4",
+                "text": "Ma mère s’appelle Margarita et mon père s’appelle José."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Décris à voix haute trois membres de ta famille."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Ma famille habite en République dominicaine.",
+          "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France.",
+          "Madame Lambert est patiente et monsieur Lambert est toujours souriant.",
+          "Son école est près de la maison."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Montre une photo de ta famille (réelle ou imaginaire) à un(e) camarade et réponds à ses questions."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France.",
+          "Madame Lambert est patiente et monsieur Lambert est toujours souriant.",
+          "Son école est près de la maison.",
+          "Mes parents me téléphonent souvent."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Ma mère s’appelle Margarita et mon père s’appelle José.",
+          "Mon frère aime le football et ma petite sœur adore la musique.",
+          "Léa est ma nouvelle amie et Paul est son petit frère.",
+          "Ma famille habite en République dominicaine."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Mon frère aime le football et ma petite sœur adore la musique.",
+          "Ma famille me manque, mais ma famille d’accueil m’aide à me sentir bien en France.",
+          "Ma famille habite en République dominicaine.",
+          "Ma mère s’appelle Margarita et mon père s’appelle José."
+        ]
       }
     ]
   },
@@ -15308,31 +15249,42 @@
     ]
   },
   {
-    "slug": "french-a1-ma-famille-et-mes-amis-writing",
+    "slug": "french-a1-ma-famille-et-mes-amis-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "ma-famille-et-mes-amis",
-    "title": "Décris ta famille",
+    "title": "Présente ta famille",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 33,
-    "estimatedMinutes": 12,
-    "description": "Écris une courte description de ta famille.",
-    "intro": "Écris une courte description de ta famille.",
-    "mission": "Décris ta famille en 30 à 40 mots : qui sont les membres, leur âge et une qualité de chacun.",
+    "xpReward": 20,
+    "orderIndex": 32,
+    "estimatedMinutes": 8,
+    "description": "Décris à voix haute trois membres de ta famille.",
+    "intro": "Décris à voix haute trois membres de ta famille.",
+    "mission": "Décris trois membres de ta famille : qui ils sont, leur âge ou leur métier.",
     "grammar": "",
     "phrases": [
-      "Mon père/ma mère est...",
-      "Mon frère/ma sœur a... ans.",
-      "Il/Elle est..."
+      "Mon père / ma mère...",
+      "Mon frère / ma sœur...",
+      "Il/Elle s'appelle...",
+      "Il/Elle a... ans."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Ma mère s'appelle Rosa. Elle est infirmière et très patiente. Mon petit frère, Diego, a dix ans et il adore le football.",
-        "translation": "Mi madre se llama Rosa. Es enfermera y muy paciente. Mi hermanito, Diego, tiene diez años y adora el fútbol."
+        "speaker": "Toi",
+        "line": "Voici ma mère. Elle s'appelle...",
+        "translation": "Esta es mi madre. Se llama..."
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Et ton père, comment il s'appelle ?",
+        "translation": "Y tu padre, ¿cómo se llama?"
+      },
+      {
+        "speaker": "Toi",
+        "line": "Il s'appelle... Il a... ans.",
+        "translation": "Se llama... Tiene... años."
       }
     ],
     "reading": null,
@@ -15340,8 +15292,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Écris une description de ta famille (30 à 40 mots) avec au moins deux adjectifs possessifs."
+        "type": "speaking",
+        "prompt": "Décris à voix haute trois membres de ta famille."
+      },
+      {
+        "type": "practice",
+        "prompt": "Montre une photo de ta famille (réelle ou imaginaire) à un(e) camarade et réponds à ses questions."
       }
     ]
   },
@@ -15598,283 +15554,40 @@
     ]
   },
   {
-    "slug": "french-a1-ma-famille-et-mes-amis-grammar",
+    "slug": "french-a1-ma-famille-et-mes-amis-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "ma-famille-et-mes-amis",
-    "title": "Les adjectifs possessifs",
+    "title": "Décris ta famille",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 34,
-    "estimatedMinutes": 8,
-    "description": "Mon/ma/mes, ton/ta/tes, son/sa/ses et l'accord des adjectifs.",
-    "intro": "Mon/ma/mes, ton/ta/tes, son/sa/ses et l'accord des adjectifs.",
-    "mission": "",
-    "grammar": "Les adjectifs possessifs s'accordent avec la chose possédée, pas avec la personne qui possède. Pour « je » : mon frère, ma sœur, mes parents. Pour « tu » : ton frère, ta sœur, tes parents. Pour « il/elle » : son frère, sa sœur, ses parents. Devant un mot féminin qui commence par une voyelle, on utilise mon/ton/son : mon amie (et non « ma amie »). Les adjectifs s'accordent aussi en genre et en nombre : il est patient / elle est patiente ; ils sont gentils / elles sont gentilles.",
+    "xpReward": 25,
+    "orderIndex": 33,
+    "estimatedMinutes": 12,
+    "description": "Écris une courte description de ta famille.",
+    "intro": "Écris une courte description de ta famille.",
+    "mission": "Décris ta famille en 30 à 40 mots : qui sont les membres, leur âge et une qualité de chacun.",
+    "grammar": "",
     "phrases": [
-      "Mon/ma/mes...",
-      "Ton/ta/tes...",
-      "Son/sa/ses...",
-      "Il est... / Elle est..."
+      "Mon père/ma mère est...",
+      "Mon frère/ma sœur a... ans.",
+      "Il/Elle est..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Ma mère s'appelle Rosa. Elle est infirmière et très patiente. Mon petit frère, Diego, a dix ans et il adore le football.",
+        "translation": "Mi madre se llama Rosa. Es enfermera y muy paciente. Mi hermanito, Diego, tiene diez años y adora el fútbol."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-ma-famille-et-mes-amis-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-ma-famille-et-mes-amis-grammar-q1",
-            "type": "mcq",
-            "prompt": "___ mère s'appelle Rosa.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "b",
-                "text": "Ma"
-              },
-              {
-                "id": "a",
-                "text": "Mon"
-              },
-              {
-                "id": "c",
-                "text": "Mes"
-              },
-              {
-                "id": "d",
-                "text": "Ton"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-famille-et-mes-amis-grammar-q2",
-            "type": "mcq",
-            "prompt": "Léa aime beaucoup ___ chat.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "b",
-                "text": "sa"
-              },
-              {
-                "id": "a",
-                "text": "son"
-              },
-              {
-                "id": "c",
-                "text": "ses"
-              },
-              {
-                "id": "d",
-                "text": "ton"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-famille-et-mes-amis-grammar-q3",
-            "type": "mcq",
-            "prompt": "Camila adore ___ parents.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "mon"
-              },
-              {
-                "id": "b",
-                "text": "ma"
-              },
-              {
-                "id": "c",
-                "text": "mes"
-              },
-              {
-                "id": "d",
-                "text": "ses"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-famille-et-mes-amis-grammar-q4",
-            "type": "mcq",
-            "prompt": "Madame Lambert est très ___.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "patient"
-              },
-              {
-                "id": "c",
-                "text": "patients"
-              },
-              {
-                "id": "d",
-                "text": "patientes"
-              },
-              {
-                "id": "b",
-                "text": "patiente"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-famille-et-mes-amis-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Mon mère s'appelle Rosa. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Ma mère s'appelle Rosa."
-              },
-              {
-                "id": "a",
-                "text": "Mon mère s'appelle Rosa."
-              },
-              {
-                "id": "c",
-                "text": "Mes mère s'appelle Rosa."
-              },
-              {
-                "id": "d",
-                "text": "Ton mère s'appelle Rosa."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-famille-et-mes-amis-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Léa aime beaucoup sa chat. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Léa aime beaucoup sa chat."
-              },
-              {
-                "id": "a",
-                "text": "Léa aime beaucoup son chat."
-              },
-              {
-                "id": "c",
-                "text": "Léa aime beaucoup ses chat."
-              },
-              {
-                "id": "d",
-                "text": "Léa aime beaucoup ton chat."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-famille-et-mes-amis-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Camila adore mon parents. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Camila adore mon parents."
-              },
-              {
-                "id": "b",
-                "text": "Camila adore ma parents."
-              },
-              {
-                "id": "c",
-                "text": "Camila adore mes parents."
-              },
-              {
-                "id": "d",
-                "text": "Camila adore ses parents."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-famille-et-mes-amis-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Madame Lambert est très patient. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Madame Lambert est très patient."
-              },
-              {
-                "id": "c",
-                "text": "Madame Lambert est très patients."
-              },
-              {
-                "id": "d",
-                "text": "Madame Lambert est très patientes."
-              },
-              {
-                "id": "b",
-                "text": "Madame Lambert est très patiente."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Les adjectifs possessifs",
-        "definition": "Les adjectifs possessifs s'accordent avec la chose possédée, pas avec la personne qui possède. Pour « je » : mon frère, ma sœur, mes parents. Pour « tu » : ton frère, ta sœur, tes parents. Pour « il/elle » : son frère, sa sœur, ses parents. Devant un mot féminin qui commence par une voyelle, on utilise mon/ton/son : mon amie (et non « ma amie »). Les adjectifs s'accordent aussi en genre et en nombre : il est patient / elle est patiente ; ils sont gentils / elles sont gentilles.",
-        "structure": "Forme à observer : Les adjectifs possessifs. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Mon/ma/mes, ton/ta/tes, son/sa/ses et l'accord des adjectifs.",
-        "examples": [
-          "Ma mère s'appelle Rosa.",
-          "Léa aime beaucoup son chat.",
-          "Camila adore mes parents.",
-          "Madame Lambert est très patiente."
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "___ mère s'appelle Rosa.",
-        "options": [
-          "Mon",
-          "Ma",
-          "Mes",
-          "Ton"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Léa aime beaucoup ___ chat.",
-        "options": [
-          "son",
-          "sa",
-          "ses",
-          "ton"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Camila adore ___ parents.",
-        "options": [
-          "mon",
-          "ma",
-          "mes",
-          "ses"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Madame Lambert est très ___.",
-        "options": [
-          "patient",
-          "patiente",
-          "patients",
-          "patientes"
-        ]
+        "type": "writing",
+        "prompt": "Écris une description de ta famille (30 à 40 mots) avec au moins deux adjectifs possessifs."
       }
     ]
   },
@@ -17478,131 +17191,270 @@
     ]
   },
   {
-    "slug": "french-a1-ma-famille-et-mes-amis-vocabulary",
+    "slug": "french-a1-ma-famille-et-mes-amis-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "ma-famille-et-mes-amis",
-    "title": "La famille",
+    "title": "Les adjectifs possessifs",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 35,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire pour parler de la famille.",
-    "intro": "Vocabulaire pour parler de la famille.",
+    "orderIndex": 34,
+    "estimatedMinutes": 8,
+    "description": "Mon/ma/mes, ton/ta/tes, son/sa/ses et l'accord des adjectifs.",
+    "intro": "Mon/ma/mes, ton/ta/tes, son/sa/ses et l'accord des adjectifs.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "la mère",
-        "translation": "la madre",
-        "example": "Ma mère est infirmière."
-      },
-      {
-        "word": "le père",
-        "translation": "el padre",
-        "example": "Mon père est professeur."
-      },
-      {
-        "word": "le frère",
-        "translation": "el hermano",
-        "example": "J'ai un petit frère."
-      },
-      {
-        "word": "la sœur",
-        "translation": "la hermana",
-        "example": "J'ai une grande sœur."
-      },
-      {
-        "word": "les parents",
-        "translation": "los padres",
-        "example": "Mes parents habitent à Saint-Domingue."
-      },
-      {
-        "word": "le petit frère / la petite sœur",
-        "translation": "el hermanito / la hermanita",
-        "example": "Mon petit frère a dix ans."
-      },
-      {
-        "word": "la grande sœur / le grand frère",
-        "translation": "la hermana mayor / el hermano mayor",
-        "example": "Ma grande sœur étudie à l'université."
-      },
-      {
-        "word": "la famille d'accueil",
-        "translation": "la familia de acogida",
-        "example": "J'habite avec ma famille d'accueil."
-      },
-      {
-        "word": "le chat / le chien",
-        "translation": "el gato / el perro",
-        "example": "Le chat de Léa dort sur mon lit."
-      },
-      {
-        "word": "fille unique / fils unique",
-        "translation": "hija única / hijo único",
-        "example": "Léa est fille unique."
-      },
-      {
-        "word": "accueillant(e)",
-        "translation": "acogedor/a",
-        "example": "Madame Lambert est très accueillante."
-      },
-      {
-        "word": "le métier",
-        "translation": "la profesión",
-        "example": "Quel est ton métier ?"
-      },
-      {
-        "word": "infirmier / infirmière",
-        "translation": "enfermero/a",
-        "example": "Rosa est infirmière."
-      },
-      {
-        "word": "cuisinier / cuisinière",
-        "translation": "cocinero/a",
-        "example": "Monsieur Lambert est cuisinier."
-      },
-      {
-        "word": "gentil / gentille",
-        "translation": "amable",
-        "example": "Léa est très gentille."
-      }
+    "grammar": "Les adjectifs possessifs s'accordent avec la chose possédée, pas avec la personne qui possède. Pour « je » : mon frère, ma sœur, mes parents. Pour « tu » : ton frère, ta sœur, tes parents. Pour « il/elle » : son frère, sa sœur, ses parents. Devant un mot féminin qui commence par une voyelle, on utilise mon/ton/son : mon amie (et non « ma amie »). Les adjectifs s'accordent aussi en genre et en nombre : il est patient / elle est patiente ; ils sont gentils / elles sont gentilles.",
+    "phrases": [
+      "Mon/ma/mes...",
+      "Ton/ta/tes...",
+      "Son/sa/ses...",
+      "Il est... / Elle est..."
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-ma-famille-et-mes-amis-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-ma-famille-et-mes-amis-grammar-q1",
+            "type": "mcq",
+            "prompt": "___ mère s'appelle Rosa.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "Mon"
+              },
+              {
+                "id": "b",
+                "text": "Ma"
+              },
+              {
+                "id": "c",
+                "text": "Mes"
+              },
+              {
+                "id": "d",
+                "text": "Ton"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-famille-et-mes-amis-grammar-q2",
+            "type": "mcq",
+            "prompt": "Léa aime beaucoup ___ chat.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "sa"
+              },
+              {
+                "id": "b",
+                "text": "son"
+              },
+              {
+                "id": "c",
+                "text": "ses"
+              },
+              {
+                "id": "d",
+                "text": "ton"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-famille-et-mes-amis-grammar-q3",
+            "type": "mcq",
+            "prompt": "Camila adore ___ parents.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "mes"
+              },
+              {
+                "id": "b",
+                "text": "mon"
+              },
+              {
+                "id": "c",
+                "text": "ma"
+              },
+              {
+                "id": "d",
+                "text": "ses"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-famille-et-mes-amis-grammar-q4",
+            "type": "mcq",
+            "prompt": "Madame Lambert est très ___.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "patient"
+              },
+              {
+                "id": "b",
+                "text": "patients"
+              },
+              {
+                "id": "c",
+                "text": "patientes"
+              },
+              {
+                "id": "d",
+                "text": "patiente"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-famille-et-mes-amis-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Ma mère s'appelle Rosa. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Mon mère s'appelle Rosa."
+              },
+              {
+                "id": "b",
+                "text": "Ma mère s'appelle Rosa."
+              },
+              {
+                "id": "c",
+                "text": "Mes mère s'appelle Rosa."
+              },
+              {
+                "id": "d",
+                "text": "Ton mère s'appelle Rosa."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-famille-et-mes-amis-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Léa aime beaucoup son chat. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Léa aime beaucoup son chat."
+              },
+              {
+                "id": "b",
+                "text": "Léa aime beaucoup sa chat."
+              },
+              {
+                "id": "c",
+                "text": "Léa aime beaucoup ses chat."
+              },
+              {
+                "id": "d",
+                "text": "Léa aime beaucoup ton chat."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-famille-et-mes-amis-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Camila adore mes parents. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Camila adore mon parents."
+              },
+              {
+                "id": "b",
+                "text": "Camila adore ma parents."
+              },
+              {
+                "id": "c",
+                "text": "Camila adore mes parents."
+              },
+              {
+                "id": "d",
+                "text": "Camila adore ses parents."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-famille-et-mes-amis-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Madame Lambert est très patiente. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Madame Lambert est très patient."
+              },
+              {
+                "id": "b",
+                "text": "Madame Lambert est très patiente."
+              },
+              {
+                "id": "c",
+                "text": "Madame Lambert est très patients."
+              },
+              {
+                "id": "d",
+                "text": "Madame Lambert est très patientes."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « la sœur » ?",
+        "prompt": "___ mère s'appelle Rosa.",
         "options": [
-          "El hermano",
-          "La hermana",
-          "La madre",
-          "El padre"
+          "Mon",
+          "Ma",
+          "Mes",
+          "Ton"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « accueillant(e) » ?",
+        "prompt": "Léa aime beaucoup ___ chat.",
         "options": [
-          "Acogedor/a",
-          "Enojado/a",
-          "Cansado/a",
-          "Triste"
+          "son",
+          "sa",
+          "ses",
+          "ton"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « fille unique » ?",
+        "prompt": "Camila adore ___ parents.",
         "options": [
-          "Hija mayor",
-          "Hija única",
-          "Hija menor",
-          "Hija de acogida"
+          "mon",
+          "ma",
+          "mes",
+          "ses"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Madame Lambert est très ___.",
+        "options": [
+          "patient",
+          "patiente",
+          "patients",
+          "patientes"
         ]
       }
     ]
@@ -19009,97 +18861,131 @@
     ]
   },
   {
-    "slug": "french-a1-ma-famille-et-mes-amis-dialogue",
+    "slug": "french-a1-ma-famille-et-mes-amis-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "ma-famille-et-mes-amis",
-    "title": "Voici ma famille",
+    "title": "La famille",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 36,
-    "estimatedMinutes": 10,
-    "description": "Karim visite la famille d'accueil de Camila pour la première fois.",
-    "intro": "Karim vient chez la famille Lambert pour la première fois. Camila lui présente tout le monde.",
+    "orderIndex": 35,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire pour parler de la famille.",
+    "intro": "Vocabulaire pour parler de la famille.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Voici ma famille...",
-      "Ma sœur d'accueil",
-      "Bienvenue chez nous.",
-      "Enchanté(e)."
-    ],
+    "phrases": [],
     "vocabulary": [
+      {
+        "word": "la mère",
+        "translation": "la madre",
+        "example": "Ma mère est infirmière."
+      },
+      {
+        "word": "le père",
+        "translation": "el padre",
+        "example": "Mon père est professeur."
+      },
+      {
+        "word": "le frère",
+        "translation": "el hermano",
+        "example": "J'ai un petit frère."
+      },
+      {
+        "word": "la sœur",
+        "translation": "la hermana",
+        "example": "J'ai une grande sœur."
+      },
+      {
+        "word": "les parents",
+        "translation": "los padres",
+        "example": "Mes parents habitent à Saint-Domingue."
+      },
+      {
+        "word": "le petit frère / la petite sœur",
+        "translation": "el hermanito / la hermanita",
+        "example": "Mon petit frère a dix ans."
+      },
+      {
+        "word": "la grande sœur / le grand frère",
+        "translation": "la hermana mayor / el hermano mayor",
+        "example": "Ma grande sœur étudie à l'université."
+      },
       {
         "word": "la famille d'accueil",
         "translation": "la familia de acogida",
-        "example": "Voici ma famille d'accueil."
+        "example": "J'habite avec ma famille d'accueil."
+      },
+      {
+        "word": "le chat / le chien",
+        "translation": "el gato / el perro",
+        "example": "Le chat de Léa dort sur mon lit."
+      },
+      {
+        "word": "fille unique / fils unique",
+        "translation": "hija única / hijo único",
+        "example": "Léa est fille unique."
+      },
+      {
+        "word": "accueillant(e)",
+        "translation": "acogedor/a",
+        "example": "Madame Lambert est très accueillante."
+      },
+      {
+        "word": "le métier",
+        "translation": "la profesión",
+        "example": "Quel est ton métier ?"
+      },
+      {
+        "word": "infirmier / infirmière",
+        "translation": "enfermero/a",
+        "example": "Rosa est infirmière."
+      },
+      {
+        "word": "cuisinier / cuisinière",
+        "translation": "cocinero/a",
+        "example": "Monsieur Lambert est cuisinier."
+      },
+      {
+        "word": "gentil / gentille",
+        "translation": "amable",
+        "example": "Léa est très gentille."
       }
     ],
-    "dialogue": [
-      {
-        "speaker": "Camila",
-        "line": "Karim, voici ma famille d'accueil ! Voici Madame Lambert.",
-        "translation": "Karim, esta es mi familia de acogida. Esta es la señora Lambert."
-      },
-      {
-        "speaker": "Karim",
-        "line": "Bonjour, Madame Lambert. Enchanté.",
-        "translation": "Hola, señora Lambert. Encantado."
-      },
-      {
-        "speaker": "Madame Lambert",
-        "line": "Enchantée, Karim ! Bienvenue chez nous.",
-        "translation": "Encantada, Karim. Bienvenido a nuestra casa."
-      },
-      {
-        "speaker": "Camila",
-        "line": "Et voici Léa, ma sœur d'accueil.",
-        "translation": "Y esta es Léa, mi hermana de acogida."
-      },
-      {
-        "speaker": "Karim",
-        "line": "Salut, Léa ! On se connaît déjà, de l'école.",
-        "translation": "¡Hola, Léa! Ya nos conocemos, de la escuela."
-      },
-      {
-        "speaker": "Léa",
-        "line": "Bien sûr ! Entre, Karim, installe-toi.",
-        "translation": "Claro. Entra, Karim, ponte cómodo."
-      }
-    ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Qui vient chez la famille Lambert ?",
+        "prompt": "Que signifie « la sœur » ?",
         "options": [
-          "Madame Dubois",
-          "Karim",
-          "Sofía",
-          "Diego"
+          "El hermano",
+          "La hermana",
+          "La madre",
+          "El padre"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Comment Camila appelle Léa ?",
+        "prompt": "Que signifie « accueillant(e) » ?",
         "options": [
-          "Ma cousine",
-          "Ma sœur d'accueil",
-          "Ma professeure",
-          "Ma voisine"
+          "Acogedor/a",
+          "Enojado/a",
+          "Cansado/a",
+          "Triste"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que dit Madame Lambert pour accueillir Karim ?",
+        "prompt": "Que signifie « fille unique » ?",
         "options": [
-          "Au revoir",
-          "Bienvenue chez nous",
-          "Comment ça va",
-          "À bientôt"
+          "Hija mayor",
+          "Hija única",
+          "Hija menor",
+          "Hija de acogida"
         ]
       }
     ]
@@ -19345,88 +19231,97 @@
     ]
   },
   {
-    "slug": "french-a1-a-l-ecole-reading",
+    "slug": "french-a1-ma-famille-et-mes-amis-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "a-l-ecole",
-    "title": "Un collège en France",
+    "skill": "dialogue",
+    "unitId": "ma-famille-et-mes-amis",
+    "title": "Voici ma famille",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 40,
+    "xpReward": 20,
+    "orderIndex": 36,
     "estimatedMinutes": 10,
-    "description": "Une visite guidée d'un collège français typique, en trois parties.",
-    "intro": "Une visite guidée d'un collège français typique, en trois parties.",
+    "description": "Karim visite la famille d'accueil de Camila pour la première fois.",
+    "intro": "Karim vient chez la famille Lambert pour la première fois. Camila lui présente tout le monde.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
-    "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Un collège en France",
-      "parts": [
-        "En France, un collège est très différent d'une école primaire. Il y a une grande cour, une bibliothèque, un gymnase et une cantine. Pendant une visite guidée, le directeur explique : « Regardez, dans cette salle, il y a un tableau, des tables et des chaises pour trente élèves. » Sur chaque bureau, les élèves ont un cahier, un stylo, une trousse et un livre de français. Dans leur sac, ils ont aussi une calculatrice pour les cours de mathématiques.",
-        "Après la visite de la salle de classe, le groupe va à la bibliothèque. « Il y a beaucoup de livres ici, » dit le directeur, « et des ordinateurs pour chercher des informations. » Sur le mur, il y a une affiche avec l'emploi du temps de la semaine. Le lundi, il y a français, mathématiques et sport. Le mercredi après-midi, il n'y a pas de cours ; ce temps est réservé aux activités. En moyenne, un collégien français a six cours par jour.",
-        "À la fin de la visite, le directeur pose une question aux nouveaux élèves : « Qu'est-ce qu'il y a dans une trousse ? » Les élèves répondent : « Un stylo, un crayon, une gomme et une règle ! » Chaque année, des milliers de nouveaux élèves découvrent ainsi le vocabulaire et le fonctionnement d'un collège français, qui devient vite une deuxième maison."
-      ],
-      "questions": [
-        "Qui fait visiter le collège ?",
-        "Qu'est-ce qu'il y a à la bibliothèque ?",
-        "Quel jour n'y a-t-il pas de cours l'après-midi ?",
-        "Combien de cours par jour a un collégien en moyenne ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "Le directeur fait visiter le collège.",
-          "Le groupe va à la bibliothèque.",
-          "Les élèves regardent l'emploi du temps.",
-          "Le directeur pose une question sur la trousse."
-        ]
+    "phrases": [
+      "Voici ma famille...",
+      "Ma sœur d'accueil",
+      "Bienvenue chez nous.",
+      "Enchanté(e)."
+    ],
+    "vocabulary": [
+      {
+        "word": "la famille d'accueil",
+        "translation": "la familia de acogida",
+        "example": "Voici ma famille d'accueil."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "Camila",
+        "line": "Karim, voici ma famille d'accueil ! Voici Madame Lambert.",
+        "translation": "Karim, esta es mi familia de acogida. Esta es la señora Lambert."
       },
-      "text": "En France, un collège est très différent d'une école primaire. Il y a une grande cour, une bibliothèque, un gymnase et une cantine. Pendant une visite guidée, le directeur explique : « Regardez, dans cette salle, il y a un tableau, des tables et des chaises pour trente élèves. » Sur chaque bureau, les élèves ont un cahier, un stylo, une trousse et un livre de français. Dans leur sac, ils ont aussi une calculatrice pour les cours de mathématiques.\n\nAprès la visite de la salle de classe, le groupe va à la bibliothèque. « Il y a beaucoup de livres ici, » dit le directeur, « et des ordinateurs pour chercher des informations. » Sur le mur, il y a une affiche avec l'emploi du temps de la semaine. Le lundi, il y a français, mathématiques et sport. Le mercredi après-midi, il n'y a pas de cours ; ce temps est réservé aux activités. En moyenne, un collégien français a six cours par jour.\n\nÀ la fin de la visite, le directeur pose une question aux nouveaux élèves : « Qu'est-ce qu'il y a dans une trousse ? » Les élèves répondent : « Un stylo, un crayon, une gomme et une règle ! » Chaque année, des milliers de nouveaux élèves découvrent ainsi le vocabulaire et le fonctionnement d'un collège français, qui devient vite une deuxième maison."
-    },
+      {
+        "speaker": "Karim",
+        "line": "Bonjour, Madame Lambert. Enchanté.",
+        "translation": "Hola, señora Lambert. Encantado."
+      },
+      {
+        "speaker": "Madame Lambert",
+        "line": "Enchantée, Karim ! Bienvenue chez nous.",
+        "translation": "Encantada, Karim. Bienvenido a nuestra casa."
+      },
+      {
+        "speaker": "Camila",
+        "line": "Et voici Léa, ma sœur d'accueil.",
+        "translation": "Y esta es Léa, mi hermana de acogida."
+      },
+      {
+        "speaker": "Karim",
+        "line": "Salut, Léa ! On se connaît déjà, de l'école.",
+        "translation": "¡Hola, Léa! Ya nos conocemos, de la escuela."
+      },
+      {
+        "speaker": "Léa",
+        "line": "Bien sûr ! Entre, Karim, installe-toi.",
+        "translation": "Claro. Entra, Karim, ponte cómodo."
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Qui fait visiter le collège ?",
+        "prompt": "Qui vient chez la famille Lambert ?",
         "options": [
-          "Le directeur",
-          "Un élève",
-          "Une secrétaire",
-          "Un parent"
+          "Madame Dubois",
+          "Karim",
+          "Sofía",
+          "Diego"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Qu'est-ce qu'il y a à la bibliothèque ?",
+        "prompt": "Comment Camila appelle Léa ?",
         "options": [
-          "Un terrain de foot",
-          "Des livres et des ordinateurs",
-          "Une cuisine",
-          "Un jardin"
+          "Ma cousine",
+          "Ma sœur d'accueil",
+          "Ma professeure",
+          "Ma voisine"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Quel jour n'y a-t-il pas de cours l'après-midi ?",
+        "prompt": "Que dit Madame Lambert pour accueillir Karim ?",
         "options": [
-          "Le lundi",
-          "Le mercredi",
-          "Le vendredi",
-          "Le dimanche"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Combien de cours par jour a un collégien en moyenne ?",
-        "options": [
-          "Quatre",
-          "Cinq",
-          "Six",
-          "Sept"
+          "Au revoir",
+          "Bienvenue chez nous",
+          "Comment ça va",
+          "À bientôt"
         ]
       }
     ]
@@ -19922,268 +19817,96 @@
     ]
   },
   {
-    "slug": "french-a1-a-l-ecole-listening",
+    "slug": "french-a1-a-l-ecole-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "a-l-ecole",
-    "title": "Mon école à Tours",
+    "title": "Malala, une élève engagée",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 41,
+    "orderIndex": 40,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Léa et Camila qui parlent de ce qu'il y a dans leur sac de classe.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Qu'est-ce qu'il y a dans...",
-      "Il y a...",
-      "Tu as... ?",
-      "Combien de... ?"
-    ],
-    "vocabulary": [
-      {
-        "word": "école",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Tours",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "grande",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "moderne",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "bibliothèque",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "cantine",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Mon école à Tours est grande et moderne. Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe. Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux. La professeure a un livre, des feuilles et des stylos. Les élèves ont des cahiers et des sacs. Le matin, nous étudions le français et les mathématiques. À midi, nous allons à la cantine. L’après-midi, nous avons les sciences et le sport. J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Mon école à Tours",
-      "mainTranscript": "Mon école à Tours est grande et moderne. Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe. Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux. La professeure a un livre, des feuilles et des stylos. Les élèves ont des cahiers et des sacs. Le matin, nous étudions le français et les mathématiques. À midi, nous allons à la cantine. L’après-midi, nous avons les sciences et le sport. J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Mon école à Tours est grande et moderne."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "La professeure a un livre, des feuilles et des stylos."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Les élèves ont des cahiers et des sacs."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Le matin, nous étudions le français et les mathématiques."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "À midi, nous allons à la cantine."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "L’après-midi, nous avons les sciences et le sport."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes."
-        }
+    "reading": {
+      "title": "Malala, une élève engagée",
+      "parts": [
+        "Malala Yousafzai est née au Pakistan en 1997. Petite, elle aime aller à l’école et apprendre avec ses amis.",
+        "Dans sa région, des groupes empêchent certaines filles d’étudier. Malala parle publiquement du droit des filles à recevoir une éducation.",
+        "Après une attaque en 2012, elle continue son combat depuis le Royaume-Uni. En 2014, elle reçoit le prix Nobel de la paix."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "école",
-          "Tours",
-          "grande",
-          "moderne",
-          "bibliothèque",
-          "cantine"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-a-l-ecole-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Mon école à Tours » ? “Mon école à…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Mon école à Tours est grande et moderne."
-              },
-              {
-                "id": "o2",
-                "text": "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe."
-              },
-              {
-                "id": "o3",
-                "text": "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
-              },
-              {
-                "id": "o4",
-                "text": "La professeure a un livre, des feuilles et des stylos."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Mon école à Tours » ? “La professeure a un…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Mon école à Tours est grande et moderne."
-              },
-              {
-                "id": "o2",
-                "text": "La professeure a un livre, des feuilles et des stylos."
-              },
-              {
-                "id": "o3",
-                "text": "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe."
-              },
-              {
-                "id": "o4",
-                "text": "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Mon école à Tours » ? “Le matin nous…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Mon école à Tours est grande et moderne."
-              },
-              {
-                "id": "o2",
-                "text": "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe."
-              },
-              {
-                "id": "o3",
-                "text": "Le matin, nous étudions le français et les mathématiques."
-              },
-              {
-                "id": "o4",
-                "text": "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Mon école à Tours » ? “J’aime l’école parce que les…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Mon école à Tours est grande et moderne."
-              },
-              {
-                "id": "o2",
-                "text": "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe."
-              },
-              {
-                "id": "o3",
-                "text": "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
-              },
-              {
-                "id": "o4",
-                "text": "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes."
-              }
-            ]
-          }
+      "questions": [
+        "Où Malala est-elle née ?",
+        "Pourquoi Malala parle-t-elle publiquement ?",
+        "Où continue-t-elle ses études après 2012 ?",
+        "Quel prix reçoit-elle en 2014 ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "Le directeur fait visiter le collège.",
+          "Le groupe va à la bibliothèque.",
+          "Les élèves regardent l'emploi du temps.",
+          "Le directeur pose une question sur la trousse."
         ]
       },
-      "grammarTest": null
+      "text": "Malala Yousafzai est née au Pakistan en 1997. Petite, elle aime aller à l’école et apprendre avec ses amis.\n\nDans sa région, des groupes empêchent certaines filles d’étudier. Malala parle publiquement du droit des filles à recevoir une éducation.\n\nAprès une attaque en 2012, elle continue son combat depuis le Royaume-Uni. En 2014, elle reçoit le prix Nobel de la paix.",
+      "illustration": {
+        "alt": "Malala Yousafzai devant une école"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Mon école à Tours » ? “Mon école à…”",
+        "prompt": "Où Malala est-elle née ?",
         "options": [
-          "Mon école à Tours est grande et moderne.",
-          "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe.",
-          "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux.",
-          "La professeure a un livre, des feuilles et des stylos."
-        ]
+          "Au Pakistan",
+          "En France",
+          "Au Canada",
+          "Au Brésil"
+        ],
+        "evidence": "Malala Yousafzai est née au Pakistan en 1997. Petite, elle aime aller à l’école et apprendre avec ses amis. Dans sa région, des groupes empêchent certaines filles d’étudier. Malala parle publiquement du droit des filles à recevoir une éducation. Après une attaque en 2012, elle continue son combat depuis le Royaume-Uni. En 2014, elle reçoit le prix Nobel de la paix."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Mon école à Tours » ? “La professeure a un…”",
+        "prompt": "Pourquoi Malala parle-t-elle publiquement ?",
         "options": [
-          "Mon école à Tours est grande et moderne.",
-          "La professeure a un livre, des feuilles et des stylos.",
-          "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe.",
-          "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
-        ]
+          "Pour défendre le droit des filles à l’école",
+          "Pour devenir joueuse de football",
+          "Pour vendre des livres",
+          "Pour voyager"
+        ],
+        "evidence": "Malala Yousafzai est née au Pakistan en 1997. Petite, elle aime aller à l’école et apprendre avec ses amis. Dans sa région, des groupes empêchent certaines filles d’étudier. Malala parle publiquement du droit des filles à recevoir une éducation. Après une attaque en 2012, elle continue son combat depuis le Royaume-Uni. En 2014, elle reçoit le prix Nobel de la paix."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Mon école à Tours » ? “Le matin nous…”",
+        "prompt": "Où continue-t-elle ses études après 2012 ?",
         "options": [
-          "Mon école à Tours est grande et moderne.",
-          "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe.",
-          "Le matin, nous étudions le français et les mathématiques.",
-          "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
-        ]
+          "Au Royaume-Uni",
+          "En Espagne",
+          "Au Japon",
+          "Aux États-Unis"
+        ],
+        "evidence": "Malala Yousafzai est née au Pakistan en 1997. Petite, elle aime aller à l’école et apprendre avec ses amis. Dans sa région, des groupes empêchent certaines filles d’étudier. Malala parle publiquement du droit des filles à recevoir une éducation. Après une attaque en 2012, elle continue son combat depuis le Royaume-Uni. En 2014, elle reçoit le prix Nobel de la paix."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Mon école à Tours » ? “J’aime l’école parce que les…”",
+        "prompt": "Quel prix reçoit-elle en 2014 ?",
         "options": [
-          "Mon école à Tours est grande et moderne.",
-          "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe.",
-          "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux.",
-          "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes."
-        ]
+          "Le prix Nobel de la paix",
+          "Le prix Nobel de littérature",
+          "La Coupe du monde",
+          "La Médaille des arts"
+        ],
+        "evidence": "Malala Yousafzai est née au Pakistan en 1997. Petite, elle aime aller à l’école et apprendre avec ses amis. Dans sa région, des groupes empêchent certaines filles d’étudier. Malala parle publiquement du droit des filles à recevoir une éducation. Après une attaque en 2012, elle continue son combat depuis le Royaume-Uni. En 2014, elle reçoit le prix Nobel de la paix."
       }
     ]
   },
@@ -21415,54 +21138,268 @@
     ]
   },
   {
-    "slug": "french-a1-a-l-ecole-speaking",
+    "slug": "french-a1-a-l-ecole-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "a-l-ecole",
-    "title": "Qu'est-ce qu'il y a dans ta trousse ?",
+    "title": "Mon école à Tours",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 42,
-    "estimatedMinutes": 8,
-    "description": "Décris à voix haute le contenu de ton sac ou de ta trousse.",
-    "intro": "Décris à voix haute le contenu de ton sac ou de ta trousse.",
-    "mission": "Décris à voix haute ce qu'il y a dans ton sac ou ta trousse, en utilisant « il y a ».",
+    "xpReward": 25,
+    "orderIndex": 41,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Léa et Camila qui parlent de ce qu'il y a dans leur sac de classe.",
+    "mission": "",
     "grammar": "",
     "phrases": [
+      "Qu'est-ce qu'il y a dans...",
       "Il y a...",
-      "Dans mon sac, il y a...",
-      "J'ai aussi..."
+      "Tu as... ?",
+      "Combien de... ?"
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Dans ma trousse, il y a un stylo et un crayon.",
-        "translation": "En mi estuche hay un bolígrafo y un lápiz."
+        "word": "école",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Et dans ton sac, qu'est-ce qu'il y a ?",
-        "translation": "¿Y en tu mochila, qué hay?"
+        "word": "Tours",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Il y a un cahier, un livre et une calculatrice.",
-        "translation": "Hay un cuaderno, un libro y una calculadora."
+        "word": "grande",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "moderne",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "bibliothèque",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "cantine",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Mon école à Tours est grande et moderne. Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe. Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux. La professeure a un livre, des feuilles et des stylos. Les élèves ont des cahiers et des sacs. Le matin, nous étudions le français et les mathématiques. À midi, nous allons à la cantine. L’après-midi, nous avons les sciences et le sport. J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Mon école à Tours",
+      "mainTranscript": "Mon école à Tours est grande et moderne. Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe. Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux. La professeure a un livre, des feuilles et des stylos. Les élèves ont des cahiers et des sacs. Le matin, nous étudions le français et les mathématiques. À midi, nous allons à la cantine. L’après-midi, nous avons les sciences et le sport. J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Mon école à Tours est grande et moderne."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "La professeure a un livre, des feuilles et des stylos."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Les élèves ont des cahiers et des sacs."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Le matin, nous étudions le français et les mathématiques."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "À midi, nous allons à la cantine."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "L’après-midi, nous avons les sciences et le sport."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "école",
+          "Tours",
+          "grande",
+          "moderne",
+          "bibliothèque",
+          "cantine"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-a-l-ecole-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Mon école à Tours est grande et moderne."
+              },
+              {
+                "id": "o2",
+                "text": "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes."
+              },
+              {
+                "id": "o3",
+                "text": "L’après-midi, nous avons les sciences et le sport."
+              },
+              {
+                "id": "o4",
+                "text": "À midi, nous allons à la cantine."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes."
+              },
+              {
+                "id": "o2",
+                "text": "L’après-midi, nous avons les sciences et le sport."
+              },
+              {
+                "id": "o3",
+                "text": "À midi, nous allons à la cantine."
+              },
+              {
+                "id": "o4",
+                "text": "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe."
+              },
+              {
+                "id": "o2",
+                "text": "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
+              },
+              {
+                "id": "o3",
+                "text": "Le matin, nous étudions le français et les mathématiques."
+              },
+              {
+                "id": "o4",
+                "text": "Mon école à Tours est grande et moderne."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
+              },
+              {
+                "id": "o2",
+                "text": "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes."
+              },
+              {
+                "id": "o3",
+                "text": "Mon école à Tours est grande et moderne."
+              },
+              {
+                "id": "o4",
+                "text": "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Décris à voix haute ce qu'il y a dans ton sac ou ta trousse."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Mon école à Tours est grande et moderne.",
+          "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes.",
+          "L’après-midi, nous avons les sciences et le sport.",
+          "À midi, nous allons à la cantine."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Compare le contenu de ton sac avec celui d'un(e) camarade."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes.",
+          "L’après-midi, nous avons les sciences et le sport.",
+          "À midi, nous allons à la cantine.",
+          "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe.",
+          "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux.",
+          "Le matin, nous étudions le français et les mathématiques.",
+          "Mon école à Tours est grande et moderne."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Dans ma classe, il y a un tableau blanc, un ordinateur et vingt bureaux.",
+          "J’aime l’école parce que les professeurs sont gentils et les activités sont intéressantes.",
+          "Mon école à Tours est grande et moderne.",
+          "Il y a une bibliothèque, une cantine, un gymnase et plusieurs salles de classe."
+        ]
       }
     ]
   },
@@ -21774,31 +21711,41 @@
     ]
   },
   {
-    "slug": "french-a1-a-l-ecole-writing",
+    "slug": "french-a1-a-l-ecole-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "a-l-ecole",
-    "title": "Décris ta salle de classe",
+    "title": "Qu'est-ce qu'il y a dans ta trousse ?",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 43,
-    "estimatedMinutes": 12,
-    "description": "Écris une courte description de ta salle de classe ou de ton emploi du temps.",
-    "intro": "Écris une courte description de ta salle de classe ou de ton emploi du temps.",
-    "mission": "Décris ta salle de classe ou ton emploi du temps en 30 à 40 mots, avec « il y a ».",
+    "xpReward": 20,
+    "orderIndex": 42,
+    "estimatedMinutes": 8,
+    "description": "Décris à voix haute le contenu de ton sac ou de ta trousse.",
+    "intro": "Décris à voix haute le contenu de ton sac ou de ta trousse.",
+    "mission": "Décris à voix haute ce qu'il y a dans ton sac ou ta trousse, en utilisant « il y a ».",
     "grammar": "",
     "phrases": [
       "Il y a...",
-      "Dans ma salle de classe...",
-      "Le lundi, il y a..."
+      "Dans mon sac, il y a...",
+      "J'ai aussi..."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Dans ma salle de classe, il y a vingt-cinq tables et un grand tableau. Le lundi, il y a français, mathématiques et sport.",
-        "translation": "En mi salón de clase hay veinticinco mesas y una gran pizarra. Los lunes hay francés, matemáticas y deporte."
+        "speaker": "Toi",
+        "line": "Dans ma trousse, il y a un stylo et un crayon.",
+        "translation": "En mi estuche hay un bolígrafo y un lápiz."
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Et dans ton sac, qu'est-ce qu'il y a ?",
+        "translation": "¿Y en tu mochila, qué hay?"
+      },
+      {
+        "speaker": "Toi",
+        "line": "Il y a un cahier, un livre et une calculatrice.",
+        "translation": "Hay un cuaderno, un libro y una calculadora."
       }
     ],
     "reading": null,
@@ -21806,8 +21753,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Décris ta salle de classe ou ton emploi du temps (30 à 40 mots) avec « il y a »."
+        "type": "speaking",
+        "prompt": "Décris à voix haute ce qu'il y a dans ton sac ou ta trousse."
+      },
+      {
+        "type": "practice",
+        "prompt": "Compare le contenu de ton sac avec celui d'un(e) camarade."
       }
     ]
   },
@@ -22064,283 +22015,40 @@
     ]
   },
   {
-    "slug": "french-a1-a-l-ecole-grammar",
+    "slug": "french-a1-a-l-ecole-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "a-l-ecole",
-    "title": "Les articles et il y a",
+    "title": "Décris ta salle de classe",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 44,
-    "estimatedMinutes": 8,
-    "description": "Les articles indéfinis, définis et l'expression il y a.",
-    "intro": "Les articles indéfinis, définis et l'expression il y a.",
-    "mission": "",
-    "grammar": "Les articles indéfinis un (masculin), une (féminin), des (pluriel) présentent une chose non précisée : un cahier, une trousse, des livres. Les articles définis le (masculin), la (féminin), l' (devant une voyelle), les (pluriel) désignent une chose précise : le tableau, la cantine, l'école, les élèves. L'expression il y a sert à dire ce qui existe : « Il y a un tableau dans la salle. » « Il y a trente élèves. » À la forme négative, on dit il n'y a pas de : « Il n'y a pas de cours le mercredi après-midi. »",
+    "xpReward": 25,
+    "orderIndex": 43,
+    "estimatedMinutes": 12,
+    "description": "Écris une courte description de ta salle de classe ou de ton emploi du temps.",
+    "intro": "Écris une courte description de ta salle de classe ou de ton emploi du temps.",
+    "mission": "Décris ta salle de classe ou ton emploi du temps en 30 à 40 mots, avec « il y a ».",
+    "grammar": "",
     "phrases": [
       "Il y a...",
-      "Il n'y a pas de...",
-      "Un/une/des...",
-      "Le/la/l'/les..."
+      "Dans ma salle de classe...",
+      "Le lundi, il y a..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Dans ma salle de classe, il y a vingt-cinq tables et un grand tableau. Le lundi, il y a français, mathématiques et sport.",
+        "translation": "En mi salón de clase hay veinticinco mesas y una gran pizarra. Los lunes hay francés, matemáticas y deporte."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-a-l-ecole-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-a-l-ecole-grammar-q1",
-            "type": "mcq",
-            "prompt": "Il y a ___ tableau dans la salle.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "un"
-              },
-              {
-                "id": "b",
-                "text": "une"
-              },
-              {
-                "id": "c",
-                "text": "des"
-              },
-              {
-                "id": "d",
-                "text": "le"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-l-ecole-grammar-q2",
-            "type": "mcq",
-            "prompt": "___ bibliothèque du collège est grande.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "Le"
-              },
-              {
-                "id": "b",
-                "text": "La"
-              },
-              {
-                "id": "c",
-                "text": "Les"
-              },
-              {
-                "id": "d",
-                "text": "Un"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-l-ecole-grammar-q3",
-            "type": "mcq",
-            "prompt": "Dans mon sac, il y a ___ livres.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "un"
-              },
-              {
-                "id": "b",
-                "text": "une"
-              },
-              {
-                "id": "c",
-                "text": "des"
-              },
-              {
-                "id": "d",
-                "text": "le"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-l-ecole-grammar-q4",
-            "type": "mcq",
-            "prompt": "Le mercredi après-midi, il ___ pas de cours.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "a"
-              },
-              {
-                "id": "b",
-                "text": "y a"
-              },
-              {
-                "id": "d",
-                "text": "est"
-              },
-              {
-                "id": "c",
-                "text": "n'y a"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-l-ecole-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Il y a une tableau dans la salle. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Il y a un tableau dans la salle."
-              },
-              {
-                "id": "b",
-                "text": "Il y a une tableau dans la salle."
-              },
-              {
-                "id": "c",
-                "text": "Il y a des tableau dans la salle."
-              },
-              {
-                "id": "d",
-                "text": "Il y a le tableau dans la salle."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-l-ecole-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Le bibliothèque du collège est grande. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Le bibliothèque du collège est grande."
-              },
-              {
-                "id": "b",
-                "text": "La bibliothèque du collège est grande."
-              },
-              {
-                "id": "c",
-                "text": "Les bibliothèque du collège est grande."
-              },
-              {
-                "id": "d",
-                "text": "Un bibliothèque du collège est grande."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-l-ecole-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Dans mon sac, il y a un livres. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Dans mon sac, il y a un livres."
-              },
-              {
-                "id": "b",
-                "text": "Dans mon sac, il y a une livres."
-              },
-              {
-                "id": "c",
-                "text": "Dans mon sac, il y a des livres."
-              },
-              {
-                "id": "d",
-                "text": "Dans mon sac, il y a le livres."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-l-ecole-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Le mercredi après-midi, il a pas de cours. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Le mercredi après-midi, il a pas de cours."
-              },
-              {
-                "id": "b",
-                "text": "Le mercredi après-midi, il y a pas de cours."
-              },
-              {
-                "id": "d",
-                "text": "Le mercredi après-midi, il est pas de cours."
-              },
-              {
-                "id": "c",
-                "text": "Le mercredi après-midi, il n'y a pas de cours."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Les articles et il y a",
-        "definition": "Les articles indéfinis un (masculin), une (féminin), des (pluriel) présentent une chose non précisée : un cahier, une trousse, des livres. Les articles définis le (masculin), la (féminin), l' (devant une voyelle), les (pluriel) désignent une chose précise : le tableau, la cantine, l'école, les élèves. L'expression il y a sert à dire ce qui existe : « Il y a un tableau dans la salle. » « Il y a trente élèves. » À la forme négative, on dit il n'y a pas de : « Il n'y a pas de cours le mercredi après-midi. »",
-        "structure": "Forme à observer : Les articles et il y a. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Les articles indéfinis, définis et l'expression il y a.",
-        "examples": [
-          "Il y a un tableau dans la salle.",
-          "La bibliothèque du collège est grande.",
-          "Dans mon sac, il y a des livres.",
-          "Le mercredi après-midi, il n'y a pas de cours."
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "Il y a ___ tableau dans la salle.",
-        "options": [
-          "un",
-          "une",
-          "des",
-          "le"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ bibliothèque du collège est grande.",
-        "options": [
-          "Le",
-          "La",
-          "Les",
-          "Un"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Dans mon sac, il y a ___ livres.",
-        "options": [
-          "un",
-          "une",
-          "des",
-          "le"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Le mercredi après-midi, il ___ pas de cours.",
-        "options": [
-          "a",
-          "y a",
-          "n'y a",
-          "est"
-        ]
+        "type": "writing",
+        "prompt": "Décris ta salle de classe ou ton emploi du temps (30 à 40 mots) avec « il y a »."
       }
     ]
   },
@@ -23944,131 +23652,270 @@
     ]
   },
   {
-    "slug": "french-a1-a-l-ecole-vocabulary",
+    "slug": "french-a1-a-l-ecole-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "a-l-ecole",
-    "title": "L'école et la salle de classe",
+    "title": "Les articles et il y a",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 45,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire de l'école et des fournitures scolaires.",
-    "intro": "Vocabulaire de l'école et des fournitures scolaires.",
+    "orderIndex": 44,
+    "estimatedMinutes": 8,
+    "description": "Les articles indéfinis, définis et l'expression il y a.",
+    "intro": "Les articles indéfinis, définis et l'expression il y a.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "le cahier",
-        "translation": "el cuaderno",
-        "example": "J'ai un cahier de français."
-      },
-      {
-        "word": "le stylo",
-        "translation": "el bolígrafo",
-        "example": "Karim a un stylo bleu."
-      },
-      {
-        "word": "le crayon",
-        "translation": "el lápiz",
-        "example": "J'écris avec un crayon."
-      },
-      {
-        "word": "la trousse",
-        "translation": "el estuche",
-        "example": "Ma trousse est verte."
-      },
-      {
-        "word": "la gomme",
-        "translation": "la goma de borrar",
-        "example": "Léa a une gomme rose."
-      },
-      {
-        "word": "la règle",
-        "translation": "la regla",
-        "example": "J'utilise une règle pour dessiner."
-      },
-      {
-        "word": "le tableau",
-        "translation": "la pizarra",
-        "example": "Le tableau est grand."
-      },
-      {
-        "word": "la table / la chaise",
-        "translation": "la mesa / la silla",
-        "example": "Il y a trente tables et chaises."
-      },
-      {
-        "word": "le sac",
-        "translation": "la mochila",
-        "example": "Mon sac est lourd."
-      },
-      {
-        "word": "le livre",
-        "translation": "el libro",
-        "example": "J'ai un livre de français."
-      },
-      {
-        "word": "la calculatrice",
-        "translation": "la calculadora",
-        "example": "J'utilise ma calculatrice en mathématiques."
-      },
-      {
-        "word": "la bibliothèque",
-        "translation": "la biblioteca",
-        "example": "La bibliothèque a beaucoup de livres."
-      },
-      {
-        "word": "la cour",
-        "translation": "el patio",
-        "example": "La cour du collège est grande."
-      },
-      {
-        "word": "la cantine",
-        "translation": "el comedor escolar",
-        "example": "Nous mangeons à la cantine."
-      },
-      {
-        "word": "l'emploi du temps",
-        "translation": "el horario",
-        "example": "L'emploi du temps est affiché dans la classe."
-      }
+    "grammar": "Les articles indéfinis un (masculin), une (féminin), des (pluriel) présentent une chose non précisée : un cahier, une trousse, des livres. Les articles définis le (masculin), la (féminin), l' (devant une voyelle), les (pluriel) désignent une chose précise : le tableau, la cantine, l'école, les élèves. L'expression il y a sert à dire ce qui existe : « Il y a un tableau dans la salle. » « Il y a trente élèves. » À la forme négative, on dit il n'y a pas de : « Il n'y a pas de cours le mercredi après-midi. »",
+    "phrases": [
+      "Il y a...",
+      "Il n'y a pas de...",
+      "Un/une/des...",
+      "Le/la/l'/les..."
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-a-l-ecole-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-a-l-ecole-grammar-q1",
+            "type": "mcq",
+            "prompt": "Il y a ___ tableau dans la salle.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "une"
+              },
+              {
+                "id": "b",
+                "text": "des"
+              },
+              {
+                "id": "c",
+                "text": "un"
+              },
+              {
+                "id": "d",
+                "text": "le"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-l-ecole-grammar-q2",
+            "type": "mcq",
+            "prompt": "___ bibliothèque du collège est grande.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le"
+              },
+              {
+                "id": "b",
+                "text": "La"
+              },
+              {
+                "id": "c",
+                "text": "Les"
+              },
+              {
+                "id": "d",
+                "text": "Un"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-l-ecole-grammar-q3",
+            "type": "mcq",
+            "prompt": "Dans mon sac, il y a ___ livres.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "un"
+              },
+              {
+                "id": "b",
+                "text": "des"
+              },
+              {
+                "id": "c",
+                "text": "une"
+              },
+              {
+                "id": "d",
+                "text": "le"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-l-ecole-grammar-q4",
+            "type": "mcq",
+            "prompt": "Le mercredi après-midi, il ___ pas de cours.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "a"
+              },
+              {
+                "id": "b",
+                "text": "y a"
+              },
+              {
+                "id": "c",
+                "text": "est"
+              },
+              {
+                "id": "d",
+                "text": "n'y a"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-l-ecole-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Il y a un tableau dans la salle. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Il y a un tableau dans la salle."
+              },
+              {
+                "id": "b",
+                "text": "Il y a une tableau dans la salle."
+              },
+              {
+                "id": "c",
+                "text": "Il y a des tableau dans la salle."
+              },
+              {
+                "id": "d",
+                "text": "Il y a le tableau dans la salle."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-l-ecole-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « La bibliothèque du collège est grande. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le bibliothèque du collège est grande."
+              },
+              {
+                "id": "b",
+                "text": "La bibliothèque du collège est grande."
+              },
+              {
+                "id": "c",
+                "text": "Les bibliothèque du collège est grande."
+              },
+              {
+                "id": "d",
+                "text": "Un bibliothèque du collège est grande."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-l-ecole-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Dans mon sac, il y a des livres. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Dans mon sac, il y a un livres."
+              },
+              {
+                "id": "b",
+                "text": "Dans mon sac, il y a une livres."
+              },
+              {
+                "id": "c",
+                "text": "Dans mon sac, il y a des livres."
+              },
+              {
+                "id": "d",
+                "text": "Dans mon sac, il y a le livres."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-l-ecole-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Le mercredi après-midi, il n'y a pas de cours. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le mercredi après-midi, il a pas de cours."
+              },
+              {
+                "id": "b",
+                "text": "Le mercredi après-midi, il y a pas de cours."
+              },
+              {
+                "id": "c",
+                "text": "Le mercredi après-midi, il n'y a pas de cours."
+              },
+              {
+                "id": "d",
+                "text": "Le mercredi après-midi, il est pas de cours."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « le cahier » ?",
+        "prompt": "Il y a ___ tableau dans la salle.",
         "options": [
-          "El cuaderno",
-          "El lápiz",
-          "La mesa",
-          "El libro"
+          "un",
+          "une",
+          "des",
+          "le"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « la cantine » ?",
+        "prompt": "___ bibliothèque du collège est grande.",
         "options": [
-          "La biblioteca",
-          "El comedor escolar",
-          "El patio",
-          "El horario"
+          "Le",
+          "La",
+          "Les",
+          "Un"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « l'emploi du temps » ?",
+        "prompt": "Dans mon sac, il y a ___ livres.",
         "options": [
-          "El horario",
-          "El estuche",
-          "La regla",
-          "La goma"
+          "un",
+          "une",
+          "des",
+          "le"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Le mercredi après-midi, il ___ pas de cours.",
+        "options": [
+          "a",
+          "y a",
+          "n'y a",
+          "est"
         ]
       }
     ]
@@ -25475,91 +25322,131 @@
     ]
   },
   {
-    "slug": "french-a1-a-l-ecole-dialogue",
+    "slug": "french-a1-a-l-ecole-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "a-l-ecole",
-    "title": "Dans la classe",
+    "title": "L'école et la salle de classe",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 46,
-    "estimatedMinutes": 10,
-    "description": "Madame Dubois pose des questions à la classe pour pratiquer le vocabulaire scolaire.",
-    "intro": "Madame Dubois pose des questions simples à la classe pour pratiquer le vocabulaire scolaire.",
+    "orderIndex": 45,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire de l'école et des fournitures scolaires.",
+    "intro": "Vocabulaire de l'école et des fournitures scolaires.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Qui a... ?",
-      "J'ai...",
-      "Qu'est-ce qu'il y a sur... ?",
-      "Voici ma/mon..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
+    "phrases": [],
+    "vocabulary": [
       {
-        "speaker": "Madame Dubois",
-        "line": "Qui a un stylo bleu ?",
-        "translation": "¿Quién tiene un bolígrafo azul?"
+        "word": "le cahier",
+        "translation": "el cuaderno",
+        "example": "J'ai un cahier de français."
       },
       {
-        "speaker": "Karim",
-        "line": "Moi, madame ! J'ai un stylo bleu.",
-        "translation": "¡Yo, señora! Tengo un bolígrafo azul."
+        "word": "le stylo",
+        "translation": "el bolígrafo",
+        "example": "Karim a un stylo bleu."
       },
       {
-        "speaker": "Madame Dubois",
-        "line": "Merci, Karim. Camila, qu'est-ce qu'il y a sur ton bureau ?",
-        "translation": "Gracias, Karim. Camila, ¿qué hay en tu escritorio?"
+        "word": "le crayon",
+        "translation": "el lápiz",
+        "example": "J'écris avec un crayon."
       },
       {
-        "speaker": "Camila",
-        "line": "Il y a un cahier, un livre et une trousse.",
-        "translation": "Hay un cuaderno, un libro y un estuche."
+        "word": "la trousse",
+        "translation": "el estuche",
+        "example": "Ma trousse est verte."
       },
       {
-        "speaker": "Madame Dubois",
-        "line": "Très bien ! Léa, tu as une gomme ?",
-        "translation": "¡Muy bien! Léa, ¿tienes una goma de borrar?"
+        "word": "la gomme",
+        "translation": "la goma de borrar",
+        "example": "Léa a une gomme rose."
       },
       {
-        "speaker": "Léa",
-        "line": "Oui, madame, voici ma gomme.",
-        "translation": "Sí, señora, aquí está mi goma."
+        "word": "la règle",
+        "translation": "la regla",
+        "example": "J'utilise une règle pour dessiner."
+      },
+      {
+        "word": "le tableau",
+        "translation": "la pizarra",
+        "example": "Le tableau est grand."
+      },
+      {
+        "word": "la table / la chaise",
+        "translation": "la mesa / la silla",
+        "example": "Il y a trente tables et chaises."
+      },
+      {
+        "word": "le sac",
+        "translation": "la mochila",
+        "example": "Mon sac est lourd."
+      },
+      {
+        "word": "le livre",
+        "translation": "el libro",
+        "example": "J'ai un livre de français."
+      },
+      {
+        "word": "la calculatrice",
+        "translation": "la calculadora",
+        "example": "J'utilise ma calculatrice en mathématiques."
+      },
+      {
+        "word": "la bibliothèque",
+        "translation": "la biblioteca",
+        "example": "La bibliothèque a beaucoup de livres."
+      },
+      {
+        "word": "la cour",
+        "translation": "el patio",
+        "example": "La cour du collège est grande."
+      },
+      {
+        "word": "la cantine",
+        "translation": "el comedor escolar",
+        "example": "Nous mangeons à la cantine."
+      },
+      {
+        "word": "l'emploi du temps",
+        "translation": "el horario",
+        "example": "L'emploi du temps est affiché dans la classe."
       }
     ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Qui a un stylo bleu ?",
+        "prompt": "Que signifie « le cahier » ?",
         "options": [
-          "Léa",
-          "Karim",
-          "Camila",
-          "Madame Dubois"
+          "El cuaderno",
+          "El lápiz",
+          "La mesa",
+          "El libro"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Qu'est-ce qu'il y a sur le bureau de Camila ?",
+        "prompt": "Que signifie « la cantine » ?",
         "options": [
-          "Un ballon",
-          "Un cahier, un livre et une trousse",
-          "Une calculatrice seulement",
-          "Rien"
+          "La biblioteca",
+          "El comedor escolar",
+          "El patio",
+          "El horario"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Qu'est-ce que Léa montre à la professeure ?",
+        "prompt": "Que signifie « l'emploi du temps » ?",
         "options": [
-          "Un stylo",
-          "Une gomme",
-          "Un livre",
-          "Une règle"
+          "El horario",
+          "El estuche",
+          "La regla",
+          "La goma"
         ]
       }
     ]
@@ -25805,88 +25692,91 @@
     ]
   },
   {
-    "slug": "french-a1-ma-journee-reading",
+    "slug": "french-a1-a-l-ecole-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "ma-journee",
-    "title": "La journée de Teddy Riner",
+    "skill": "dialogue",
+    "unitId": "a-l-ecole",
+    "title": "Dans la classe",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 50,
+    "xpReward": 20,
+    "orderIndex": 46,
     "estimatedMinutes": 10,
-    "description": "La routine quotidienne du judoka français Teddy Riner, en trois parties.",
-    "intro": "La routine quotidienne du judoka français Teddy Riner, en trois parties.",
+    "description": "Madame Dubois pose des questions à la classe pour pratiquer le vocabulaire scolaire.",
+    "intro": "Madame Dubois pose des questions simples à la classe pour pratiquer le vocabulaire scolaire.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
+    "phrases": [
+      "Qui a... ?",
+      "J'ai...",
+      "Qu'est-ce qu'il y a sur... ?",
+      "Voici ma/mon..."
+    ],
     "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "La journée de Teddy Riner",
-      "parts": [
-        "La journée de Teddy Riner, champion olympique de judo, commence tôt. Il se réveille à six heures et demie. Il se lève tout de suite, parce qu'il aime avoir du temps le matin pour s'étirer. Il se lave et il s'habille rapidement. Ensuite, il descend dans la cuisine pour prendre le petit-déjeuner avec sa famille. Il mange souvent des œufs, du pain et des fruits. À sept heures et demie, il part pour le club de judo, en voiture, parce que l'entraînement n'est pas loin de la maison.",
-        "Les entraînements commencent à huit heures et finissent à seize heures trente. Entre les séances, il y a une pause de vingt minutes. À midi, il mange avec son équipe, dans un centre sportif. Ils parlent souvent de leurs compétitions préférées. Après l'entraînement, il rentre à la maison. Il fait des exercices pendant une heure, puis il se repose un peu. Le soir, il dîne en famille, et parfois, il aide à préparer le repas.",
-        "Avant de dormir, Teddy Riner écrit souvent quelques notes sur son entraînement, pour suivre ses progrès. Il se couche généralement à vingt-deux heures, parce qu'il se lève tôt le lendemain. Sa routine d'athlète de haut niveau est exigeante, mais il l'aime beaucoup. Chaque jour, il progresse un peu plus, et chaque jour, il se rapproche un peu plus de ses objectifs."
-      ],
-      "questions": [
-        "À quelle heure Teddy Riner se réveille-t-il ?",
-        "Quel sport pratique Teddy Riner ?",
-        "Avec qui Teddy Riner mange-t-il à midi ?",
-        "Que fait Teddy Riner avant de dormir ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "Teddy Riner se réveille et se lève.",
-          "Il prend le petit-déjeuner avec sa famille.",
-          "Il mange avec son équipe au centre sportif.",
-          "Il écrit des notes avant de dormir."
-        ]
+    "dialogue": [
+      {
+        "speaker": "Madame Dubois",
+        "line": "Qui a un stylo bleu ?",
+        "translation": "¿Quién tiene un bolígrafo azul?"
       },
-      "text": "La journée de Teddy Riner, champion olympique de judo, commence tôt. Il se réveille à six heures et demie. Il se lève tout de suite, parce qu'il aime avoir du temps le matin pour s'étirer. Il se lave et il s'habille rapidement. Ensuite, il descend dans la cuisine pour prendre le petit-déjeuner avec sa famille. Il mange souvent des œufs, du pain et des fruits. À sept heures et demie, il part pour le club de judo, en voiture, parce que l'entraînement n'est pas loin de la maison.\n\nLes entraînements commencent à huit heures et finissent à seize heures trente. Entre les séances, il y a une pause de vingt minutes. À midi, il mange avec son équipe, dans un centre sportif. Ils parlent souvent de leurs compétitions préférées. Après l'entraînement, il rentre à la maison. Il fait des exercices pendant une heure, puis il se repose un peu. Le soir, il dîne en famille, et parfois, il aide à préparer le repas.\n\nAvant de dormir, Teddy Riner écrit souvent quelques notes sur son entraînement, pour suivre ses progrès. Il se couche généralement à vingt-deux heures, parce qu'il se lève tôt le lendemain. Sa routine d'athlète de haut niveau est exigeante, mais il l'aime beaucoup. Chaque jour, il progresse un peu plus, et chaque jour, il se rapproche un peu plus de ses objectifs."
-    },
+      {
+        "speaker": "Karim",
+        "line": "Moi, madame ! J'ai un stylo bleu.",
+        "translation": "¡Yo, señora! Tengo un bolígrafo azul."
+      },
+      {
+        "speaker": "Madame Dubois",
+        "line": "Merci, Karim. Camila, qu'est-ce qu'il y a sur ton bureau ?",
+        "translation": "Gracias, Karim. Camila, ¿qué hay en tu escritorio?"
+      },
+      {
+        "speaker": "Camila",
+        "line": "Il y a un cahier, un livre et une trousse.",
+        "translation": "Hay un cuaderno, un libro y un estuche."
+      },
+      {
+        "speaker": "Madame Dubois",
+        "line": "Très bien ! Léa, tu as une gomme ?",
+        "translation": "¡Muy bien! Léa, ¿tienes una goma de borrar?"
+      },
+      {
+        "speaker": "Léa",
+        "line": "Oui, madame, voici ma gomme.",
+        "translation": "Sí, señora, aquí está mi goma."
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "À quelle heure Teddy Riner se réveille-t-il ?",
+        "prompt": "Qui a un stylo bleu ?",
         "options": [
-          "Six heures et demie",
-          "Sept heures",
-          "Huit heures",
-          "Neuf heures"
+          "Léa",
+          "Karim",
+          "Camila",
+          "Madame Dubois"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Quel sport pratique Teddy Riner ?",
+        "prompt": "Qu'est-ce qu'il y a sur le bureau de Camila ?",
         "options": [
-          "Le football",
-          "Le judo",
-          "La natation",
-          "Le tennis"
+          "Un ballon",
+          "Un cahier, un livre et une trousse",
+          "Une calculatrice seulement",
+          "Rien"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Avec qui Teddy Riner mange-t-il à midi ?",
+        "prompt": "Qu'est-ce que Léa montre à la professeure ?",
         "options": [
-          "Seul",
-          "Avec son équipe",
-          "Avec sa professeure",
-          "Avec des touristes"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Que fait Teddy Riner avant de dormir ?",
-        "options": [
-          "Il regarde la télévision",
-          "Il écrit des notes sur son entraînement",
-          "Il téléphone à sa mère",
-          "Il fait du sport"
+          "Un stylo",
+          "Une gomme",
+          "Un livre",
+          "Une règle"
         ]
       }
     ]
@@ -26382,263 +26272,96 @@
     ]
   },
   {
-    "slug": "french-a1-ma-journee-listening",
+    "slug": "french-a1-ma-journee-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "ma-journee",
-    "title": "Ma journée à Tours",
+    "title": "Une journée d’entraînement de Teddy Riner",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 51,
+    "orderIndex": 50,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Léa qui pose des questions à Camila sur sa routine quotidienne.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Je me réveille à...",
-      "Je me lève.",
-      "Je m'habille.",
-      "Je pars pour..."
-    ],
-    "vocabulary": [
-      {
-        "word": "Chaque",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "matin",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "réveille",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "heures",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "trente",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "m’habille",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Chaque matin, je me réveille à six heures trente. Je me lève, je me lave et je m’habille rapidement. Ensuite, je prépare mon sac et je mange avec la famille Lambert. À sept heures quarante-cinq, je quitte la maison et je prends le bus. Les cours commencent à huit heures trente. À midi, je déjeune avec Léa et Karim. Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français. Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Ma journée à Tours",
-      "mainTranscript": "Chaque matin, je me réveille à six heures trente. Je me lève, je me lave et je m’habille rapidement. Ensuite, je prépare mon sac et je mange avec la famille Lambert. À sept heures quarante-cinq, je quitte la maison et je prends le bus. Les cours commencent à huit heures trente. À midi, je déjeune avec Léa et Karim. Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français. Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Chaque matin, je me réveille à six heures trente."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Je me lève, je me lave et je m’habille rapidement."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "À sept heures quarante-cinq, je quitte la maison et je prends le bus."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Les cours commencent à huit heures trente."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "À midi, je déjeune avec Léa et Karim."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente."
-        }
+    "reading": {
+      "title": "Une journée d’entraînement de Teddy Riner",
+      "parts": [
+        "Teddy Riner est né en Guadeloupe en 1989. Il commence le judo quand il est enfant et poursuit ses études en France.",
+        "Chaque semaine, il s’entraine avec discipline. Il travaille les mouvements, la force et la concentration.",
+        "Il devient l’un des plus grands judokas de l’histoire. Il remporte plusieurs titres mondiaux et médailles olympiques."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "Chaque",
-          "matin",
-          "réveille",
-          "heures",
-          "trente",
-          "m’habille"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-ma-journee-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma journée à Tours » ? “Chaque matin je…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Chaque matin, je me réveille à six heures trente."
-              },
-              {
-                "id": "o2",
-                "text": "Je me lève, je me lave et je m’habille rapidement."
-              },
-              {
-                "id": "o3",
-                "text": "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
-              },
-              {
-                "id": "o4",
-                "text": "À sept heures quarante-cinq, je quitte la maison et je prends le bus."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma journée à Tours » ? “Ensuite je prépare mon…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Chaque matin, je me réveille à six heures trente."
-              },
-              {
-                "id": "o2",
-                "text": "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
-              },
-              {
-                "id": "o3",
-                "text": "Je me lève, je me lave et je m’habille rapidement."
-              },
-              {
-                "id": "o4",
-                "text": "À sept heures quarante-cinq, je quitte la maison et je prends le bus."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma journée à Tours » ? “À midi je…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Chaque matin, je me réveille à six heures trente."
-              },
-              {
-                "id": "o2",
-                "text": "Je me lève, je me lave et je m’habille rapidement."
-              },
-              {
-                "id": "o3",
-                "text": "À midi, je déjeune avec Léa et Karim."
-              },
-              {
-                "id": "o4",
-                "text": "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma journée à Tours » ? “Le soir je me repose je…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Chaque matin, je me réveille à six heures trente."
-              },
-              {
-                "id": "o2",
-                "text": "Je me lève, je me lave et je m’habille rapidement."
-              },
-              {
-                "id": "o3",
-                "text": "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
-              },
-              {
-                "id": "o4",
-                "text": "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente."
-              }
-            ]
-          }
+      "questions": [
+        "Où Teddy Riner est-il né ?",
+        "Quel sport pratique-t-il ?",
+        "Que fait-il chaque semaine ?",
+        "Qu’est-ce qu’il remporte ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "Teddy Riner se réveille et se lève.",
+          "Il prend le petit-déjeuner avec sa famille.",
+          "Il mange avec son équipe au centre sportif.",
+          "Il écrit des notes avant de dormir."
         ]
       },
-      "grammarTest": null
+      "text": "Teddy Riner est né en Guadeloupe en 1989. Il commence le judo quand il est enfant et poursuit ses études en France.\n\nChaque semaine, il s’entraine avec discipline. Il travaille les mouvements, la force et la concentration.\n\nIl devient l’un des plus grands judokas de l’histoire. Il remporte plusieurs titres mondiaux et médailles olympiques.",
+      "illustration": {
+        "alt": "Teddy Riner pratique le judo"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma journée à Tours » ? “Chaque matin je…”",
+        "prompt": "Où Teddy Riner est-il né ?",
         "options": [
-          "Chaque matin, je me réveille à six heures trente.",
-          "Je me lève, je me lave et je m’habille rapidement.",
-          "Ensuite, je prépare mon sac et je mange avec la famille Lambert.",
-          "À sept heures quarante-cinq, je quitte la maison et je prends le bus."
-        ]
+          "En Guadeloupe",
+          "En France métropolitaine",
+          "Au Japon",
+          "Au Canada"
+        ],
+        "evidence": "Teddy Riner est né en Guadeloupe en 1989. Il commence le judo quand il est enfant et poursuit ses études en France. Chaque semaine, il s’entraine avec discipline. Il travaille les mouvements, la force et la concentration. Il devient l’un des plus grands judokas de l’histoire. Il remporte plusieurs titres mondiaux et médailles olympiques."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma journée à Tours » ? “Ensuite je prépare mon…”",
+        "prompt": "Quel sport pratique-t-il ?",
         "options": [
-          "Chaque matin, je me réveille à six heures trente.",
-          "Ensuite, je prépare mon sac et je mange avec la famille Lambert.",
-          "Je me lève, je me lave et je m’habille rapidement.",
-          "À sept heures quarante-cinq, je quitte la maison et je prends le bus."
-        ]
+          "Le judo",
+          "Le tennis",
+          "Le football",
+          "La natation"
+        ],
+        "evidence": "Teddy Riner est né en Guadeloupe en 1989. Il commence le judo quand il est enfant et poursuit ses études en France. Chaque semaine, il s’entraine avec discipline. Il travaille les mouvements, la force et la concentration. Il devient l’un des plus grands judokas de l’histoire. Il remporte plusieurs titres mondiaux et médailles olympiques."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma journée à Tours » ? “À midi je…”",
+        "prompt": "Que fait-il chaque semaine ?",
         "options": [
-          "Chaque matin, je me réveille à six heures trente.",
-          "Je me lève, je me lave et je m’habille rapidement.",
-          "À midi, je déjeune avec Léa et Karim.",
-          "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
-        ]
+          "Il s’entraine avec discipline",
+          "Il joue au cinéma",
+          "Il prépare des repas",
+          "Il voyage tous les jours"
+        ],
+        "evidence": "Teddy Riner est né en Guadeloupe en 1989. Il commence le judo quand il est enfant et poursuit ses études en France. Chaque semaine, il s’entraine avec discipline. Il travaille les mouvements, la force et la concentration. Il devient l’un des plus grands judokas de l’histoire. Il remporte plusieurs titres mondiaux et médailles olympiques."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma journée à Tours » ? “Le soir je me repose je…”",
+        "prompt": "Qu’est-ce qu’il remporte ?",
         "options": [
-          "Chaque matin, je me réveille à six heures trente.",
-          "Je me lève, je me lave et je m’habille rapidement.",
-          "Ensuite, je prépare mon sac et je mange avec la famille Lambert.",
-          "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente."
-        ]
+          "Des titres mondiaux et olympiques",
+          "Des prix de musique",
+          "Des trophées de danse",
+          "Des prix littéraires"
+        ],
+        "evidence": "Teddy Riner est né en Guadeloupe en 1989. Il commence le judo quand il est enfant et poursuit ses études en France. Chaque semaine, il s’entraine avec discipline. Il travaille les mouvements, la force et la concentration. Il devient l’un des plus grands judokas de l’histoire. Il remporte plusieurs titres mondiaux et médailles olympiques."
       }
     ]
   },
@@ -27860,55 +27583,263 @@
     ]
   },
   {
-    "slug": "french-a1-ma-journee-speaking",
+    "slug": "french-a1-ma-journee-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "ma-journee",
-    "title": "Raconte ta journée",
+    "title": "Ma journée à Tours",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 52,
-    "estimatedMinutes": 8,
-    "description": "Décris ta routine quotidienne à voix haute.",
-    "intro": "Décris ta routine quotidienne à voix haute.",
-    "mission": "Décris ta routine quotidienne à voix haute, du réveil au coucher.",
+    "xpReward": 25,
+    "orderIndex": 51,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Léa qui pose des questions à Camila sur sa routine quotidienne.",
+    "mission": "",
     "grammar": "",
     "phrases": [
       "Je me réveille à...",
       "Je me lève.",
-      "Je vais à...",
-      "Je me couche à..."
+      "Je m'habille.",
+      "Je pars pour..."
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Je me réveille à... Je me lève tout de suite.",
-        "translation": "Me despierto a las... Me levanto enseguida."
+        "word": "Chaque",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Et à quelle heure tu te couches ?",
-        "translation": "¿Y a qué hora te acuestas?"
+        "word": "matin",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Je me couche à... heures.",
-        "translation": "Me acuesto a las... horas."
+        "word": "réveille",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "heures",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "trente",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "m’habille",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Chaque matin, je me réveille à six heures trente. Je me lève, je me lave et je m’habille rapidement. Ensuite, je prépare mon sac et je mange avec la famille Lambert. À sept heures quarante-cinq, je quitte la maison et je prends le bus. Les cours commencent à huit heures trente. À midi, je déjeune avec Léa et Karim. Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français. Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Ma journée à Tours",
+      "mainTranscript": "Chaque matin, je me réveille à six heures trente. Je me lève, je me lave et je m’habille rapidement. Ensuite, je prépare mon sac et je mange avec la famille Lambert. À sept heures quarante-cinq, je quitte la maison et je prends le bus. Les cours commencent à huit heures trente. À midi, je déjeune avec Léa et Karim. Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français. Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Chaque matin, je me réveille à six heures trente."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Je me lève, je me lave et je m’habille rapidement."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "À sept heures quarante-cinq, je quitte la maison et je prends le bus."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Les cours commencent à huit heures trente."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "À midi, je déjeune avec Léa et Karim."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "Chaque",
+          "matin",
+          "réveille",
+          "heures",
+          "trente",
+          "m’habille"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-ma-journee-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Chaque matin, je me réveille à six heures trente."
+              },
+              {
+                "id": "o2",
+                "text": "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente."
+              },
+              {
+                "id": "o3",
+                "text": "Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français."
+              },
+              {
+                "id": "o4",
+                "text": "À midi, je déjeune avec Léa et Karim."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente."
+              },
+              {
+                "id": "o2",
+                "text": "Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français."
+              },
+              {
+                "id": "o3",
+                "text": "À midi, je déjeune avec Léa et Karim."
+              },
+              {
+                "id": "o4",
+                "text": "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Je me lève, je me lave et je m’habille rapidement."
+              },
+              {
+                "id": "o2",
+                "text": "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente."
+              },
+              {
+                "id": "o3",
+                "text": "Les cours commencent à huit heures trente."
+              },
+              {
+                "id": "o4",
+                "text": "Chaque matin, je me réveille à six heures trente."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
+              },
+              {
+                "id": "o2",
+                "text": "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente."
+              },
+              {
+                "id": "o3",
+                "text": "Chaque matin, je me réveille à six heures trente."
+              },
+              {
+                "id": "o4",
+                "text": "Je me lève, je me lave et je m’habille rapidement."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Décris ta routine quotidienne à voix haute, du réveil au coucher."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Chaque matin, je me réveille à six heures trente.",
+          "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente.",
+          "Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français.",
+          "À midi, je déjeune avec Léa et Karim."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Compare ta routine avec celle d'un(e) camarade."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente.",
+          "Après l’école, je rentre à la maison, je termine mes devoirs et je regarde parfois une vidéo en français.",
+          "À midi, je déjeune avec Léa et Karim.",
+          "Ensuite, je prépare mon sac et je mange avec la famille Lambert."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Je me lève, je me lave et je m’habille rapidement.",
+          "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente.",
+          "Les cours commencent à huit heures trente.",
+          "Chaque matin, je me réveille à six heures trente."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Ensuite, je prépare mon sac et je mange avec la famille Lambert.",
+          "Le soir, je me repose, je prépare mes vêtements et je me couche vers dix heures trente.",
+          "Chaque matin, je me réveille à six heures trente.",
+          "Je me lève, je me lave et je m’habille rapidement."
+        ]
       }
     ]
   },
@@ -28215,32 +28146,42 @@
     ]
   },
   {
-    "slug": "french-a1-ma-journee-writing",
+    "slug": "french-a1-ma-journee-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "ma-journee",
-    "title": "Écris ta routine quotidienne",
+    "title": "Raconte ta journée",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 53,
-    "estimatedMinutes": 12,
-    "description": "Écris ta journée typique.",
-    "intro": "Écris ta journée typique.",
-    "mission": "Décris ta journée typique en 40 à 50 mots, avec au moins trois verbes pronominaux.",
+    "xpReward": 20,
+    "orderIndex": 52,
+    "estimatedMinutes": 8,
+    "description": "Décris ta routine quotidienne à voix haute.",
+    "intro": "Décris ta routine quotidienne à voix haute.",
+    "mission": "Décris ta routine quotidienne à voix haute, du réveil au coucher.",
     "grammar": "",
     "phrases": [
-      "Je me réveille...",
-      "Je me lave...",
-      "Je m'habille...",
-      "Je me couche..."
+      "Je me réveille à...",
+      "Je me lève.",
+      "Je vais à...",
+      "Je me couche à..."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Je me réveille à sept heures. Je me lave et je m'habille. Puis je vais à l'école avec mes amis.",
-        "translation": "Me despierto a las siete. Me lavo y me visto. Luego voy a la escuela con mis amigos."
+        "speaker": "Toi",
+        "line": "Je me réveille à... Je me lève tout de suite.",
+        "translation": "Me despierto a las... Me levanto enseguida."
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Et à quelle heure tu te couches ?",
+        "translation": "¿Y a qué hora te acuestas?"
+      },
+      {
+        "speaker": "Toi",
+        "line": "Je me couche à... heures.",
+        "translation": "Me acuesto a las... horas."
       }
     ],
     "reading": null,
@@ -28248,8 +28189,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Décris ta journée typique (40 à 50 mots) avec au moins trois verbes pronominaux."
+        "type": "speaking",
+        "prompt": "Décris ta routine quotidienne à voix haute, du réveil au coucher."
+      },
+      {
+        "type": "practice",
+        "prompt": "Compare ta routine avec celle d'un(e) camarade."
       }
     ]
   },
@@ -28506,282 +28451,41 @@
     ]
   },
   {
-    "slug": "french-a1-ma-journee-grammar",
+    "slug": "french-a1-ma-journee-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "ma-journee",
-    "title": "Les verbes en -er et les verbes pronominaux",
+    "title": "Écris ta routine quotidienne",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 54,
-    "estimatedMinutes": 8,
-    "description": "La conjugaison des verbes réguliers en -er et des verbes pronominaux.",
-    "intro": "La conjugaison des verbes réguliers en -er et des verbes pronominaux.",
-    "mission": "",
-    "grammar": "Les verbes réguliers en -er suivent un modèle : parler → je parle, tu parles, il/elle parle, nous parlons, vous parlez, ils/elles parlent. Les verbes pronominaux ont un pronom réfléchi devant le verbe : se lever (je me lève, tu te lèves, il/elle se lève), se laver (je me lave), s'habiller (je m'habille). Les adverbes de fréquence précisent une habitude : toujours, souvent, parfois, rarement, jamais. Exemple : « Je me lève toujours à six heures et demie. »",
+    "xpReward": 25,
+    "orderIndex": 53,
+    "estimatedMinutes": 12,
+    "description": "Écris ta journée typique.",
+    "intro": "Écris ta journée typique.",
+    "mission": "Décris ta journée typique en 40 à 50 mots, avec au moins trois verbes pronominaux.",
+    "grammar": "",
     "phrases": [
-      "Je me lève...",
+      "Je me réveille...",
+      "Je me lave...",
       "Je m'habille...",
-      "Toujours / souvent / parfois / jamais"
+      "Je me couche..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Je me réveille à sept heures. Je me lave et je m'habille. Puis je vais à l'école avec mes amis.",
+        "translation": "Me despierto a las siete. Me lavo y me visto. Luego voy a la escuela con mis amigos."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-ma-journee-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-ma-journee-grammar-q1",
-            "type": "mcq",
-            "prompt": "Je ___ à six heures et demie.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "me lève"
-              },
-              {
-                "id": "b",
-                "text": "te lèves"
-              },
-              {
-                "id": "c",
-                "text": "se lève"
-              },
-              {
-                "id": "d",
-                "text": "nous levons"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-journee-grammar-q2",
-            "type": "mcq",
-            "prompt": "Léa ___ rapidement le matin.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "m'habille"
-              },
-              {
-                "id": "c",
-                "text": "s'habille"
-              },
-              {
-                "id": "b",
-                "text": "t'habilles"
-              },
-              {
-                "id": "d",
-                "text": "s'habillent"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-journee-grammar-q3",
-            "type": "mcq",
-            "prompt": "Nous ___ français en classe.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "parle"
-              },
-              {
-                "id": "b",
-                "text": "parles"
-              },
-              {
-                "id": "c",
-                "text": "parlons"
-              },
-              {
-                "id": "d",
-                "text": "parlent"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-journee-grammar-q4",
-            "type": "mcq",
-            "prompt": "Camila mange ___ à la cantine avec ses amis.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "jamais"
-              },
-              {
-                "id": "c",
-                "text": "rarement"
-              },
-              {
-                "id": "d",
-                "text": "personne"
-              },
-              {
-                "id": "b",
-                "text": "souvent"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-journee-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Je te lèves à six heures et demie. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Je me lève à six heures et demie."
-              },
-              {
-                "id": "b",
-                "text": "Je te lèves à six heures et demie."
-              },
-              {
-                "id": "c",
-                "text": "Je se lève à six heures et demie."
-              },
-              {
-                "id": "d",
-                "text": "Je nous levons à six heures et demie."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-journee-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Léa m'habille rapidement le matin. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Léa m'habille rapidement le matin."
-              },
-              {
-                "id": "c",
-                "text": "Léa s'habille rapidement le matin."
-              },
-              {
-                "id": "b",
-                "text": "Léa t'habilles rapidement le matin."
-              },
-              {
-                "id": "d",
-                "text": "Léa s'habillent rapidement le matin."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-journee-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Nous parle français en classe. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Nous parle français en classe."
-              },
-              {
-                "id": "b",
-                "text": "Nous parles français en classe."
-              },
-              {
-                "id": "c",
-                "text": "Nous parlons français en classe."
-              },
-              {
-                "id": "d",
-                "text": "Nous parlent français en classe."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-ma-journee-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Camila mange jamais à la cantine avec ses amis. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Camila mange jamais à la cantine avec ses amis."
-              },
-              {
-                "id": "c",
-                "text": "Camila mange rarement à la cantine avec ses amis."
-              },
-              {
-                "id": "d",
-                "text": "Camila mange personne à la cantine avec ses amis."
-              },
-              {
-                "id": "b",
-                "text": "Camila mange souvent à la cantine avec ses amis."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Les verbes en -er et les verbes pronominaux",
-        "definition": "Les verbes réguliers en -er suivent un modèle : parler → je parle, tu parles, il/elle parle, nous parlons, vous parlez, ils/elles parlent. Les verbes pronominaux ont un pronom réfléchi devant le verbe : se lever (je me lève, tu te lèves, il/elle se lève), se laver (je me lave), s'habiller (je m'habille). Les adverbes de fréquence précisent une habitude : toujours, souvent, parfois, rarement, jamais. Exemple : « Je me lève toujours à six heures et demie. »",
-        "structure": "Forme à observer : Les verbes en -er et les verbes pronominaux. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "La conjugaison des verbes réguliers en -er et des verbes pronominaux.",
-        "examples": [
-          "Je me lève à six heures et demie.",
-          "Léa s'habille rapidement le matin.",
-          "Nous parlons français en classe.",
-          "Camila mange souvent à la cantine avec ses amis."
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "Je ___ à six heures et demie.",
-        "options": [
-          "me lève",
-          "te lèves",
-          "se lève",
-          "nous levons"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Léa ___ rapidement le matin.",
-        "options": [
-          "m'habille",
-          "t'habilles",
-          "s'habille",
-          "s'habillent"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Nous ___ français en classe.",
-        "options": [
-          "parle",
-          "parles",
-          "parlons",
-          "parlent"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Camila mange ___ à la cantine avec ses amis.",
-        "options": [
-          "jamais",
-          "souvent",
-          "rarement",
-          "personne"
-        ]
+        "type": "writing",
+        "prompt": "Décris ta journée typique (40 à 50 mots) avec au moins trois verbes pronominaux."
       }
     ]
   },
@@ -30385,131 +30089,269 @@
     ]
   },
   {
-    "slug": "french-a1-ma-journee-vocabulary",
+    "slug": "french-a1-ma-journee-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "ma-journee",
-    "title": "La routine quotidienne",
+    "title": "Les verbes en -er et les verbes pronominaux",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 55,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire pour décrire une journée typique.",
-    "intro": "Vocabulaire pour décrire une journée typique.",
+    "orderIndex": 54,
+    "estimatedMinutes": 8,
+    "description": "La conjugaison des verbes réguliers en -er et des verbes pronominaux.",
+    "intro": "La conjugaison des verbes réguliers en -er et des verbes pronominaux.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "se réveiller",
-        "translation": "despertarse",
-        "example": "Je me réveille à six heures et demie."
-      },
-      {
-        "word": "se lever",
-        "translation": "levantarse",
-        "example": "Je me lève tout de suite."
-      },
-      {
-        "word": "se laver",
-        "translation": "lavarse",
-        "example": "Je me lave rapidement."
-      },
-      {
-        "word": "s'habiller",
-        "translation": "vestirse",
-        "example": "Je m'habille avant le petit-déjeuner."
-      },
-      {
-        "word": "le petit-déjeuner",
-        "translation": "el desayuno",
-        "example": "Je prends le petit-déjeuner à sept heures."
-      },
-      {
-        "word": "dîner",
-        "translation": "cenar",
-        "example": "Nous dînons ensemble le soir."
-      },
-      {
-        "word": "faire les devoirs",
-        "translation": "hacer la tarea",
-        "example": "Je fais mes devoirs après les cours."
-      },
-      {
-        "word": "se reposer",
-        "translation": "descansar",
-        "example": "Je me repose un peu l'après-midi."
-      },
-      {
-        "word": "se coucher",
-        "translation": "acostarse",
-        "example": "Je me couche à vingt-deux heures."
-      },
-      {
-        "word": "tôt / tard",
-        "translation": "temprano / tarde",
-        "example": "Je me lève tôt."
-      },
-      {
-        "word": "toujours",
-        "translation": "siempre",
-        "example": "Je me lève toujours à la même heure."
-      },
-      {
-        "word": "souvent",
-        "translation": "a menudo",
-        "example": "Je mange souvent à la cantine."
-      },
-      {
-        "word": "parfois",
-        "translation": "a veces",
-        "example": "Parfois, j'aide Madame Lambert."
-      },
-      {
-        "word": "rarement",
-        "translation": "rara vez",
-        "example": "Je me couche rarement tard."
-      },
-      {
-        "word": "jamais",
-        "translation": "nunca",
-        "example": "Je ne suis jamais en retard."
-      }
+    "grammar": "Les verbes réguliers en -er suivent un modèle : parler → je parle, tu parles, il/elle parle, nous parlons, vous parlez, ils/elles parlent. Les verbes pronominaux ont un pronom réfléchi devant le verbe : se lever (je me lève, tu te lèves, il/elle se lève), se laver (je me lave), s'habiller (je m'habille). Les adverbes de fréquence précisent une habitude : toujours, souvent, parfois, rarement, jamais. Exemple : « Je me lève toujours à six heures et demie. »",
+    "phrases": [
+      "Je me lève...",
+      "Je m'habille...",
+      "Toujours / souvent / parfois / jamais"
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-ma-journee-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-ma-journee-grammar-q1",
+            "type": "mcq",
+            "prompt": "Je ___ à six heures et demie.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "me lève"
+              },
+              {
+                "id": "b",
+                "text": "te lèves"
+              },
+              {
+                "id": "c",
+                "text": "se lève"
+              },
+              {
+                "id": "d",
+                "text": "nous levons"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-journee-grammar-q2",
+            "type": "mcq",
+            "prompt": "Léa ___ rapidement le matin.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "m'habille"
+              },
+              {
+                "id": "b",
+                "text": "t'habilles"
+              },
+              {
+                "id": "c",
+                "text": "s'habillent"
+              },
+              {
+                "id": "d",
+                "text": "s'habille"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-journee-grammar-q3",
+            "type": "mcq",
+            "prompt": "Nous ___ français en classe.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "parle"
+              },
+              {
+                "id": "b",
+                "text": "parles"
+              },
+              {
+                "id": "c",
+                "text": "parlons"
+              },
+              {
+                "id": "d",
+                "text": "parlent"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-journee-grammar-q4",
+            "type": "mcq",
+            "prompt": "Camila mange ___ à la cantine avec ses amis.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "jamais"
+              },
+              {
+                "id": "b",
+                "text": "rarement"
+              },
+              {
+                "id": "c",
+                "text": "personne"
+              },
+              {
+                "id": "d",
+                "text": "souvent"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-journee-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Je me lève à six heures et demie. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Je me lève à six heures et demie."
+              },
+              {
+                "id": "b",
+                "text": "Je te lèves à six heures et demie."
+              },
+              {
+                "id": "c",
+                "text": "Je se lève à six heures et demie."
+              },
+              {
+                "id": "d",
+                "text": "Je nous levons à six heures et demie."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-journee-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Léa s'habille rapidement le matin. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Léa m'habille rapidement le matin."
+              },
+              {
+                "id": "b",
+                "text": "Léa t'habilles rapidement le matin."
+              },
+              {
+                "id": "c",
+                "text": "Léa s'habille rapidement le matin."
+              },
+              {
+                "id": "d",
+                "text": "Léa s'habillent rapidement le matin."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-journee-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Nous parlons français en classe. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Nous parle français en classe."
+              },
+              {
+                "id": "b",
+                "text": "Nous parles français en classe."
+              },
+              {
+                "id": "c",
+                "text": "Nous parlons français en classe."
+              },
+              {
+                "id": "d",
+                "text": "Nous parlent français en classe."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-ma-journee-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Camila mange souvent à la cantine avec ses amis. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Camila mange jamais à la cantine avec ses amis."
+              },
+              {
+                "id": "b",
+                "text": "Camila mange souvent à la cantine avec ses amis."
+              },
+              {
+                "id": "c",
+                "text": "Camila mange rarement à la cantine avec ses amis."
+              },
+              {
+                "id": "d",
+                "text": "Camila mange personne à la cantine avec ses amis."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « se coucher » ?",
+        "prompt": "Je ___ à six heures et demie.",
         "options": [
-          "Levantarse",
-          "Acostarse",
-          "Vestirse",
-          "Lavarse"
+          "me lève",
+          "te lèves",
+          "se lève",
+          "nous levons"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « souvent » ?",
+        "prompt": "Léa ___ rapidement le matin.",
         "options": [
-          "Nunca",
-          "A menudo",
-          "Rara vez",
-          "Siempre"
+          "m'habille",
+          "t'habilles",
+          "s'habille",
+          "s'habillent"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « faire les devoirs » ?",
+        "prompt": "Nous ___ français en classe.",
         "options": [
-          "Hacer la tarea",
-          "Descansar",
-          "Cenar",
-          "Despertarse"
+          "parle",
+          "parles",
+          "parlons",
+          "parlent"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Camila mange ___ à la cantine avec ses amis.",
+        "options": [
+          "jamais",
+          "souvent",
+          "rarement",
+          "personne"
         ]
       }
     ]
@@ -31911,91 +31753,131 @@
     ]
   },
   {
-    "slug": "french-a1-ma-journee-dialogue",
+    "slug": "french-a1-ma-journee-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "ma-journee",
-    "title": "Ma journée",
+    "title": "La routine quotidienne",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 56,
-    "estimatedMinutes": 10,
-    "description": "Karim demande à Camila comment se passe sa journée chez la famille Lambert.",
-    "intro": "Karim demande à Camila comment se passe sa journée chez la famille Lambert.",
+    "orderIndex": 55,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire pour décrire une journée typique.",
+    "intro": "Vocabulaire pour décrire une journée typique.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Comment se passe ta journée ?",
-      "Je me réveille...",
-      "Nous marchons ensemble.",
-      "Je fais mes devoirs."
-    ],
-    "vocabulary": [],
-    "dialogue": [
+    "phrases": [],
+    "vocabulary": [
       {
-        "speaker": "Karim",
-        "line": "Comment se passe ta journée chez la famille Lambert ?",
-        "translation": "¿Cómo es tu día en casa de la familia Lambert?"
+        "word": "se réveiller",
+        "translation": "despertarse",
+        "example": "Je me réveille à six heures et demie."
       },
       {
-        "speaker": "Camila",
-        "line": "Je me réveille tôt et je prends le petit-déjeuner avec Léa.",
-        "translation": "Me despierto temprano y desayuno con Léa."
+        "word": "se lever",
+        "translation": "levantarse",
+        "example": "Je me lève tout de suite."
       },
       {
-        "speaker": "Karim",
-        "line": "Vous venez au collège à pied ?",
-        "translation": "¿Vienen al colegio a pie?"
+        "word": "se laver",
+        "translation": "lavarse",
+        "example": "Je me lave rapidement."
       },
       {
-        "speaker": "Camila",
-        "line": "Oui, nous marchons ensemble tous les matins.",
-        "translation": "Sí, caminamos juntas todas las mañanas."
+        "word": "s'habiller",
+        "translation": "vestirse",
+        "example": "Je m'habille avant le petit-déjeuner."
       },
       {
-        "speaker": "Karim",
-        "line": "Et le soir, qu'est-ce que tu fais ?",
-        "translation": "¿Y por la noche, qué haces?"
+        "word": "le petit-déjeuner",
+        "translation": "el desayuno",
+        "example": "Je prends le petit-déjeuner à sept heures."
       },
       {
-        "speaker": "Camila",
-        "line": "Je fais mes devoirs, puis je dîne avec la famille.",
-        "translation": "Hago mis tareas, luego ceno con la familia."
+        "word": "dîner",
+        "translation": "cenar",
+        "example": "Nous dînons ensemble le soir."
+      },
+      {
+        "word": "faire les devoirs",
+        "translation": "hacer la tarea",
+        "example": "Je fais mes devoirs après les cours."
+      },
+      {
+        "word": "se reposer",
+        "translation": "descansar",
+        "example": "Je me repose un peu l'après-midi."
+      },
+      {
+        "word": "se coucher",
+        "translation": "acostarse",
+        "example": "Je me couche à vingt-deux heures."
+      },
+      {
+        "word": "tôt / tard",
+        "translation": "temprano / tarde",
+        "example": "Je me lève tôt."
+      },
+      {
+        "word": "toujours",
+        "translation": "siempre",
+        "example": "Je me lève toujours à la même heure."
+      },
+      {
+        "word": "souvent",
+        "translation": "a menudo",
+        "example": "Je mange souvent à la cantine."
+      },
+      {
+        "word": "parfois",
+        "translation": "a veces",
+        "example": "Parfois, j'aide Madame Lambert."
+      },
+      {
+        "word": "rarement",
+        "translation": "rara vez",
+        "example": "Je me couche rarement tard."
+      },
+      {
+        "word": "jamais",
+        "translation": "nunca",
+        "example": "Je ne suis jamais en retard."
       }
     ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Avec qui Camila prend-elle le petit-déjeuner ?",
+        "prompt": "Que signifie « se coucher » ?",
         "options": [
-          "Karim",
-          "Léa",
-          "Madame Dubois",
-          "Sofía"
+          "Levantarse",
+          "Acostarse",
+          "Vestirse",
+          "Lavarse"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Comment vont-elles au collège ?",
+        "prompt": "Que signifie « souvent » ?",
         "options": [
-          "En voiture",
-          "En bus",
-          "À pied",
-          "À vélo"
+          "Nunca",
+          "A menudo",
+          "Rara vez",
+          "Siempre"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que fait Camila avant le dîner ?",
+        "prompt": "Que signifie « faire les devoirs » ?",
         "options": [
-          "Elle dort",
-          "Elle fait ses devoirs",
-          "Elle regarde la télévision",
-          "Elle joue au football"
+          "Hacer la tarea",
+          "Descansar",
+          "Cenar",
+          "Despertarse"
         ]
       }
     ]
@@ -32241,88 +32123,91 @@
     ]
   },
   {
-    "slug": "french-a1-l-heure-et-les-dates-reading",
+    "slug": "french-a1-ma-journee-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "l-heure-et-les-dates",
-    "title": "Le 14 juillet, la fête nationale française",
+    "skill": "dialogue",
+    "unitId": "ma-journee",
+    "title": "Ma journée",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 60,
+    "xpReward": 20,
+    "orderIndex": 56,
     "estimatedMinutes": 10,
-    "description": "La fête nationale française du 14 juillet, en trois parties.",
-    "intro": "La fête nationale française du 14 juillet, en trois parties.",
+    "description": "Karim demande à Camila comment se passe sa journée chez la famille Lambert.",
+    "intro": "Karim demande à Camila comment se passe sa journée chez la famille Lambert.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
+    "phrases": [
+      "Comment se passe ta journée ?",
+      "Je me réveille...",
+      "Nous marchons ensemble.",
+      "Je fais mes devoirs."
+    ],
     "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Le 14 juillet, la fête nationale française",
-      "parts": [
-        "Le quatorze juillet, c'est la fête nationale en France. Cette date rappelle un événement historique de 1789. Chaque année, toute la France organise une grande fête. À Paris, le défilé militaire commence à dix heures du matin, sur les Champs-Élysées. Beaucoup de familles se préparent pour la journée : elles s'occupent des drapeaux, des décorations et du pique-nique.",
-        "Le matin, les habitants installent des chaises dans les rues pour regarder le défilé. « Le défilé commence à dix heures, » disent les organisateurs, « et il dure environ deux heures. » Les enfants agitent des petits drapeaux bleus, blancs et rouges. L'après-midi, dans les villages, il y a souvent un bal populaire, avec de la musique et de la danse pour tous les âges.",
-        "Le soir, à vingt-deux heures précises, un magnifique feu d'artifice illumine le ciel, près de la tour Eiffel et dans toutes les grandes villes. Les habitants regardent le spectacle, très heureux. « Quelle belle soirée ! » disent les gens autour. Les familles restent dehors, mangent une glace et regardent les lumières jusqu'à vingt-trois heures. C'est un moment inoubliable pour des millions de Français chaque année."
-      ],
-      "questions": [
-        "Quelle est la date de la fête nationale française ?",
-        "Quel événement rappelle cette date ?",
-        "À quelle heure commence le défilé à Paris ?",
-        "Combien de temps dure le défilé ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "Les familles se préparent pour la fête nationale.",
-          "Le défilé militaire a lieu le matin.",
-          "Le bal populaire a lieu l'après-midi.",
-          "Le feu d'artifice illumine le ciel le soir."
-        ]
+    "dialogue": [
+      {
+        "speaker": "Karim",
+        "line": "Comment se passe ta journée chez la famille Lambert ?",
+        "translation": "¿Cómo es tu día en casa de la familia Lambert?"
       },
-      "text": "Le quatorze juillet, c'est la fête nationale en France. Cette date rappelle un événement historique de 1789. Chaque année, toute la France organise une grande fête. À Paris, le défilé militaire commence à dix heures du matin, sur les Champs-Élysées. Beaucoup de familles se préparent pour la journée : elles s'occupent des drapeaux, des décorations et du pique-nique.\n\nLe matin, les habitants installent des chaises dans les rues pour regarder le défilé. « Le défilé commence à dix heures, » disent les organisateurs, « et il dure environ deux heures. » Les enfants agitent des petits drapeaux bleus, blancs et rouges. L'après-midi, dans les villages, il y a souvent un bal populaire, avec de la musique et de la danse pour tous les âges.\n\nLe soir, à vingt-deux heures précises, un magnifique feu d'artifice illumine le ciel, près de la tour Eiffel et dans toutes les grandes villes. Les habitants regardent le spectacle, très heureux. « Quelle belle soirée ! » disent les gens autour. Les familles restent dehors, mangent une glace et regardent les lumières jusqu'à vingt-trois heures. C'est un moment inoubliable pour des millions de Français chaque année."
-    },
+      {
+        "speaker": "Camila",
+        "line": "Je me réveille tôt et je prends le petit-déjeuner avec Léa.",
+        "translation": "Me despierto temprano y desayuno con Léa."
+      },
+      {
+        "speaker": "Karim",
+        "line": "Vous venez au collège à pied ?",
+        "translation": "¿Vienen al colegio a pie?"
+      },
+      {
+        "speaker": "Camila",
+        "line": "Oui, nous marchons ensemble tous les matins.",
+        "translation": "Sí, caminamos juntas todas las mañanas."
+      },
+      {
+        "speaker": "Karim",
+        "line": "Et le soir, qu'est-ce que tu fais ?",
+        "translation": "¿Y por la noche, qué haces?"
+      },
+      {
+        "speaker": "Camila",
+        "line": "Je fais mes devoirs, puis je dîne avec la famille.",
+        "translation": "Hago mis tareas, luego ceno con la familia."
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle est la date de la fête nationale française ?",
+        "prompt": "Avec qui Camila prend-elle le petit-déjeuner ?",
         "options": [
-          "Le premier juillet",
-          "Le quatorze juillet",
-          "Le vingt juillet",
-          "Le quatorze août"
+          "Karim",
+          "Léa",
+          "Madame Dubois",
+          "Sofía"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Quel événement rappelle cette date ?",
+        "prompt": "Comment vont-elles au collège ?",
         "options": [
-          "Un événement de 1789",
-          "Un événement de 1900",
-          "Un événement de 2000",
-          "Un événement de 1950"
+          "En voiture",
+          "En bus",
+          "À pied",
+          "À vélo"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "À quelle heure commence le défilé à Paris ?",
+        "prompt": "Que fait Camila avant le dîner ?",
         "options": [
-          "Neuf heures",
-          "Dix heures",
-          "Onze heures",
-          "Midi"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Combien de temps dure le défilé ?",
-        "options": [
-          "Une heure",
-          "Deux heures",
-          "Trois heures",
-          "Quatre heures"
+          "Elle dort",
+          "Elle fait ses devoirs",
+          "Elle regarde la télévision",
+          "Elle joue au football"
         ]
       }
     ]
@@ -32818,273 +32703,96 @@
     ]
   },
   {
-    "slug": "french-a1-l-heure-et-les-dates-listening",
+    "slug": "french-a1-l-heure-et-les-dates-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "l-heure-et-les-dates",
-    "title": "L’anniversaire de Léa",
+    "title": "Le 14 juillet, fête nationale française",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 61,
+    "orderIndex": 60,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Karim et Camila qui parlent des jours et des heures pour organiser la fête.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Quel jour sommes-nous ?",
-      "Nous sommes...",
-      "À quelle heure... ?",
-      "Le douze octobre"
-    ],
-    "vocabulary": [
-      {
-        "word": "Aujourd’hui",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "sommes",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "samedi",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "quinze",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "C’est",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "l’anniversaire",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Aujourd’hui, nous sommes le samedi quinze mai. C’est l’anniversaire de Léa. La fête commence à quatre heures de l’après-midi. Le matin, Camila et Paul préparent la décoration. À midi, ils vont acheter un gâteau au chocolat. En mai, il fait souvent beau à Tours, alors la famille prépare aussi le jardin. Les invités arrivent à quatre heures. À cinq heures trente, tout le monde chante « Joyeux anniversaire ». La fête se termine à huit heures du soir. Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "L’anniversaire de Léa",
-      "mainTranscript": "Aujourd’hui, nous sommes le samedi quinze mai. C’est l’anniversaire de Léa. La fête commence à quatre heures de l’après-midi. Le matin, Camila et Paul préparent la décoration. À midi, ils vont acheter un gâteau au chocolat. En mai, il fait souvent beau à Tours, alors la famille prépare aussi le jardin. Les invités arrivent à quatre heures. À cinq heures trente, tout le monde chante « Joyeux anniversaire ». La fête se termine à huit heures du soir. Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Aujourd’hui, nous sommes le samedi quinze mai."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "C’est l’anniversaire de Léa."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "La fête commence à quatre heures de l’après-midi."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Le matin, Camila et Paul préparent la décoration."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "À midi, ils vont acheter un gâteau au chocolat."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "En mai, il fait souvent beau à Tours, alors la famille prépare aussi le jardin."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Les invités arrivent à quatre heures."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "À cinq heures trente, tout le monde chante « Joyeux anniversaire »."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "La fête se termine à huit heures du soir."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée."
-        }
+    "reading": {
+      "title": "Le 14 juillet, fête nationale française",
+      "parts": [
+        "Le 14 juillet est la fête nationale française. Cette date rappelle la prise de la Bastille à Paris en 1789.",
+        "Cet événement est important dans la Révolution française. Aujourd’hui, il représente la liberté et la citoyenneté.",
+        "Chaque année, Paris organise un défilé militaire. Le soir, des feux d’artifice illuminent de nombreuses villes."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "Aujourd’hui",
-          "sommes",
-          "samedi",
-          "quinze",
-          "C’est",
-          "l’anniversaire"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-l-heure-et-les-dates-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « L’anniversaire de Léa » ? “Aujourd’hui nous sommes…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Aujourd’hui, nous sommes le samedi quinze mai."
-              },
-              {
-                "id": "o2",
-                "text": "C’est l’anniversaire de Léa."
-              },
-              {
-                "id": "o3",
-                "text": "La fête commence à quatre heures de l’après-midi."
-              },
-              {
-                "id": "o4",
-                "text": "Le matin, Camila et Paul préparent la décoration."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « L’anniversaire de Léa » ? “Le matin Camila…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Aujourd’hui, nous sommes le samedi quinze mai."
-              },
-              {
-                "id": "o2",
-                "text": "Le matin, Camila et Paul préparent la décoration."
-              },
-              {
-                "id": "o3",
-                "text": "C’est l’anniversaire de Léa."
-              },
-              {
-                "id": "o4",
-                "text": "La fête commence à quatre heures de l’après-midi."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « L’anniversaire de Léa » ? “Les invités arrivent…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Aujourd’hui, nous sommes le samedi quinze mai."
-              },
-              {
-                "id": "o2",
-                "text": "C’est l’anniversaire de Léa."
-              },
-              {
-                "id": "o3",
-                "text": "Les invités arrivent à quatre heures."
-              },
-              {
-                "id": "o4",
-                "text": "La fête commence à quatre heures de l’après-midi."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « L’anniversaire de Léa » ? “Le dimanche matin Léa ouvre encore…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Aujourd’hui, nous sommes le samedi quinze mai."
-              },
-              {
-                "id": "o2",
-                "text": "C’est l’anniversaire de Léa."
-              },
-              {
-                "id": "o3",
-                "text": "La fête commence à quatre heures de l’après-midi."
-              },
-              {
-                "id": "o4",
-                "text": "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée."
-              }
-            ]
-          }
+      "questions": [
+        "Quelle date est la fête nationale française ?",
+        "Quel événement rappelle cette date ?",
+        "Que représente-t-elle aujourd’hui ?",
+        "Que voit-on le soir ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "Les familles se préparent pour la fête nationale.",
+          "Le défilé militaire a lieu le matin.",
+          "Le bal populaire a lieu l'après-midi.",
+          "Le feu d'artifice illumine le ciel le soir."
         ]
       },
-      "grammarTest": null
+      "text": "Le 14 juillet est la fête nationale française. Cette date rappelle la prise de la Bastille à Paris en 1789.\n\nCet événement est important dans la Révolution française. Aujourd’hui, il représente la liberté et la citoyenneté.\n\nChaque année, Paris organise un défilé militaire. Le soir, des feux d’artifice illuminent de nombreuses villes.",
+      "illustration": {
+        "alt": "Le drapeau français et des feux d’artifice le 14 juillet"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « L’anniversaire de Léa » ? “Aujourd’hui nous sommes…”",
+        "prompt": "Quelle date est la fête nationale française ?",
         "options": [
-          "Aujourd’hui, nous sommes le samedi quinze mai.",
-          "C’est l’anniversaire de Léa.",
-          "La fête commence à quatre heures de l’après-midi.",
-          "Le matin, Camila et Paul préparent la décoration."
-        ]
+          "Le 14 juillet",
+          "Le 14 mars",
+          "Le 1er mai",
+          "Le 25 décembre"
+        ],
+        "evidence": "Le 14 juillet est la fête nationale française. Cette date rappelle la prise de la Bastille à Paris en 1789. Cet événement est important dans la Révolution française. Aujourd’hui, il représente la liberté et la citoyenneté. Chaque année, Paris organise un défilé militaire. Le soir, des feux d’artifice illuminent de nombreuses villes."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « L’anniversaire de Léa » ? “Le matin Camila…”",
+        "prompt": "Quel événement rappelle cette date ?",
         "options": [
-          "Aujourd’hui, nous sommes le samedi quinze mai.",
-          "Le matin, Camila et Paul préparent la décoration.",
-          "C’est l’anniversaire de Léa.",
-          "La fête commence à quatre heures de l’après-midi."
-        ]
+          "La prise de la Bastille",
+          "La naissance de Paris",
+          "La construction de la Tour Eiffel",
+          "Une Coupe du monde"
+        ],
+        "evidence": "Le 14 juillet est la fête nationale française. Cette date rappelle la prise de la Bastille à Paris en 1789. Cet événement est important dans la Révolution française. Aujourd’hui, il représente la liberté et la citoyenneté. Chaque année, Paris organise un défilé militaire. Le soir, des feux d’artifice illuminent de nombreuses villes."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « L’anniversaire de Léa » ? “Les invités arrivent…”",
+        "prompt": "Que représente-t-elle aujourd’hui ?",
         "options": [
-          "Aujourd’hui, nous sommes le samedi quinze mai.",
-          "C’est l’anniversaire de Léa.",
-          "Les invités arrivent à quatre heures.",
-          "La fête commence à quatre heures de l’après-midi."
-        ]
+          "La liberté et la citoyenneté",
+          "La mode et le sport",
+          "Le commerce",
+          "Les vacances"
+        ],
+        "evidence": "Le 14 juillet est la fête nationale française. Cette date rappelle la prise de la Bastille à Paris en 1789. Cet événement est important dans la Révolution française. Aujourd’hui, il représente la liberté et la citoyenneté. Chaque année, Paris organise un défilé militaire. Le soir, des feux d’artifice illuminent de nombreuses villes."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « L’anniversaire de Léa » ? “Le dimanche matin Léa ouvre encore…”",
+        "prompt": "Que voit-on le soir ?",
         "options": [
-          "Aujourd’hui, nous sommes le samedi quinze mai.",
-          "C’est l’anniversaire de Léa.",
-          "La fête commence à quatre heures de l’après-midi.",
-          "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée."
-        ]
+          "Des feux d’artifice",
+          "Des courses de voitures",
+          "Des matchs de football",
+          "Des spectacles de danse uniquement"
+        ],
+        "evidence": "Le 14 juillet est la fête nationale française. Cette date rappelle la prise de la Bastille à Paris en 1789. Cet événement est important dans la Révolution française. Aujourd’hui, il représente la liberté et la citoyenneté. Chaque année, Paris organise un défilé militaire. Le soir, des feux d’artifice illuminent de nombreuses villes."
       }
     ]
   },
@@ -34291,54 +33999,273 @@
     ]
   },
   {
-    "slug": "french-a1-l-heure-et-les-dates-speaking",
+    "slug": "french-a1-l-heure-et-les-dates-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "l-heure-et-les-dates",
-    "title": "Organise ton emploi du temps",
+    "title": "L’anniversaire de Léa",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 62,
-    "estimatedMinutes": 8,
-    "description": "Décris à voix haute ton emploi du temps de la semaine.",
-    "intro": "Décris à voix haute ton emploi du temps de la semaine.",
-    "mission": "Dis à voix haute ton emploi du temps de la semaine : quel jour et à quelle heure tu fais tes activités.",
+    "xpReward": 25,
+    "orderIndex": 61,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Karim et Camila qui parlent des jours et des heures pour organiser la fête.",
+    "mission": "",
     "grammar": "",
     "phrases": [
-      "Le lundi, je...",
+      "Quel jour sommes-nous ?",
+      "Nous sommes...",
       "À quelle heure... ?",
-      "Il est... heures."
+      "Le douze octobre"
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Le lundi, je vais au collège à huit heures.",
-        "translation": "Los lunes, voy al colegio a las ocho."
+        "word": "Aujourd’hui",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Et le mercredi, à quelle heure finit ta journée ?",
-        "translation": "Y el miércoles, ¿a qué hora termina tu día?"
+        "word": "sommes",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Elle finit à midi.",
-        "translation": "Termina al mediodía."
+        "word": "samedi",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "quinze",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "C’est",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "l’anniversaire",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Aujourd’hui, nous sommes le samedi quinze mai. C’est l’anniversaire de Léa. La fête commence à quatre heures de l’après-midi. Le matin, Camila et Paul préparent la décoration. À midi, ils vont acheter un gâteau au chocolat. En mai, il fait souvent beau à Tours, alors la famille prépare aussi le jardin. Les invités arrivent à quatre heures. À cinq heures trente, tout le monde chante « Joyeux anniversaire ». La fête se termine à huit heures du soir. Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "L’anniversaire de Léa",
+      "mainTranscript": "Aujourd’hui, nous sommes le samedi quinze mai. C’est l’anniversaire de Léa. La fête commence à quatre heures de l’après-midi. Le matin, Camila et Paul préparent la décoration. À midi, ils vont acheter un gâteau au chocolat. En mai, il fait souvent beau à Tours, alors la famille prépare aussi le jardin. Les invités arrivent à quatre heures. À cinq heures trente, tout le monde chante « Joyeux anniversaire ». La fête se termine à huit heures du soir. Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Aujourd’hui, nous sommes le samedi quinze mai."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "C’est l’anniversaire de Léa."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "La fête commence à quatre heures de l’après-midi."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Le matin, Camila et Paul préparent la décoration."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "À midi, ils vont acheter un gâteau au chocolat."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "En mai, il fait souvent beau à Tours, alors la famille prépare aussi le jardin."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Les invités arrivent à quatre heures."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "À cinq heures trente, tout le monde chante « Joyeux anniversaire »."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "La fête se termine à huit heures du soir."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "Aujourd’hui",
+          "sommes",
+          "samedi",
+          "quinze",
+          "C’est",
+          "l’anniversaire"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-l-heure-et-les-dates-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Aujourd’hui, nous sommes le samedi quinze mai."
+              },
+              {
+                "id": "o2",
+                "text": "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée."
+              },
+              {
+                "id": "o3",
+                "text": "La fête se termine à huit heures du soir."
+              },
+              {
+                "id": "o4",
+                "text": "À cinq heures trente, tout le monde chante « Joyeux anniversaire »."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée."
+              },
+              {
+                "id": "o2",
+                "text": "La fête se termine à huit heures du soir."
+              },
+              {
+                "id": "o3",
+                "text": "À cinq heures trente, tout le monde chante « Joyeux anniversaire »."
+              },
+              {
+                "id": "o4",
+                "text": "Le matin, Camila et Paul préparent la décoration."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "C’est l’anniversaire de Léa."
+              },
+              {
+                "id": "o2",
+                "text": "La fête commence à quatre heures de l’après-midi."
+              },
+              {
+                "id": "o3",
+                "text": "Les invités arrivent à quatre heures."
+              },
+              {
+                "id": "o4",
+                "text": "Aujourd’hui, nous sommes le samedi quinze mai."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "La fête commence à quatre heures de l’après-midi."
+              },
+              {
+                "id": "o2",
+                "text": "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée."
+              },
+              {
+                "id": "o3",
+                "text": "Aujourd’hui, nous sommes le samedi quinze mai."
+              },
+              {
+                "id": "o4",
+                "text": "C’est l’anniversaire de Léa."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Dis à voix haute ton emploi du temps de la semaine."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Aujourd’hui, nous sommes le samedi quinze mai.",
+          "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée.",
+          "La fête se termine à huit heures du soir.",
+          "À cinq heures trente, tout le monde chante « Joyeux anniversaire »."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Demande à un(e) camarade à quelle heure il/elle fait trois activités de sa semaine."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée.",
+          "La fête se termine à huit heures du soir.",
+          "À cinq heures trente, tout le monde chante « Joyeux anniversaire ».",
+          "Le matin, Camila et Paul préparent la décoration."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "C’est l’anniversaire de Léa.",
+          "La fête commence à quatre heures de l’après-midi.",
+          "Les invités arrivent à quatre heures.",
+          "Aujourd’hui, nous sommes le samedi quinze mai."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "La fête commence à quatre heures de l’après-midi.",
+          "Le dimanche matin, Léa ouvre encore quelques cartes et remercie sa famille pour cette belle journée.",
+          "Aujourd’hui, nous sommes le samedi quinze mai.",
+          "C’est l’anniversaire de Léa."
+        ]
       }
     ]
   },
@@ -34640,31 +34567,41 @@
     ]
   },
   {
-    "slug": "french-a1-l-heure-et-les-dates-writing",
+    "slug": "french-a1-l-heure-et-les-dates-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "l-heure-et-les-dates",
-    "title": "Planifie une semaine",
+    "title": "Organise ton emploi du temps",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 63,
-    "estimatedMinutes": 12,
-    "description": "Écris ton emploi du temps de la semaine.",
-    "intro": "Écris ton emploi du temps de la semaine.",
-    "mission": "Écris ton emploi du temps de la semaine (40 à 50 mots) avec les jours, les heures et les activités.",
+    "xpReward": 20,
+    "orderIndex": 62,
+    "estimatedMinutes": 8,
+    "description": "Décris à voix haute ton emploi du temps de la semaine.",
+    "intro": "Décris à voix haute ton emploi du temps de la semaine.",
+    "mission": "Dis à voix haute ton emploi du temps de la semaine : quel jour et à quelle heure tu fais tes activités.",
     "grammar": "",
     "phrases": [
-      "Le lundi...",
-      "À... heures...",
-      "Le week-end..."
+      "Le lundi, je...",
+      "À quelle heure... ?",
+      "Il est... heures."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Le lundi, j'ai français à huit heures. Le mercredi après-midi, je joue au football avec Karim. Le week-end, je me repose.",
-        "translation": "Los lunes tengo francés a las ocho. Los miércoles por la tarde juego al fútbol con Karim. El fin de semana, descanso."
+        "speaker": "Toi",
+        "line": "Le lundi, je vais au collège à huit heures.",
+        "translation": "Los lunes, voy al colegio a las ocho."
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Et le mercredi, à quelle heure finit ta journée ?",
+        "translation": "Y el miércoles, ¿a qué hora termina tu día?"
+      },
+      {
+        "speaker": "Toi",
+        "line": "Elle finit à midi.",
+        "translation": "Termina al mediodía."
       }
     ],
     "reading": null,
@@ -34672,8 +34609,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Écris ton emploi du temps de la semaine (40 à 50 mots) avec les jours et les heures."
+        "type": "speaking",
+        "prompt": "Dis à voix haute ton emploi du temps de la semaine."
+      },
+      {
+        "type": "practice",
+        "prompt": "Demande à un(e) camarade à quelle heure il/elle fait trois activités de sa semaine."
       }
     ]
   },
@@ -34930,283 +34871,40 @@
     ]
   },
   {
-    "slug": "french-a1-l-heure-et-les-dates-grammar",
+    "slug": "french-a1-l-heure-et-les-dates-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "l-heure-et-les-dates",
-    "title": "Dire l'heure et les dates",
+    "title": "Planifie une semaine",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 64,
-    "estimatedMinutes": 8,
-    "description": "L'heure, les jours, les mois et les prépositions à/en/le.",
-    "intro": "L'heure, les jours, les mois et les prépositions à/en/le.",
-    "mission": "",
-    "grammar": "Pour dire l'heure : « Il est huit heures. » « Il est dix-huit heures trente. » Pour les dates : « le quinze octobre » (jour + mois, sans article devant le mois). On utilise à pour l'heure (à dix-huit heures), en pour le mois ou l'année (en octobre, en deux mille vingt-cinq) et le pour les jours habituels (le lundi, je vais au sport). Les questions quand ? et à quelle heure ? servent à demander le moment : « Quand est la fête ? » « À quelle heure commence-t-elle ? » Les nombres ordinaux : premier, deuxième, troisième, quatrième...",
+    "xpReward": 25,
+    "orderIndex": 63,
+    "estimatedMinutes": 12,
+    "description": "Écris ton emploi du temps de la semaine.",
+    "intro": "Écris ton emploi du temps de la semaine.",
+    "mission": "Écris ton emploi du temps de la semaine (40 à 50 mots) avec les jours, les heures et les activités.",
+    "grammar": "",
     "phrases": [
-      "Il est... heures.",
-      "Le quinze octobre",
-      "Quand ?",
-      "À quelle heure ?"
+      "Le lundi...",
+      "À... heures...",
+      "Le week-end..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Le lundi, j'ai français à huit heures. Le mercredi après-midi, je joue au football avec Karim. Le week-end, je me repose.",
+        "translation": "Los lunes tengo francés a las ocho. Los miércoles por la tarde juego al fútbol con Karim. El fin de semana, descanso."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-l-heure-et-les-dates-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-l-heure-et-les-dates-grammar-q1",
-            "type": "mcq",
-            "prompt": "La fête est ___ dix-huit heures.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "à"
-              },
-              {
-                "id": "b",
-                "text": "en"
-              },
-              {
-                "id": "c",
-                "text": "le"
-              },
-              {
-                "id": "d",
-                "text": "de"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-l-heure-et-les-dates-grammar-q2",
-            "type": "mcq",
-            "prompt": "Léa est née ___ octobre.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "à"
-              },
-              {
-                "id": "b",
-                "text": "en"
-              },
-              {
-                "id": "c",
-                "text": "le"
-              },
-              {
-                "id": "d",
-                "text": "de"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-l-heure-et-les-dates-grammar-q3",
-            "type": "mcq",
-            "prompt": "___ lundi, j'ai cours de français.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "À"
-              },
-              {
-                "id": "b",
-                "text": "En"
-              },
-              {
-                "id": "c",
-                "text": "Le"
-              },
-              {
-                "id": "d",
-                "text": "De"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-l-heure-et-les-dates-grammar-q4",
-            "type": "mcq",
-            "prompt": "___ est ton anniversaire ?",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "b",
-                "text": "Comment"
-              },
-              {
-                "id": "c",
-                "text": "Où"
-              },
-              {
-                "id": "d",
-                "text": "Qui"
-              },
-              {
-                "id": "a",
-                "text": "Quand"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-l-heure-et-les-dates-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « La fête est en dix-huit heures. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "La fête est à dix-huit heures."
-              },
-              {
-                "id": "b",
-                "text": "La fête est en dix-huit heures."
-              },
-              {
-                "id": "c",
-                "text": "La fête est le dix-huit heures."
-              },
-              {
-                "id": "d",
-                "text": "La fête est de dix-huit heures."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-l-heure-et-les-dates-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Léa est née à octobre. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Léa est née à octobre."
-              },
-              {
-                "id": "b",
-                "text": "Léa est née en octobre."
-              },
-              {
-                "id": "c",
-                "text": "Léa est née le octobre."
-              },
-              {
-                "id": "d",
-                "text": "Léa est née de octobre."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-l-heure-et-les-dates-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « À lundi, j'ai cours de français. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "À lundi, j'ai cours de français."
-              },
-              {
-                "id": "b",
-                "text": "En lundi, j'ai cours de français."
-              },
-              {
-                "id": "c",
-                "text": "Le lundi, j'ai cours de français."
-              },
-              {
-                "id": "d",
-                "text": "De lundi, j'ai cours de français."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-l-heure-et-les-dates-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Comment est ton anniversaire ? » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Comment est ton anniversaire ?"
-              },
-              {
-                "id": "c",
-                "text": "Où est ton anniversaire ?"
-              },
-              {
-                "id": "d",
-                "text": "Qui est ton anniversaire ?"
-              },
-              {
-                "id": "a",
-                "text": "Quand est ton anniversaire ?"
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Dire l'heure et les dates",
-        "definition": "Pour dire l'heure : « Il est huit heures. » « Il est dix-huit heures trente. » Pour les dates : « le quinze octobre » (jour + mois, sans article devant le mois). On utilise à pour l'heure (à dix-huit heures), en pour le mois ou l'année (en octobre, en deux mille vingt-cinq) et le pour les jours habituels (le lundi, je vais au sport). Les questions quand ? et à quelle heure ? servent à demander le moment : « Quand est la fête ? » « À quelle heure commence-t-elle ? » Les nombres ordinaux : premier, deuxième, troisième, quatrième...",
-        "structure": "Forme à observer : Dire l'heure et les dates. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "L'heure, les jours, les mois et les prépositions à/en/le.",
-        "examples": [
-          "La fête est à dix-huit heures.",
-          "Léa est née en octobre.",
-          "Le lundi, j'ai cours de français.",
-          "Quand est ton anniversaire ?"
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "La fête est ___ dix-huit heures.",
-        "options": [
-          "à",
-          "en",
-          "le",
-          "de"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Léa est née ___ octobre.",
-        "options": [
-          "à",
-          "en",
-          "le",
-          "de"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ lundi, j'ai cours de français.",
-        "options": [
-          "À",
-          "En",
-          "Le",
-          "De"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ est ton anniversaire ?",
-        "options": [
-          "Quand",
-          "Comment",
-          "Où",
-          "Qui"
-        ]
+        "type": "writing",
+        "prompt": "Écris ton emploi du temps de la semaine (40 à 50 mots) avec les jours et les heures."
       }
     ]
   },
@@ -36810,106 +36508,270 @@
     ]
   },
   {
-    "slug": "french-a1-l-heure-et-les-dates-vocabulary",
+    "slug": "french-a1-l-heure-et-les-dates-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "l-heure-et-les-dates",
-    "title": "Les jours, les mois et l'heure",
+    "title": "Dire l'heure et les dates",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 65,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire des jours de la semaine, des mois et de l'heure.",
-    "intro": "Vocabulaire des jours de la semaine, des mois et de l'heure.",
+    "orderIndex": 64,
+    "estimatedMinutes": 8,
+    "description": "L'heure, les jours, les mois et les prépositions à/en/le.",
+    "intro": "L'heure, les jours, les mois et les prépositions à/en/le.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "lundi, mardi, mercredi",
-        "translation": "lunes, martes, miércoles",
-        "example": "Le lundi, j'ai français."
-      },
-      {
-        "word": "jeudi, vendredi",
-        "translation": "jueves, viernes",
-        "example": "Le vendredi, je suis content."
-      },
-      {
-        "word": "samedi, dimanche",
-        "translation": "sábado, domingo",
-        "example": "La fête est samedi."
-      },
-      {
-        "word": "janvier, février, mars",
-        "translation": "enero, febrero, marzo",
-        "example": "Mon anniversaire est en mars."
-      },
-      {
-        "word": "l'heure",
-        "translation": "la hora",
-        "example": "Quelle heure est-il ?"
-      },
-      {
-        "word": "la minute",
-        "translation": "el minuto",
-        "example": "Il reste dix minutes."
-      },
-      {
-        "word": "le matin / l'après-midi / le soir",
-        "translation": "la mañana / la tarde / la noche",
-        "example": "Le soir, je fais mes devoirs."
-      },
-      {
-        "word": "l'anniversaire",
-        "translation": "el cumpleaños",
-        "example": "C'est l'anniversaire de Léa."
-      },
-      {
-        "word": "la fête",
-        "translation": "la fiesta",
-        "example": "La fête commence à dix-huit heures."
-      },
-      {
-        "word": "premier / première",
-        "translation": "primero/a",
-        "example": "Le premier octobre."
-      }
+    "grammar": "Pour dire l'heure : « Il est huit heures. » « Il est dix-huit heures trente. » Pour les dates : « le quinze octobre » (jour + mois, sans article devant le mois). On utilise à pour l'heure (à dix-huit heures), en pour le mois ou l'année (en octobre, en deux mille vingt-cinq) et le pour les jours habituels (le lundi, je vais au sport). Les questions quand ? et à quelle heure ? servent à demander le moment : « Quand est la fête ? » « À quelle heure commence-t-elle ? » Les nombres ordinaux : premier, deuxième, troisième, quatrième...",
+    "phrases": [
+      "Il est... heures.",
+      "Le quinze octobre",
+      "Quand ?",
+      "À quelle heure ?"
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-l-heure-et-les-dates-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-l-heure-et-les-dates-grammar-q1",
+            "type": "mcq",
+            "prompt": "La fête est ___ dix-huit heures.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "à"
+              },
+              {
+                "id": "b",
+                "text": "en"
+              },
+              {
+                "id": "c",
+                "text": "le"
+              },
+              {
+                "id": "d",
+                "text": "de"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-l-heure-et-les-dates-grammar-q2",
+            "type": "mcq",
+            "prompt": "Léa est née ___ octobre.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "à"
+              },
+              {
+                "id": "b",
+                "text": "le"
+              },
+              {
+                "id": "c",
+                "text": "de"
+              },
+              {
+                "id": "d",
+                "text": "en"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-l-heure-et-les-dates-grammar-q3",
+            "type": "mcq",
+            "prompt": "___ lundi, j'ai cours de français.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "À"
+              },
+              {
+                "id": "b",
+                "text": "En"
+              },
+              {
+                "id": "c",
+                "text": "Le"
+              },
+              {
+                "id": "d",
+                "text": "De"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-l-heure-et-les-dates-grammar-q4",
+            "type": "mcq",
+            "prompt": "___ est ton anniversaire ?",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "Quand"
+              },
+              {
+                "id": "b",
+                "text": "Comment"
+              },
+              {
+                "id": "c",
+                "text": "Où"
+              },
+              {
+                "id": "d",
+                "text": "Qui"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-l-heure-et-les-dates-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « La fête est à dix-huit heures. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "La fête est à dix-huit heures."
+              },
+              {
+                "id": "b",
+                "text": "La fête est en dix-huit heures."
+              },
+              {
+                "id": "c",
+                "text": "La fête est le dix-huit heures."
+              },
+              {
+                "id": "d",
+                "text": "La fête est de dix-huit heures."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-l-heure-et-les-dates-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Léa est née en octobre. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Léa est née à octobre."
+              },
+              {
+                "id": "b",
+                "text": "Léa est née en octobre."
+              },
+              {
+                "id": "c",
+                "text": "Léa est née le octobre."
+              },
+              {
+                "id": "d",
+                "text": "Léa est née de octobre."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-l-heure-et-les-dates-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Le lundi, j'ai cours de français. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "À lundi, j'ai cours de français."
+              },
+              {
+                "id": "b",
+                "text": "En lundi, j'ai cours de français."
+              },
+              {
+                "id": "c",
+                "text": "Le lundi, j'ai cours de français."
+              },
+              {
+                "id": "d",
+                "text": "De lundi, j'ai cours de français."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-l-heure-et-les-dates-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Quand est ton anniversaire ? » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Quand est ton anniversaire ?"
+              },
+              {
+                "id": "b",
+                "text": "Comment est ton anniversaire ?"
+              },
+              {
+                "id": "c",
+                "text": "Où est ton anniversaire ?"
+              },
+              {
+                "id": "d",
+                "text": "Qui est ton anniversaire ?"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « l'anniversaire » ?",
+        "prompt": "La fête est ___ dix-huit heures.",
         "options": [
-          "El cumpleaños",
-          "La fiesta",
-          "La hora",
-          "El minuto"
+          "à",
+          "en",
+          "le",
+          "de"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « le soir » ?",
+        "prompt": "Léa est née ___ octobre.",
         "options": [
-          "La mañana",
-          "La tarde",
-          "La noche",
-          "El mediodía"
+          "à",
+          "en",
+          "le",
+          "de"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « premier » ?",
+        "prompt": "___ lundi, j'ai cours de français.",
         "options": [
-          "Primero",
-          "Segundo",
-          "Tercero",
-          "Último"
+          "À",
+          "En",
+          "Le",
+          "De"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "___ est ton anniversaire ?",
+        "options": [
+          "Quand",
+          "Comment",
+          "Où",
+          "Qui"
         ]
       }
     ]
@@ -38311,90 +38173,106 @@
     ]
   },
   {
-    "slug": "french-a1-l-heure-et-les-dates-dialogue",
+    "slug": "french-a1-l-heure-et-les-dates-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "l-heure-et-les-dates",
-    "title": "Quelle heure est-il ?",
+    "title": "Les jours, les mois et l'heure",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 66,
-    "estimatedMinutes": 10,
-    "description": "Camila demande l'heure à Léa entre deux cours.",
-    "intro": "Entre deux cours, Camila demande l'heure à Léa dans le couloir.",
+    "orderIndex": 65,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire des jours de la semaine, des mois et de l'heure.",
+    "intro": "Vocabulaire des jours de la semaine, des mois et de l'heure.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Quelle heure est-il ?",
-      "Il est... heure(s).",
-      "À quelle heure... ?"
-    ],
-    "vocabulary": [],
-    "dialogue": [
+    "phrases": [],
+    "vocabulary": [
       {
-        "speaker": "Camila",
-        "line": "Léa, quelle heure est-il ?",
-        "translation": "Léa, ¿qué hora es?"
+        "word": "lundi, mardi, mercredi",
+        "translation": "lunes, martes, miércoles",
+        "example": "Le lundi, j'ai français."
       },
       {
-        "speaker": "Léa",
-        "line": "Il est dix heures et quart.",
-        "translation": "Son las diez y cuarto."
+        "word": "jeudi, vendredi",
+        "translation": "jueves, viernes",
+        "example": "Le vendredi, je suis content."
       },
       {
-        "speaker": "Camila",
-        "line": "Le prochain cours commence à quelle heure ?",
-        "translation": "¿A qué hora empieza la próxima clase?"
+        "word": "samedi, dimanche",
+        "translation": "sábado, domingo",
+        "example": "La fête est samedi."
       },
       {
-        "speaker": "Léa",
-        "line": "Il commence à dix heures et demie.",
-        "translation": "Empieza a las diez y media."
+        "word": "janvier, février, mars",
+        "translation": "enero, febrero, marzo",
+        "example": "Mon anniversaire est en mars."
       },
       {
-        "speaker": "Camila",
-        "line": "Merci ! On a encore quinze minutes.",
-        "translation": "¡Gracias! Todavía tenemos quince minutos."
+        "word": "l'heure",
+        "translation": "la hora",
+        "example": "Quelle heure est-il ?"
       },
       {
-        "speaker": "Léa",
-        "line": "Oui, allons à la cafétéria !",
-        "translation": "Sí, ¡vamos a la cafetería!"
+        "word": "la minute",
+        "translation": "el minuto",
+        "example": "Il reste dix minutes."
+      },
+      {
+        "word": "le matin / l'après-midi / le soir",
+        "translation": "la mañana / la tarde / la noche",
+        "example": "Le soir, je fais mes devoirs."
+      },
+      {
+        "word": "l'anniversaire",
+        "translation": "el cumpleaños",
+        "example": "C'est l'anniversaire de Léa."
+      },
+      {
+        "word": "la fête",
+        "translation": "la fiesta",
+        "example": "La fête commence à dix-huit heures."
+      },
+      {
+        "word": "premier / première",
+        "translation": "primero/a",
+        "example": "Le premier octobre."
       }
     ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle heure est-il au début du dialogue ?",
+        "prompt": "Que signifie « l'anniversaire » ?",
         "options": [
-          "Dix heures",
-          "Dix heures et quart",
-          "Dix heures et demie",
-          "Onze heures"
+          "El cumpleaños",
+          "La fiesta",
+          "La hora",
+          "El minuto"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "À quelle heure commence le prochain cours ?",
+        "prompt": "Que signifie « le soir » ?",
         "options": [
-          "Dix heures et quart",
-          "Dix heures et demie",
-          "Onze heures",
-          "Onze heures et demie"
+          "La mañana",
+          "La tarde",
+          "La noche",
+          "El mediodía"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Où vont Camila et Léa ?",
+        "prompt": "Que signifie « premier » ?",
         "options": [
-          "À la bibliothèque",
-          "À la cafétéria",
-          "Au gymnase",
-          "Chez Léa"
+          "Primero",
+          "Segundo",
+          "Tercero",
+          "Último"
         ]
       }
     ]
@@ -38640,88 +38518,90 @@
     ]
   },
   {
-    "slug": "french-a1-a-table-reading",
+    "slug": "french-a1-l-heure-et-les-dates-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "a-table",
-    "title": "Le dîner traditionnel français",
+    "skill": "dialogue",
+    "unitId": "l-heure-et-les-dates",
+    "title": "Quelle heure est-il ?",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 70,
+    "xpReward": 20,
+    "orderIndex": 66,
     "estimatedMinutes": 10,
-    "description": "Les habitudes du dîner en famille en France, en trois parties.",
-    "intro": "Les habitudes du dîner en famille en France, en trois parties.",
+    "description": "Camila demande l'heure à Léa entre deux cours.",
+    "intro": "Entre deux cours, Camila demande l'heure à Léa dans le couloir.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
+    "phrases": [
+      "Quelle heure est-il ?",
+      "Il est... heure(s).",
+      "À quelle heure... ?"
+    ],
     "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Le dîner traditionnel français",
-      "parts": [
-        "Dans beaucoup de familles françaises, le dîner est un moment important de la journée. Chaque soir, les membres de la famille mangent ensemble autour de la table. Un repas typique commence souvent par une entrée, puis un plat principal avec de la viande ou du poisson, des légumes et du riz ou des pâtes. « Tu veux du pain ? » demande-t-on souvent à table, parce que le pain accompagne presque tous les repas. Beaucoup d'enfants n'aiment pas beaucoup les légumes, mais ils adorent le fromage.",
-        "Après le plat principal, les Français mangent souvent du fromage et de la salade. « Tu veux de la salade ? » est une question courante. Certaines personnes prennent beaucoup de fromage, mais pas de salade du tout ! Pour le dessert, il y a souvent des fruits ou un gâteau. La France compte plus de mille variétés de fromages différentes, et le fromage reste un plat très apprécié à la fin du repas.",
-        "Après le repas, toute la famille aide souvent à débarrasser la table. Les enfants apprennent ainsi beaucoup de mots utiles : le pain, le fromage, les légumes, les fruits. Avant de manger, les Français disent toujours : « Bon appétit ! » et on répond « Merci, vous aussi ! » Ces repas en famille restent, pour beaucoup, le moment préféré de la journée, parce qu'on parle, on rit et on partage beaucoup de choses ensemble."
-      ],
-      "questions": [
-        "Que mange-t-on souvent avant le plat principal ?",
-        "Qu'est-ce que beaucoup d'enfants n'aiment pas ?",
-        "Combien de variétés de fromages compte la France ?",
-        "Que dit-on avant de manger ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "La famille se réunit pour le dîner.",
-          "On mange le plat principal.",
-          "On propose du fromage et de la salade.",
-          "Toute la famille aide à débarrasser la table."
-        ]
+    "dialogue": [
+      {
+        "speaker": "Camila",
+        "line": "Léa, quelle heure est-il ?",
+        "translation": "Léa, ¿qué hora es?"
       },
-      "text": "Dans beaucoup de familles françaises, le dîner est un moment important de la journée. Chaque soir, les membres de la famille mangent ensemble autour de la table. Un repas typique commence souvent par une entrée, puis un plat principal avec de la viande ou du poisson, des légumes et du riz ou des pâtes. « Tu veux du pain ? » demande-t-on souvent à table, parce que le pain accompagne presque tous les repas. Beaucoup d'enfants n'aiment pas beaucoup les légumes, mais ils adorent le fromage.\n\nAprès le plat principal, les Français mangent souvent du fromage et de la salade. « Tu veux de la salade ? » est une question courante. Certaines personnes prennent beaucoup de fromage, mais pas de salade du tout ! Pour le dessert, il y a souvent des fruits ou un gâteau. La France compte plus de mille variétés de fromages différentes, et le fromage reste un plat très apprécié à la fin du repas.\n\nAprès le repas, toute la famille aide souvent à débarrasser la table. Les enfants apprennent ainsi beaucoup de mots utiles : le pain, le fromage, les légumes, les fruits. Avant de manger, les Français disent toujours : « Bon appétit ! » et on répond « Merci, vous aussi ! » Ces repas en famille restent, pour beaucoup, le moment préféré de la journée, parce qu'on parle, on rit et on partage beaucoup de choses ensemble."
-    },
+      {
+        "speaker": "Léa",
+        "line": "Il est dix heures et quart.",
+        "translation": "Son las diez y cuarto."
+      },
+      {
+        "speaker": "Camila",
+        "line": "Le prochain cours commence à quelle heure ?",
+        "translation": "¿A qué hora empieza la próxima clase?"
+      },
+      {
+        "speaker": "Léa",
+        "line": "Il commence à dix heures et demie.",
+        "translation": "Empieza a las diez y media."
+      },
+      {
+        "speaker": "Camila",
+        "line": "Merci ! On a encore quinze minutes.",
+        "translation": "¡Gracias! Todavía tenemos quince minutos."
+      },
+      {
+        "speaker": "Léa",
+        "line": "Oui, allons à la cafétéria !",
+        "translation": "Sí, ¡vamos a la cafetería!"
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que mange-t-on souvent avant le plat principal ?",
+        "prompt": "Quelle heure est-il au début du dialogue ?",
         "options": [
-          "Une entrée",
-          "Un dessert",
-          "Du café",
-          "Rien"
+          "Dix heures",
+          "Dix heures et quart",
+          "Dix heures et demie",
+          "Onze heures"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Qu'est-ce que beaucoup d'enfants n'aiment pas ?",
+        "prompt": "À quelle heure commence le prochain cours ?",
         "options": [
-          "Le fromage",
-          "Les légumes",
-          "Les fruits",
-          "Le pain"
+          "Dix heures et quart",
+          "Dix heures et demie",
+          "Onze heures",
+          "Onze heures et demie"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Combien de variétés de fromages compte la France ?",
+        "prompt": "Où vont Camila et Léa ?",
         "options": [
-          "Une centaine",
-          "Plus de mille",
-          "Dix",
-          "Cinquante"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Que dit-on avant de manger ?",
-        "options": [
-          "Au revoir",
-          "Bon appétit",
-          "À bientôt",
-          "Bonne nuit"
+          "À la bibliothèque",
+          "À la cafétéria",
+          "Au gymnase",
+          "Chez Léa"
         ]
       }
     ]
@@ -39217,268 +39097,96 @@
     ]
   },
   {
-    "slug": "french-a1-a-table-listening",
+    "slug": "french-a1-a-table-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "a-table",
-    "title": "Un dîner chez les Lambert",
+    "title": "Serena Williams, une championne de tennis",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 71,
+    "orderIndex": 70,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Madame Lambert, Camila et Léa qui parlent du petit-déjeuner.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Tu veux... ?",
-      "Je voudrais...",
-      "Un peu, s'il vous plaît.",
-      "Je n'aime pas..."
-    ],
-    "vocabulary": [
-      {
-        "word": "famille",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Lambert",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "prépare",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "dîner",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "spécial",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Madame",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Ce soir, la famille Lambert prépare un dîner spécial. Madame Lambert cuisine du poulet, des légumes et du riz. Monsieur Lambert prépare de la salade et Camila met du pain sur la table. Paul veut du jus d’orange, mais Léa préfère de l’eau. Camila dit qu’elle voudrait un peu de riz et du poulet. Elle aime beaucoup les légumes, mais elle préfère les carottes. Après le repas, tout le monde mange de la tarte aux pommes. Camila adore ce dessert. Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Un dîner chez les Lambert",
-      "mainTranscript": "Ce soir, la famille Lambert prépare un dîner spécial. Madame Lambert cuisine du poulet, des légumes et du riz. Monsieur Lambert prépare de la salade et Camila met du pain sur la table. Paul veut du jus d’orange, mais Léa préfère de l’eau. Camila dit qu’elle voudrait un peu de riz et du poulet. Elle aime beaucoup les légumes, mais elle préfère les carottes. Après le repas, tout le monde mange de la tarte aux pommes. Camila adore ce dessert. Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Ce soir, la famille Lambert prépare un dîner spécial."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Madame Lambert cuisine du poulet, des légumes et du riz."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Paul veut du jus d’orange, mais Léa préfère de l’eau."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Camila dit qu’elle voudrait un peu de riz et du poulet."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Elle aime beaucoup les légumes, mais elle préfère les carottes."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Après le repas, tout le monde mange de la tarte aux pommes."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Camila adore ce dessert."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas."
-        }
+    "reading": {
+      "title": "Serena Williams, une championne de tennis",
+      "parts": [
+        "Serena Williams est née aux États-Unis en 1981. Elle commence le tennis très jeune avec sa sœur Venus.",
+        "Les entraînements demandent beaucoup d’énergie. Serena suit une alimentation saine et mange des fruits, des légumes et des céréales.",
+        "Elle gagne 23 titres du Grand Chelem en simple. Sa carrière inspire de nombreux sportifs dans le monde."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "famille",
-          "Lambert",
-          "prépare",
-          "dîner",
-          "spécial",
-          "Madame"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-a-table-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Un dîner chez les Lambert » ? “Ce soir la…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ce soir, la famille Lambert prépare un dîner spécial."
-              },
-              {
-                "id": "o2",
-                "text": "Madame Lambert cuisine du poulet, des légumes et du riz."
-              },
-              {
-                "id": "o3",
-                "text": "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
-              },
-              {
-                "id": "o4",
-                "text": "Paul veut du jus d’orange, mais Léa préfère de l’eau."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Un dîner chez les Lambert » ? “Paul veut du jus…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ce soir, la famille Lambert prépare un dîner spécial."
-              },
-              {
-                "id": "o2",
-                "text": "Paul veut du jus d’orange, mais Léa préfère de l’eau."
-              },
-              {
-                "id": "o3",
-                "text": "Madame Lambert cuisine du poulet, des légumes et du riz."
-              },
-              {
-                "id": "o4",
-                "text": "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Un dîner chez les Lambert » ? “Elle aime beaucoup les…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ce soir, la famille Lambert prépare un dîner spécial."
-              },
-              {
-                "id": "o2",
-                "text": "Madame Lambert cuisine du poulet, des légumes et du riz."
-              },
-              {
-                "id": "o3",
-                "text": "Elle aime beaucoup les légumes, mais elle préfère les carottes."
-              },
-              {
-                "id": "o4",
-                "text": "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Un dîner chez les Lambert » ? “Elle remercie la famille et…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ce soir, la famille Lambert prépare un dîner spécial."
-              },
-              {
-                "id": "o2",
-                "text": "Madame Lambert cuisine du poulet, des légumes et du riz."
-              },
-              {
-                "id": "o3",
-                "text": "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
-              },
-              {
-                "id": "o4",
-                "text": "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas."
-              }
-            ]
-          }
+      "questions": [
+        "Où Serena Williams est-elle née ?",
+        "Avec qui commence-t-elle le tennis ?",
+        "Quels aliments mange-t-elle ?",
+        "Combien de titres du Grand Chelem gagne-t-elle ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "La famille se réunit pour le dîner.",
+          "On mange le plat principal.",
+          "On propose du fromage et de la salade.",
+          "Toute la famille aide à débarrasser la table."
         ]
       },
-      "grammarTest": null
+      "text": "Serena Williams est née aux États-Unis en 1981. Elle commence le tennis très jeune avec sa sœur Venus.\n\nLes entraînements demandent beaucoup d’énergie. Serena suit une alimentation saine et mange des fruits, des légumes et des céréales.\n\nElle gagne 23 titres du Grand Chelem en simple. Sa carrière inspire de nombreux sportifs dans le monde.",
+      "illustration": {
+        "alt": "Serena Williams sur un court de tennis"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Un dîner chez les Lambert » ? “Ce soir la…”",
+        "prompt": "Où Serena Williams est-elle née ?",
         "options": [
-          "Ce soir, la famille Lambert prépare un dîner spécial.",
-          "Madame Lambert cuisine du poulet, des légumes et du riz.",
-          "Monsieur Lambert prépare de la salade et Camila met du pain sur la table.",
-          "Paul veut du jus d’orange, mais Léa préfère de l’eau."
-        ]
+          "Aux États-Unis",
+          "En France",
+          "Au Canada",
+          "En Espagne"
+        ],
+        "evidence": "Serena Williams est née aux États-Unis en 1981. Elle commence le tennis très jeune avec sa sœur Venus. Les entraînements demandent beaucoup d’énergie. Serena suit une alimentation saine et mange des fruits, des légumes et des céréales. Elle gagne 23 titres du Grand Chelem en simple. Sa carrière inspire de nombreux sportifs dans le monde."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Un dîner chez les Lambert » ? “Paul veut du jus…”",
+        "prompt": "Avec qui commence-t-elle le tennis ?",
         "options": [
-          "Ce soir, la famille Lambert prépare un dîner spécial.",
-          "Paul veut du jus d’orange, mais Léa préfère de l’eau.",
-          "Madame Lambert cuisine du poulet, des légumes et du riz.",
-          "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
-        ]
+          "Avec sa sœur Venus",
+          "Avec Zidane",
+          "Avec sa mère seulement",
+          "Avec Mbappé"
+        ],
+        "evidence": "Serena Williams est née aux États-Unis en 1981. Elle commence le tennis très jeune avec sa sœur Venus. Les entraînements demandent beaucoup d’énergie. Serena suit une alimentation saine et mange des fruits, des légumes et des céréales. Elle gagne 23 titres du Grand Chelem en simple. Sa carrière inspire de nombreux sportifs dans le monde."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Un dîner chez les Lambert » ? “Elle aime beaucoup les…”",
+        "prompt": "Quels aliments mange-t-elle ?",
         "options": [
-          "Ce soir, la famille Lambert prépare un dîner spécial.",
-          "Madame Lambert cuisine du poulet, des légumes et du riz.",
-          "Elle aime beaucoup les légumes, mais elle préfère les carottes.",
-          "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
-        ]
+          "Des fruits, des légumes et des céréales",
+          "Seulement des bonbons",
+          "Uniquement du chocolat",
+          "Rien avant les matchs"
+        ],
+        "evidence": "Serena Williams est née aux États-Unis en 1981. Elle commence le tennis très jeune avec sa sœur Venus. Les entraînements demandent beaucoup d’énergie. Serena suit une alimentation saine et mange des fruits, des légumes et des céréales. Elle gagne 23 titres du Grand Chelem en simple. Sa carrière inspire de nombreux sportifs dans le monde."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Un dîner chez les Lambert » ? “Elle remercie la famille et…”",
+        "prompt": "Combien de titres du Grand Chelem gagne-t-elle ?",
         "options": [
-          "Ce soir, la famille Lambert prépare un dîner spécial.",
-          "Madame Lambert cuisine du poulet, des légumes et du riz.",
-          "Monsieur Lambert prépare de la salade et Camila met du pain sur la table.",
-          "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas."
-        ]
+          "23",
+          "5",
+          "10",
+          "35"
+        ],
+        "evidence": "Serena Williams est née aux États-Unis en 1981. Elle commence le tennis très jeune avec sa sœur Venus. Les entraînements demandent beaucoup d’énergie. Serena suit une alimentation saine et mange des fruits, des légumes et des céréales. Elle gagne 23 titres du Grand Chelem en simple. Sa carrière inspire de nombreux sportifs dans le monde."
       }
     ]
   },
@@ -40705,54 +40413,268 @@
     ]
   },
   {
-    "slug": "french-a1-a-table-speaking",
+    "slug": "french-a1-a-table-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "a-table",
-    "title": "Commande ton repas",
+    "title": "Un dîner chez les Lambert",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 72,
-    "estimatedMinutes": 8,
-    "description": "Commande un repas à voix haute avec « je voudrais ».",
-    "intro": "Commande un repas à voix haute avec « je voudrais ».",
-    "mission": "Commande un repas à voix haute avec « je voudrais » et dis ce que tu aimes ou n'aimes pas.",
+    "xpReward": 25,
+    "orderIndex": 71,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Madame Lambert, Camila et Léa qui parlent du petit-déjeuner.",
+    "mission": "",
     "grammar": "",
     "phrases": [
+      "Tu veux... ?",
       "Je voudrais...",
-      "J'aime / je n'aime pas...",
-      "Un peu de..."
+      "Un peu, s'il vous plaît.",
+      "Je n'aime pas..."
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Je voudrais du poulet et des légumes, s'il vous plaît.",
-        "translation": "Quisiera pollo y verduras, por favor."
+        "word": "famille",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Serveur",
-        "line": "Très bien. Et pour boire ?",
-        "translation": "Muy bien. ¿Y para beber?"
+        "word": "Lambert",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Un jus d'orange, merci.",
-        "translation": "Un jugo de naranja, gracias."
+        "word": "prépare",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "dîner",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "spécial",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Madame",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Ce soir, la famille Lambert prépare un dîner spécial. Madame Lambert cuisine du poulet, des légumes et du riz. Monsieur Lambert prépare de la salade et Camila met du pain sur la table. Paul veut du jus d’orange, mais Léa préfère de l’eau. Camila dit qu’elle voudrait un peu de riz et du poulet. Elle aime beaucoup les légumes, mais elle préfère les carottes. Après le repas, tout le monde mange de la tarte aux pommes. Camila adore ce dessert. Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Un dîner chez les Lambert",
+      "mainTranscript": "Ce soir, la famille Lambert prépare un dîner spécial. Madame Lambert cuisine du poulet, des légumes et du riz. Monsieur Lambert prépare de la salade et Camila met du pain sur la table. Paul veut du jus d’orange, mais Léa préfère de l’eau. Camila dit qu’elle voudrait un peu de riz et du poulet. Elle aime beaucoup les légumes, mais elle préfère les carottes. Après le repas, tout le monde mange de la tarte aux pommes. Camila adore ce dessert. Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Ce soir, la famille Lambert prépare un dîner spécial."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Madame Lambert cuisine du poulet, des légumes et du riz."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Paul veut du jus d’orange, mais Léa préfère de l’eau."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Camila dit qu’elle voudrait un peu de riz et du poulet."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Elle aime beaucoup les légumes, mais elle préfère les carottes."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Après le repas, tout le monde mange de la tarte aux pommes."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Camila adore ce dessert."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "famille",
+          "Lambert",
+          "prépare",
+          "dîner",
+          "spécial",
+          "Madame"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-a-table-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ce soir, la famille Lambert prépare un dîner spécial."
+              },
+              {
+                "id": "o2",
+                "text": "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas."
+              },
+              {
+                "id": "o3",
+                "text": "Camila adore ce dessert."
+              },
+              {
+                "id": "o4",
+                "text": "Après le repas, tout le monde mange de la tarte aux pommes."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas."
+              },
+              {
+                "id": "o2",
+                "text": "Camila adore ce dessert."
+              },
+              {
+                "id": "o3",
+                "text": "Après le repas, tout le monde mange de la tarte aux pommes."
+              },
+              {
+                "id": "o4",
+                "text": "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Madame Lambert cuisine du poulet, des légumes et du riz."
+              },
+              {
+                "id": "o2",
+                "text": "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
+              },
+              {
+                "id": "o3",
+                "text": "Elle aime beaucoup les légumes, mais elle préfère les carottes."
+              },
+              {
+                "id": "o4",
+                "text": "Ce soir, la famille Lambert prépare un dîner spécial."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
+              },
+              {
+                "id": "o2",
+                "text": "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas."
+              },
+              {
+                "id": "o3",
+                "text": "Ce soir, la famille Lambert prépare un dîner spécial."
+              },
+              {
+                "id": "o4",
+                "text": "Madame Lambert cuisine du poulet, des légumes et du riz."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Commande un repas à voix haute avec « je voudrais »."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Ce soir, la famille Lambert prépare un dîner spécial.",
+          "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas.",
+          "Camila adore ce dessert.",
+          "Après le repas, tout le monde mange de la tarte aux pommes."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Dis à un(e) camarade trois aliments que tu aimes et un que tu n'aimes pas."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas.",
+          "Camila adore ce dessert.",
+          "Après le repas, tout le monde mange de la tarte aux pommes.",
+          "Monsieur Lambert prépare de la salade et Camila met du pain sur la table."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Madame Lambert cuisine du poulet, des légumes et du riz.",
+          "Monsieur Lambert prépare de la salade et Camila met du pain sur la table.",
+          "Elle aime beaucoup les légumes, mais elle préfère les carottes.",
+          "Ce soir, la famille Lambert prépare un dîner spécial."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Monsieur Lambert prépare de la salade et Camila met du pain sur la table.",
+          "Elle remercie la famille et dit qu’elle veut apprendre à préparer ce repas.",
+          "Ce soir, la famille Lambert prépare un dîner spécial.",
+          "Madame Lambert cuisine du poulet, des légumes et du riz."
+        ]
       }
     ]
   },
@@ -41054,31 +40976,41 @@
     ]
   },
   {
-    "slug": "french-a1-a-table-writing",
+    "slug": "french-a1-a-table-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "a-table",
-    "title": "Écris ton menu préféré",
+    "title": "Commande ton repas",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 73,
-    "estimatedMinutes": 12,
-    "description": "Décris ton repas préféré.",
-    "intro": "Décris ton repas préféré.",
-    "mission": "Décris ton repas préféré en 30 à 40 mots, avec des articles partitifs (du, de la, des).",
+    "xpReward": 20,
+    "orderIndex": 72,
+    "estimatedMinutes": 8,
+    "description": "Commande un repas à voix haute avec « je voudrais ».",
+    "intro": "Commande un repas à voix haute avec « je voudrais ».",
+    "mission": "Commande un repas à voix haute avec « je voudrais » et dis ce que tu aimes ou n'aimes pas.",
     "grammar": "",
     "phrases": [
-      "Je mange...",
-      "J'aime...",
-      "Il y a du/de la/des..."
+      "Je voudrais...",
+      "J'aime / je n'aime pas...",
+      "Un peu de..."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Mon repas préféré, c'est le poulet avec du riz et des légumes. Pour le dessert, je préfère les fruits.",
-        "translation": "Mi comida favorita es el pollo con arroz y verduras. De postre, prefiero la fruta."
+        "speaker": "Toi",
+        "line": "Je voudrais du poulet et des légumes, s'il vous plaît.",
+        "translation": "Quisiera pollo y verduras, por favor."
+      },
+      {
+        "speaker": "Serveur",
+        "line": "Très bien. Et pour boire ?",
+        "translation": "Muy bien. ¿Y para beber?"
+      },
+      {
+        "speaker": "Toi",
+        "line": "Un jus d'orange, merci.",
+        "translation": "Un jugo de naranja, gracias."
       }
     ],
     "reading": null,
@@ -41086,8 +41018,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Décris ton repas préféré (30 à 40 mots) avec au moins deux articles partitifs."
+        "type": "speaking",
+        "prompt": "Commande un repas à voix haute avec « je voudrais »."
+      },
+      {
+        "type": "practice",
+        "prompt": "Dis à un(e) camarade trois aliments que tu aimes et un que tu n'aimes pas."
       }
     ]
   },
@@ -41344,283 +41280,40 @@
     ]
   },
   {
-    "slug": "french-a1-a-table-grammar",
+    "slug": "french-a1-a-table-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "a-table",
-    "title": "Les articles partitifs et vouloir",
+    "title": "Écris ton menu préféré",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 74,
-    "estimatedMinutes": 8,
-    "description": "Du/de la/de l'/des, aimer/adorer/préférer, vouloir et je voudrais.",
-    "intro": "Du/de la/de l'/des, aimer/adorer/préférer, vouloir et je voudrais.",
-    "mission": "",
-    "grammar": "Les articles partitifs indiquent une quantité non précisée : du pain (masculin), de la salade (féminin), de l'eau (devant une voyelle), des fruits (pluriel). Avec aimer, adorer, préférer, on utilise l'article défini pour parler en général : « J'aime le fromage. » « Je préfère les fruits. » Le verbe vouloir : je veux, tu veux, il/elle veut, nous voulons, vous voulez, ils/elles veulent. Pour être poli, on utilise je voudrais : « Je voudrais du pain, s'il vous plaît. » À la forme négative, du/de la/des deviennent simplement de : « Je ne veux pas de salade. »",
+    "xpReward": 25,
+    "orderIndex": 73,
+    "estimatedMinutes": 12,
+    "description": "Décris ton repas préféré.",
+    "intro": "Décris ton repas préféré.",
+    "mission": "Décris ton repas préféré en 30 à 40 mots, avec des articles partitifs (du, de la, des).",
+    "grammar": "",
     "phrases": [
-      "Du/de la/des...",
-      "J'aime le/la/les...",
-      "Je voudrais...",
-      "Je ne veux pas de..."
+      "Je mange...",
+      "J'aime...",
+      "Il y a du/de la/des..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Mon repas préféré, c'est le poulet avec du riz et des légumes. Pour le dessert, je préfère les fruits.",
+        "translation": "Mi comida favorita es el pollo con arroz y verduras. De postre, prefiero la fruta."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-a-table-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-a-table-grammar-q1",
-            "type": "mcq",
-            "prompt": "Je voudrais ___ pain, s'il vous plaît.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "b",
-                "text": "du"
-              },
-              {
-                "id": "a",
-                "text": "un"
-              },
-              {
-                "id": "c",
-                "text": "de la"
-              },
-              {
-                "id": "d",
-                "text": "des"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-table-grammar-q2",
-            "type": "mcq",
-            "prompt": "Léa adore ___ fromage.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "un"
-              },
-              {
-                "id": "b",
-                "text": "le"
-              },
-              {
-                "id": "c",
-                "text": "du"
-              },
-              {
-                "id": "d",
-                "text": "de la"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-table-grammar-q3",
-            "type": "mcq",
-            "prompt": "Tu ___ de la salade ?",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "b",
-                "text": "veut"
-              },
-              {
-                "id": "c",
-                "text": "voulons"
-              },
-              {
-                "id": "a",
-                "text": "veux"
-              },
-              {
-                "id": "d",
-                "text": "voulez"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-table-grammar-q4",
-            "type": "mcq",
-            "prompt": "Je ne veux pas ___ légumes.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "des"
-              },
-              {
-                "id": "c",
-                "text": "du"
-              },
-              {
-                "id": "d",
-                "text": "les"
-              },
-              {
-                "id": "b",
-                "text": "de"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-table-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Je voudrais un pain, s'il vous plaît. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Je voudrais du pain, s'il vous plaît."
-              },
-              {
-                "id": "a",
-                "text": "Je voudrais un pain, s'il vous plaît."
-              },
-              {
-                "id": "c",
-                "text": "Je voudrais de la pain, s'il vous plaît."
-              },
-              {
-                "id": "d",
-                "text": "Je voudrais des pain, s'il vous plaît."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-table-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Léa adore un fromage. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Léa adore un fromage."
-              },
-              {
-                "id": "b",
-                "text": "Léa adore le fromage."
-              },
-              {
-                "id": "c",
-                "text": "Léa adore du fromage."
-              },
-              {
-                "id": "d",
-                "text": "Léa adore de la fromage."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-table-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Tu veut de la salade ? » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Tu veut de la salade ?"
-              },
-              {
-                "id": "c",
-                "text": "Tu voulons de la salade ?"
-              },
-              {
-                "id": "a",
-                "text": "Tu veux de la salade ?"
-              },
-              {
-                "id": "d",
-                "text": "Tu voulez de la salade ?"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-a-table-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Je ne veux pas des légumes. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Je ne veux pas des légumes."
-              },
-              {
-                "id": "c",
-                "text": "Je ne veux pas du légumes."
-              },
-              {
-                "id": "d",
-                "text": "Je ne veux pas les légumes."
-              },
-              {
-                "id": "b",
-                "text": "Je ne veux pas de légumes."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Les articles partitifs et vouloir",
-        "definition": "Les articles partitifs indiquent une quantité non précisée : du pain (masculin), de la salade (féminin), de l'eau (devant une voyelle), des fruits (pluriel). Avec aimer, adorer, préférer, on utilise l'article défini pour parler en général : « J'aime le fromage. » « Je préfère les fruits. » Le verbe vouloir : je veux, tu veux, il/elle veut, nous voulons, vous voulez, ils/elles veulent. Pour être poli, on utilise je voudrais : « Je voudrais du pain, s'il vous plaît. » À la forme négative, du/de la/des deviennent simplement de : « Je ne veux pas de salade. »",
-        "structure": "Forme à observer : Les articles partitifs et vouloir. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Du/de la/de l'/des, aimer/adorer/préférer, vouloir et je voudrais.",
-        "examples": [
-          "Je voudrais du pain, s'il vous plaît.",
-          "Léa adore le fromage.",
-          "Tu veux de la salade ?",
-          "Je ne veux pas de légumes."
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "Je voudrais ___ pain, s'il vous plaît.",
-        "options": [
-          "un",
-          "du",
-          "de la",
-          "des"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Léa adore ___ fromage.",
-        "options": [
-          "un",
-          "le",
-          "du",
-          "de la"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Tu ___ de la salade ?",
-        "options": [
-          "veux",
-          "veut",
-          "voulons",
-          "voulez"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Je ne veux pas ___ légumes.",
-        "options": [
-          "des",
-          "de",
-          "du",
-          "les"
-        ]
+        "type": "writing",
+        "prompt": "Décris ton repas préféré (30 à 40 mots) avec au moins deux articles partitifs."
       }
     ]
   },
@@ -43224,126 +42917,270 @@
     ]
   },
   {
-    "slug": "french-a1-a-table-vocabulary",
+    "slug": "french-a1-a-table-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "a-table",
-    "title": "La nourriture",
+    "title": "Les articles partitifs et vouloir",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 75,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire des repas et de la nourriture.",
-    "intro": "Vocabulaire des repas et de la nourriture.",
+    "orderIndex": 74,
+    "estimatedMinutes": 8,
+    "description": "Du/de la/de l'/des, aimer/adorer/préférer, vouloir et je voudrais.",
+    "intro": "Du/de la/de l'/des, aimer/adorer/préférer, vouloir et je voudrais.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "le pain",
-        "translation": "el pan",
-        "example": "J'adore le pain français."
-      },
-      {
-        "word": "le fromage",
-        "translation": "el queso",
-        "example": "Léa adore le fromage."
-      },
-      {
-        "word": "les légumes",
-        "translation": "las verduras",
-        "example": "Léa n'aime pas les légumes."
-      },
-      {
-        "word": "les fruits",
-        "translation": "las frutas",
-        "example": "Je préfère les fruits."
-      },
-      {
-        "word": "le riz",
-        "translation": "el arroz",
-        "example": "Il y a du riz ce soir."
-      },
-      {
-        "word": "le poulet",
-        "translation": "el pollo",
-        "example": "Monsieur Lambert prépare du poulet."
-      },
-      {
-        "word": "la salade",
-        "translation": "la ensalada",
-        "example": "Léa ne prend pas de salade."
-      },
-      {
-        "word": "le dessert",
-        "translation": "el postre",
-        "example": "Pour le dessert, il y a un gâteau."
-      },
-      {
-        "word": "le sucre",
-        "translation": "el azúcar",
-        "example": "Je n'aime pas trop le sucre."
-      },
-      {
-        "word": "la confiture",
-        "translation": "la mermelada",
-        "example": "Tu veux de la confiture ?"
-      },
-      {
-        "word": "avoir faim",
-        "translation": "tener hambre",
-        "example": "J'ai faim, on mange ?"
-      },
-      {
-        "word": "avoir soif",
-        "translation": "tener sed",
-        "example": "Léa a soif."
-      },
-      {
-        "word": "bon appétit",
-        "translation": "buen provecho",
-        "example": "Bon appétit à tous !"
-      },
-      {
-        "word": "délicieux / délicieuse",
-        "translation": "delicioso/a",
-        "example": "Ce plat est délicieux."
-      }
+    "grammar": "Les articles partitifs indiquent une quantité non précisée : du pain (masculin), de la salade (féminin), de l'eau (devant une voyelle), des fruits (pluriel). Avec aimer, adorer, préférer, on utilise l'article défini pour parler en général : « J'aime le fromage. » « Je préfère les fruits. » Le verbe vouloir : je veux, tu veux, il/elle veut, nous voulons, vous voulez, ils/elles veulent. Pour être poli, on utilise je voudrais : « Je voudrais du pain, s'il vous plaît. » À la forme négative, du/de la/des deviennent simplement de : « Je ne veux pas de salade. »",
+    "phrases": [
+      "Du/de la/des...",
+      "J'aime le/la/les...",
+      "Je voudrais...",
+      "Je ne veux pas de..."
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-a-table-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-a-table-grammar-q1",
+            "type": "mcq",
+            "prompt": "Je voudrais ___ pain, s'il vous plaît.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "un"
+              },
+              {
+                "id": "b",
+                "text": "de la"
+              },
+              {
+                "id": "c",
+                "text": "du"
+              },
+              {
+                "id": "d",
+                "text": "des"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-table-grammar-q2",
+            "type": "mcq",
+            "prompt": "Léa adore ___ fromage.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "un"
+              },
+              {
+                "id": "b",
+                "text": "le"
+              },
+              {
+                "id": "c",
+                "text": "du"
+              },
+              {
+                "id": "d",
+                "text": "de la"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-table-grammar-q3",
+            "type": "mcq",
+            "prompt": "Tu ___ de la salade ?",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "veut"
+              },
+              {
+                "id": "b",
+                "text": "voulons"
+              },
+              {
+                "id": "c",
+                "text": "veux"
+              },
+              {
+                "id": "d",
+                "text": "voulez"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-table-grammar-q4",
+            "type": "mcq",
+            "prompt": "Je ne veux pas ___ légumes.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "des"
+              },
+              {
+                "id": "b",
+                "text": "du"
+              },
+              {
+                "id": "c",
+                "text": "les"
+              },
+              {
+                "id": "d",
+                "text": "de"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-table-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Je voudrais du pain, s'il vous plaît. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Je voudrais un pain, s'il vous plaît."
+              },
+              {
+                "id": "b",
+                "text": "Je voudrais du pain, s'il vous plaît."
+              },
+              {
+                "id": "c",
+                "text": "Je voudrais de la pain, s'il vous plaît."
+              },
+              {
+                "id": "d",
+                "text": "Je voudrais des pain, s'il vous plaît."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-table-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Léa adore le fromage. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Léa adore un fromage."
+              },
+              {
+                "id": "b",
+                "text": "Léa adore le fromage."
+              },
+              {
+                "id": "c",
+                "text": "Léa adore du fromage."
+              },
+              {
+                "id": "d",
+                "text": "Léa adore de la fromage."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-table-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Tu veux de la salade ? » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tu veux de la salade ?"
+              },
+              {
+                "id": "b",
+                "text": "Tu veut de la salade ?"
+              },
+              {
+                "id": "c",
+                "text": "Tu voulons de la salade ?"
+              },
+              {
+                "id": "d",
+                "text": "Tu voulez de la salade ?"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-a-table-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Je ne veux pas de légumes. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Je ne veux pas des légumes."
+              },
+              {
+                "id": "b",
+                "text": "Je ne veux pas de légumes."
+              },
+              {
+                "id": "c",
+                "text": "Je ne veux pas du légumes."
+              },
+              {
+                "id": "d",
+                "text": "Je ne veux pas les légumes."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « le fromage » ?",
+        "prompt": "Je voudrais ___ pain, s'il vous plaît.",
         "options": [
-          "El pan",
-          "El queso",
-          "El arroz",
-          "El pollo"
+          "un",
+          "du",
+          "de la",
+          "des"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « avoir faim » ?",
+        "prompt": "Léa adore ___ fromage.",
         "options": [
-          "Tener sed",
-          "Tener hambre",
-          "Tener frío",
-          "Tener sueño"
+          "un",
+          "le",
+          "du",
+          "de la"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « délicieux » ?",
+        "prompt": "Tu ___ de la salade ?",
         "options": [
-          "Delicioso",
-          "Feo",
-          "Frío",
-          "Caro"
+          "veux",
+          "veut",
+          "voulons",
+          "voulez"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Je ne veux pas ___ légumes.",
+        "options": [
+          "des",
+          "de",
+          "du",
+          "les"
         ]
       }
     ]
@@ -44745,91 +44582,126 @@
     ]
   },
   {
-    "slug": "french-a1-a-table-dialogue",
+    "slug": "french-a1-a-table-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "a-table",
-    "title": "Au café",
+    "title": "La nourriture",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 76,
-    "estimatedMinutes": 10,
-    "description": "Camila et Léa commandent une pâtisserie au café après les cours.",
-    "intro": "Camila et Léa vont au café après les cours pour goûter une pâtisserie française.",
+    "orderIndex": 75,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire des repas et de la nourriture.",
+    "intro": "Vocabulaire des repas et de la nourriture.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Je voudrais...",
-      "Qu'est-ce que vous voulez ?",
-      "C'est tout ?",
-      "C'est délicieux."
-    ],
-    "vocabulary": [],
-    "dialogue": [
+    "phrases": [],
+    "vocabulary": [
       {
-        "speaker": "Serveur",
-        "line": "Bonjour ! Qu'est-ce que vous voulez ?",
-        "translation": "Hola. ¿Qué desean?"
+        "word": "le pain",
+        "translation": "el pan",
+        "example": "J'adore le pain français."
       },
       {
-        "speaker": "Léa",
-        "line": "Je voudrais un croissant et un jus d'orange, s'il vous plaît.",
-        "translation": "Quisiera un cruasán y un jugo de naranja, por favor."
+        "word": "le fromage",
+        "translation": "el queso",
+        "example": "Léa adore le fromage."
       },
       {
-        "speaker": "Camila",
-        "line": "Pour moi, je voudrais un pain au chocolat et un thé.",
-        "translation": "Para mí, quisiera un pan de chocolate y un té."
+        "word": "les légumes",
+        "translation": "las verduras",
+        "example": "Léa n'aime pas les légumes."
       },
       {
-        "speaker": "Serveur",
-        "line": "Très bien. C'est tout ?",
-        "translation": "Muy bien. ¿Eso es todo?"
+        "word": "les fruits",
+        "translation": "las frutas",
+        "example": "Je préfère les fruits."
       },
       {
-        "speaker": "Léa",
-        "line": "Oui, merci beaucoup.",
-        "translation": "Sí, muchas gracias."
+        "word": "le riz",
+        "translation": "el arroz",
+        "example": "Il y a du riz ce soir."
       },
       {
-        "speaker": "Camila",
-        "line": "C'est délicieux, ce café !",
-        "translation": "¡Este café es delicioso!"
+        "word": "le poulet",
+        "translation": "el pollo",
+        "example": "Monsieur Lambert prépare du poulet."
+      },
+      {
+        "word": "la salade",
+        "translation": "la ensalada",
+        "example": "Léa ne prend pas de salade."
+      },
+      {
+        "word": "le dessert",
+        "translation": "el postre",
+        "example": "Pour le dessert, il y a un gâteau."
+      },
+      {
+        "word": "le sucre",
+        "translation": "el azúcar",
+        "example": "Je n'aime pas trop le sucre."
+      },
+      {
+        "word": "la confiture",
+        "translation": "la mermelada",
+        "example": "Tu veux de la confiture ?"
+      },
+      {
+        "word": "avoir faim",
+        "translation": "tener hambre",
+        "example": "J'ai faim, on mange ?"
+      },
+      {
+        "word": "avoir soif",
+        "translation": "tener sed",
+        "example": "Léa a soif."
+      },
+      {
+        "word": "bon appétit",
+        "translation": "buen provecho",
+        "example": "Bon appétit à tous !"
+      },
+      {
+        "word": "délicieux / délicieuse",
+        "translation": "delicioso/a",
+        "example": "Ce plat est délicieux."
       }
     ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Qu'est-ce que Léa commande ?",
+        "prompt": "Que signifie « le fromage » ?",
         "options": [
-          "Un pain au chocolat",
-          "Un croissant et un jus d'orange",
-          "Une salade",
-          "Un café"
+          "El pan",
+          "El queso",
+          "El arroz",
+          "El pollo"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Qu'est-ce que Camila commande ?",
+        "prompt": "Que signifie « avoir faim » ?",
         "options": [
-          "Un croissant et un thé",
-          "Un pain au chocolat et un thé",
-          "Une salade et de l'eau",
-          "Un jus d'orange"
+          "Tener sed",
+          "Tener hambre",
+          "Tener frío",
+          "Tener sueño"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Comment Camila trouve-t-elle le café ?",
+        "prompt": "Que signifie « délicieux » ?",
         "options": [
-          "Mauvais",
-          "Délicieux",
-          "Trop cher",
-          "Fermé"
+          "Delicioso",
+          "Feo",
+          "Frío",
+          "Caro"
         ]
       }
     ]
@@ -45075,88 +44947,91 @@
     ]
   },
   {
-    "slug": "french-a1-chez-moi-reading",
+    "slug": "french-a1-a-table-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "chez-moi",
-    "title": "La chambre de Van Gogh à Arles",
+    "skill": "dialogue",
+    "unitId": "a-table",
+    "title": "Au café",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 80,
+    "xpReward": 20,
+    "orderIndex": 76,
     "estimatedMinutes": 10,
-    "description": "La célèbre chambre peinte par Vincent van Gogh, à Arles, en trois parties.",
-    "intro": "La célèbre chambre peinte par Vincent van Gogh, à Arles, en trois parties.",
+    "description": "Camila et Léa commandent une pâtisserie au café après les cours.",
+    "intro": "Camila et Léa vont au café après les cours pour goûter une pâtisserie française.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
+    "phrases": [
+      "Je voudrais...",
+      "Qu'est-ce que vous voulez ?",
+      "C'est tout ?",
+      "C'est délicieux."
+    ],
     "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "La chambre de Van Gogh à Arles",
-      "parts": [
-        "En 1888, le peintre Vincent van Gogh habite dans une petite maison jaune, à Arles, dans le sud de la France. Sa chambre est petite mais confortable pour lui. Il y a un lit, une armoire et une petite table. Sur la table, il y a une cuvette et des objets personnels. Devant la fenêtre, il y a deux chaises simples. Le lit est à côté de la fenêtre, et l'armoire est en face du lit.",
-        "Van Gogh peint cette chambre trois fois, parce qu'il aime beaucoup cet espace calme. Entre la table et l'armoire, il y a un petit miroir sur le mur. Aux murs, il y a plusieurs tableaux : des portraits et des paysages. Van Gogh écrit dans une lettre à son frère Théo : « Cette fois, c'est tout simplement ma chambre à coucher. »",
-        "La chambre de Saint-Rémy, où Van Gogh habite plus tard, est différente, plus simple, mais celle d'Arles reste calme et chaleureuse dans ses tableaux. Aujourd'hui, ce tableau célèbre s'appelle « La Chambre à Arles » et il est exposé dans plusieurs grands musées. Des millions de visiteurs admirent chaque année cette chambre si simple, devenue un chef-d'œuvre de l'art."
-      ],
-      "questions": [
-        "Où habite Van Gogh en 1888 ?",
-        "Où est l'armoire par rapport au lit ?",
-        "Combien de fois Van Gogh peint-il sa chambre ?",
-        "Comment s'appelle le tableau aujourd'hui ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "Van Gogh habite dans une maison jaune, à Arles.",
-          "Il décrit les meubles de sa chambre.",
-          "Il peint sa chambre trois fois.",
-          "Le tableau devient un chef-d'œuvre célèbre."
-        ]
+    "dialogue": [
+      {
+        "speaker": "Serveur",
+        "line": "Bonjour ! Qu'est-ce que vous voulez ?",
+        "translation": "Hola. ¿Qué desean?"
       },
-      "text": "En 1888, le peintre Vincent van Gogh habite dans une petite maison jaune, à Arles, dans le sud de la France. Sa chambre est petite mais confortable pour lui. Il y a un lit, une armoire et une petite table. Sur la table, il y a une cuvette et des objets personnels. Devant la fenêtre, il y a deux chaises simples. Le lit est à côté de la fenêtre, et l'armoire est en face du lit.\n\nVan Gogh peint cette chambre trois fois, parce qu'il aime beaucoup cet espace calme. Entre la table et l'armoire, il y a un petit miroir sur le mur. Aux murs, il y a plusieurs tableaux : des portraits et des paysages. Van Gogh écrit dans une lettre à son frère Théo : « Cette fois, c'est tout simplement ma chambre à coucher. »\n\nLa chambre de Saint-Rémy, où Van Gogh habite plus tard, est différente, plus simple, mais celle d'Arles reste calme et chaleureuse dans ses tableaux. Aujourd'hui, ce tableau célèbre s'appelle « La Chambre à Arles » et il est exposé dans plusieurs grands musées. Des millions de visiteurs admirent chaque année cette chambre si simple, devenue un chef-d'œuvre de l'art."
-    },
+      {
+        "speaker": "Léa",
+        "line": "Je voudrais un croissant et un jus d'orange, s'il vous plaît.",
+        "translation": "Quisiera un cruasán y un jugo de naranja, por favor."
+      },
+      {
+        "speaker": "Camila",
+        "line": "Pour moi, je voudrais un pain au chocolat et un thé.",
+        "translation": "Para mí, quisiera un pan de chocolate y un té."
+      },
+      {
+        "speaker": "Serveur",
+        "line": "Très bien. C'est tout ?",
+        "translation": "Muy bien. ¿Eso es todo?"
+      },
+      {
+        "speaker": "Léa",
+        "line": "Oui, merci beaucoup.",
+        "translation": "Sí, muchas gracias."
+      },
+      {
+        "speaker": "Camila",
+        "line": "C'est délicieux, ce café !",
+        "translation": "¡Este café es delicioso!"
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Où habite Van Gogh en 1888 ?",
+        "prompt": "Qu'est-ce que Léa commande ?",
         "options": [
-          "À Paris",
-          "À Arles",
-          "À Tours",
-          "À Saint-Rémy"
+          "Un pain au chocolat",
+          "Un croissant et un jus d'orange",
+          "Une salade",
+          "Un café"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Où est l'armoire par rapport au lit ?",
+        "prompt": "Qu'est-ce que Camila commande ?",
         "options": [
-          "Sous le lit",
-          "À côté du lit",
-          "En face du lit",
-          "Derrière le lit"
+          "Un croissant et un thé",
+          "Un pain au chocolat et un thé",
+          "Une salade et de l'eau",
+          "Un jus d'orange"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Combien de fois Van Gogh peint-il sa chambre ?",
+        "prompt": "Comment Camila trouve-t-elle le café ?",
         "options": [
-          "Une fois",
-          "Deux fois",
-          "Trois fois",
-          "Quatre fois"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Comment s'appelle le tableau aujourd'hui ?",
-        "options": [
-          "La Chambre à Arles",
-          "La Nuit étoilée",
-          "Les Tournesols",
-          "Le Café de nuit"
+          "Mauvais",
+          "Délicieux",
+          "Trop cher",
+          "Fermé"
         ]
       }
     ]
@@ -45652,268 +45527,96 @@
     ]
   },
   {
-    "slug": "french-a1-chez-moi-listening",
+    "slug": "french-a1-chez-moi-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "chez-moi",
-    "title": "Ma chambre à Tours",
+    "title": "La maison bleue de Frida Kahlo",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 81,
+    "orderIndex": 80,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Léa et Camila qui parlent de leur chambre.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Comment est ta chambre ?",
-      "Il y a...",
-      "C'est différent de...",
-      "J'aime..."
-    ],
-    "vocabulary": [
-      {
-        "word": "chambre",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Tours",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "petite",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "agréable",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "fenêtre",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "bureau",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Ma chambre à Tours est petite, mais elle est très agréable. Il y a un lit près de la fenêtre et un bureau devant le lit. Sur le bureau, il y a une lampe, un ordinateur et trois cahiers. Sous la chaise, il y a mon sac d’école. À côté de l’armoire, il y a une petite étagère. C’est mon coin préféré pour lire. Ce sont les photos de ma famille qui sont sur le mur. Mon manteau est derrière la porte et mes chaussures sont sous le lit. J’aime ma chambre parce qu’elle est calme et lumineuse.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Ma chambre à Tours",
-      "mainTranscript": "Ma chambre à Tours est petite, mais elle est très agréable. Il y a un lit près de la fenêtre et un bureau devant le lit. Sur le bureau, il y a une lampe, un ordinateur et trois cahiers. Sous la chaise, il y a mon sac d’école. À côté de l’armoire, il y a une petite étagère. C’est mon coin préféré pour lire. Ce sont les photos de ma famille qui sont sur le mur. Mon manteau est derrière la porte et mes chaussures sont sous le lit. J’aime ma chambre parce qu’elle est calme et lumineuse.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Ma chambre à Tours est petite, mais elle est très agréable."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Il y a un lit près de la fenêtre et un bureau devant le lit."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Sous la chaise, il y a mon sac d’école."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "À côté de l’armoire, il y a une petite étagère."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "C’est mon coin préféré pour lire."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Ce sont les photos de ma famille qui sont sur le mur."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Mon manteau est derrière la porte et mes chaussures sont sous le lit."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "J’aime ma chambre parce qu’elle est calme et lumineuse."
-        }
+    "reading": {
+      "title": "La maison bleue de Frida Kahlo",
+      "parts": [
+        "Frida Kahlo est née à Mexico en 1907. Sa famille habite une maison bleue dans le quartier de Coyoacán.",
+        "Frida peint de nombreux autoportraits. Elle représente aussi la culture et les symboles du Mexique.",
+        "Aujourd’hui, la maison bleue est un musée. Les visiteurs découvrent ses tableaux, ses vêtements et ses objets personnels."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "chambre",
-          "Tours",
-          "petite",
-          "agréable",
-          "fenêtre",
-          "bureau"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-chez-moi-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma chambre à Tours » ? “Ma chambre à Tours…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ma chambre à Tours est petite, mais elle est très agréable."
-              },
-              {
-                "id": "o2",
-                "text": "Il y a un lit près de la fenêtre et un bureau devant le lit."
-              },
-              {
-                "id": "o3",
-                "text": "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
-              },
-              {
-                "id": "o4",
-                "text": "Sous la chaise, il y a mon sac d’école."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma chambre à Tours » ? “Sous la chaise…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ma chambre à Tours est petite, mais elle est très agréable."
-              },
-              {
-                "id": "o2",
-                "text": "Sous la chaise, il y a mon sac d’école."
-              },
-              {
-                "id": "o3",
-                "text": "Il y a un lit près de la fenêtre et un bureau devant le lit."
-              },
-              {
-                "id": "o4",
-                "text": "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma chambre à Tours » ? “C’est mon coin…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ma chambre à Tours est petite, mais elle est très agréable."
-              },
-              {
-                "id": "o2",
-                "text": "Il y a un lit près de la fenêtre et un bureau devant le lit."
-              },
-              {
-                "id": "o3",
-                "text": "C’est mon coin préféré pour lire."
-              },
-              {
-                "id": "o4",
-                "text": "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Ma chambre à Tours » ? “J’aime ma chambre…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Ma chambre à Tours est petite, mais elle est très agréable."
-              },
-              {
-                "id": "o2",
-                "text": "Il y a un lit près de la fenêtre et un bureau devant le lit."
-              },
-              {
-                "id": "o3",
-                "text": "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
-              },
-              {
-                "id": "o4",
-                "text": "J’aime ma chambre parce qu’elle est calme et lumineuse."
-              }
-            ]
-          }
+      "questions": [
+        "Où Frida Kahlo est-elle née ?",
+        "Dans quel quartier se trouve la maison bleue ?",
+        "Que peint-elle ?",
+        "Que peut-on visiter aujourd’hui ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "Van Gogh habite dans une maison jaune, à Arles.",
+          "Il décrit les meubles de sa chambre.",
+          "Il peint sa chambre trois fois.",
+          "Le tableau devient un chef-d'œuvre célèbre."
         ]
       },
-      "grammarTest": null
+      "text": "Frida Kahlo est née à Mexico en 1907. Sa famille habite une maison bleue dans le quartier de Coyoacán.\n\nFrida peint de nombreux autoportraits. Elle représente aussi la culture et les symboles du Mexique.\n\nAujourd’hui, la maison bleue est un musée. Les visiteurs découvrent ses tableaux, ses vêtements et ses objets personnels.",
+      "illustration": {
+        "alt": "La maison bleue de Frida Kahlo à Mexico"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma chambre à Tours » ? “Ma chambre à Tours…”",
+        "prompt": "Où Frida Kahlo est-elle née ?",
         "options": [
-          "Ma chambre à Tours est petite, mais elle est très agréable.",
-          "Il y a un lit près de la fenêtre et un bureau devant le lit.",
-          "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers.",
-          "Sous la chaise, il y a mon sac d’école."
-        ]
+          "À Mexico",
+          "À Paris",
+          "À Madrid",
+          "À Marseille"
+        ],
+        "evidence": "Frida Kahlo est née à Mexico en 1907. Sa famille habite une maison bleue dans le quartier de Coyoacán. Frida peint de nombreux autoportraits. Elle représente aussi la culture et les symboles du Mexique. Aujourd’hui, la maison bleue est un musée. Les visiteurs découvrent ses tableaux, ses vêtements et ses objets personnels."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma chambre à Tours » ? “Sous la chaise…”",
+        "prompt": "Dans quel quartier se trouve la maison bleue ?",
         "options": [
-          "Ma chambre à Tours est petite, mais elle est très agréable.",
-          "Sous la chaise, il y a mon sac d’école.",
-          "Il y a un lit près de la fenêtre et un bureau devant le lit.",
-          "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
-        ]
+          "À Coyoacán",
+          "Au centre de Tours",
+          "À Versailles",
+          "À Lyon"
+        ],
+        "evidence": "Frida Kahlo est née à Mexico en 1907. Sa famille habite une maison bleue dans le quartier de Coyoacán. Frida peint de nombreux autoportraits. Elle représente aussi la culture et les symboles du Mexique. Aujourd’hui, la maison bleue est un musée. Les visiteurs découvrent ses tableaux, ses vêtements et ses objets personnels."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma chambre à Tours » ? “C’est mon coin…”",
+        "prompt": "Que peint-elle ?",
         "options": [
-          "Ma chambre à Tours est petite, mais elle est très agréable.",
-          "Il y a un lit près de la fenêtre et un bureau devant le lit.",
-          "C’est mon coin préféré pour lire.",
-          "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
-        ]
+          "Des autoportraits et des symboles mexicains",
+          "Seulement des voitures",
+          "Des cartes de métro",
+          "Des documents juridiques"
+        ],
+        "evidence": "Frida Kahlo est née à Mexico en 1907. Sa famille habite une maison bleue dans le quartier de Coyoacán. Frida peint de nombreux autoportraits. Elle représente aussi la culture et les symboles du Mexique. Aujourd’hui, la maison bleue est un musée. Les visiteurs découvrent ses tableaux, ses vêtements et ses objets personnels."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Ma chambre à Tours » ? “J’aime ma chambre…”",
+        "prompt": "Que peut-on visiter aujourd’hui ?",
         "options": [
-          "Ma chambre à Tours est petite, mais elle est très agréable.",
-          "Il y a un lit près de la fenêtre et un bureau devant le lit.",
-          "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers.",
-          "J’aime ma chambre parce qu’elle est calme et lumineuse."
-        ]
+          "Un musée",
+          "Une gare",
+          "Un stade",
+          "Une école de sport"
+        ],
+        "evidence": "Frida Kahlo est née à Mexico en 1907. Sa famille habite une maison bleue dans le quartier de Coyoacán. Frida peint de nombreux autoportraits. Elle représente aussi la culture et les symboles du Mexique. Aujourd’hui, la maison bleue est un musée. Les visiteurs découvrent ses tableaux, ses vêtements et ses objets personnels."
       }
     ]
   },
@@ -47125,55 +46828,268 @@
     ]
   },
   {
-    "slug": "french-a1-chez-moi-speaking",
+    "slug": "french-a1-chez-moi-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "chez-moi",
-    "title": "Décris ta chambre",
+    "title": "Ma chambre à Tours",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 82,
-    "estimatedMinutes": 8,
-    "description": "Décris à voix haute ta chambre et où se trouvent les meubles.",
-    "intro": "Décris à voix haute ta chambre et où se trouvent les meubles.",
-    "mission": "Décris ta chambre à voix haute : les meubles et où ils se trouvent.",
+    "xpReward": 25,
+    "orderIndex": 81,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Léa et Camila qui parlent de leur chambre.",
+    "mission": "",
     "grammar": "",
     "phrases": [
+      "Comment est ta chambre ?",
       "Il y a...",
-      "à côté de...",
-      "devant / derrière...",
-      "sur / sous..."
+      "C'est différent de...",
+      "J'aime..."
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Dans ma chambre, il y a un lit et un bureau.",
-        "translation": "En mi habitación hay una cama y un escritorio."
+        "word": "chambre",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Où est le bureau ?",
-        "translation": "¿Dónde está el escritorio?"
+        "word": "Tours",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Il est à côté de la fenêtre.",
-        "translation": "Está al lado de la ventana."
+        "word": "petite",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "agréable",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "fenêtre",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "bureau",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Ma chambre à Tours est petite, mais elle est très agréable. Il y a un lit près de la fenêtre et un bureau devant le lit. Sur le bureau, il y a une lampe, un ordinateur et trois cahiers. Sous la chaise, il y a mon sac d’école. À côté de l’armoire, il y a une petite étagère. C’est mon coin préféré pour lire. Ce sont les photos de ma famille qui sont sur le mur. Mon manteau est derrière la porte et mes chaussures sont sous le lit. J’aime ma chambre parce qu’elle est calme et lumineuse.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Ma chambre à Tours",
+      "mainTranscript": "Ma chambre à Tours est petite, mais elle est très agréable. Il y a un lit près de la fenêtre et un bureau devant le lit. Sur le bureau, il y a une lampe, un ordinateur et trois cahiers. Sous la chaise, il y a mon sac d’école. À côté de l’armoire, il y a une petite étagère. C’est mon coin préféré pour lire. Ce sont les photos de ma famille qui sont sur le mur. Mon manteau est derrière la porte et mes chaussures sont sous le lit. J’aime ma chambre parce qu’elle est calme et lumineuse.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Ma chambre à Tours est petite, mais elle est très agréable."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Il y a un lit près de la fenêtre et un bureau devant le lit."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Sous la chaise, il y a mon sac d’école."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "À côté de l’armoire, il y a une petite étagère."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "C’est mon coin préféré pour lire."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Ce sont les photos de ma famille qui sont sur le mur."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Mon manteau est derrière la porte et mes chaussures sont sous le lit."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "J’aime ma chambre parce qu’elle est calme et lumineuse."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "chambre",
+          "Tours",
+          "petite",
+          "agréable",
+          "fenêtre",
+          "bureau"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-chez-moi-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ma chambre à Tours est petite, mais elle est très agréable."
+              },
+              {
+                "id": "o2",
+                "text": "J’aime ma chambre parce qu’elle est calme et lumineuse."
+              },
+              {
+                "id": "o3",
+                "text": "Mon manteau est derrière la porte et mes chaussures sont sous le lit."
+              },
+              {
+                "id": "o4",
+                "text": "Ce sont les photos de ma famille qui sont sur le mur."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "J’aime ma chambre parce qu’elle est calme et lumineuse."
+              },
+              {
+                "id": "o2",
+                "text": "Mon manteau est derrière la porte et mes chaussures sont sous le lit."
+              },
+              {
+                "id": "o3",
+                "text": "Ce sont les photos de ma famille qui sont sur le mur."
+              },
+              {
+                "id": "o4",
+                "text": "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Il y a un lit près de la fenêtre et un bureau devant le lit."
+              },
+              {
+                "id": "o2",
+                "text": "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
+              },
+              {
+                "id": "o3",
+                "text": "C’est mon coin préféré pour lire."
+              },
+              {
+                "id": "o4",
+                "text": "Ma chambre à Tours est petite, mais elle est très agréable."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
+              },
+              {
+                "id": "o2",
+                "text": "J’aime ma chambre parce qu’elle est calme et lumineuse."
+              },
+              {
+                "id": "o3",
+                "text": "Ma chambre à Tours est petite, mais elle est très agréable."
+              },
+              {
+                "id": "o4",
+                "text": "Il y a un lit près de la fenêtre et un bureau devant le lit."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Décris ta chambre à voix haute avec au moins trois prépositions de lieu."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Ma chambre à Tours est petite, mais elle est très agréable.",
+          "J’aime ma chambre parce qu’elle est calme et lumineuse.",
+          "Mon manteau est derrière la porte et mes chaussures sont sous le lit.",
+          "Ce sont les photos de ma famille qui sont sur le mur."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Dessine ta chambre et explique-la à un(e) camarade."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "J’aime ma chambre parce qu’elle est calme et lumineuse.",
+          "Mon manteau est derrière la porte et mes chaussures sont sous le lit.",
+          "Ce sont les photos de ma famille qui sont sur le mur.",
+          "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Il y a un lit près de la fenêtre et un bureau devant le lit.",
+          "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers.",
+          "C’est mon coin préféré pour lire.",
+          "Ma chambre à Tours est petite, mais elle est très agréable."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Sur le bureau, il y a une lampe, un ordinateur et trois cahiers.",
+          "J’aime ma chambre parce qu’elle est calme et lumineuse.",
+          "Ma chambre à Tours est petite, mais elle est très agréable.",
+          "Il y a un lit près de la fenêtre et un bureau devant le lit."
+        ]
       }
     ]
   },
@@ -47475,31 +47391,42 @@
     ]
   },
   {
-    "slug": "french-a1-chez-moi-writing",
+    "slug": "french-a1-chez-moi-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "chez-moi",
     "title": "Décris ta chambre",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 83,
-    "estimatedMinutes": 12,
-    "description": "Écris une description de ta chambre.",
-    "intro": "Écris une description de ta chambre.",
-    "mission": "Décris ta chambre en 30 à 40 mots avec au moins trois prépositions de lieu.",
+    "xpReward": 20,
+    "orderIndex": 82,
+    "estimatedMinutes": 8,
+    "description": "Décris à voix haute ta chambre et où se trouvent les meubles.",
+    "intro": "Décris à voix haute ta chambre et où se trouvent les meubles.",
+    "mission": "Décris ta chambre à voix haute : les meubles et où ils se trouvent.",
     "grammar": "",
     "phrases": [
       "Il y a...",
       "à côté de...",
+      "devant / derrière...",
       "sur / sous..."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Dans ma chambre, il y a un lit et une armoire. Le bureau est à côté de la fenêtre, et mes livres sont sur l'étagère.",
-        "translation": "En mi habitación hay una cama y un armario. El escritorio está al lado de la ventana, y mis libros están en el estante."
+        "speaker": "Toi",
+        "line": "Dans ma chambre, il y a un lit et un bureau.",
+        "translation": "En mi habitación hay una cama y un escritorio."
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Où est le bureau ?",
+        "translation": "¿Dónde está el escritorio?"
+      },
+      {
+        "speaker": "Toi",
+        "line": "Il est à côté de la fenêtre.",
+        "translation": "Está al lado de la ventana."
       }
     ],
     "reading": null,
@@ -47507,8 +47434,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Décris ta chambre (30 à 40 mots) avec au moins trois prépositions de lieu."
+        "type": "speaking",
+        "prompt": "Décris ta chambre à voix haute avec au moins trois prépositions de lieu."
+      },
+      {
+        "type": "practice",
+        "prompt": "Dessine ta chambre et explique-la à un(e) camarade."
       }
     ]
   },
@@ -47765,282 +47696,40 @@
     ]
   },
   {
-    "slug": "french-a1-chez-moi-grammar",
+    "slug": "french-a1-chez-moi-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "chez-moi",
-    "title": "Il y a, c'est/ce sont et les prépositions de lieu",
+    "title": "Décris ta chambre",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 84,
-    "estimatedMinutes": 8,
-    "description": "Il y a, c'est/ce sont, et les prépositions de lieu sur/sous/devant/derrière/entre/à côté de.",
-    "intro": "Il y a, c'est/ce sont, et les prépositions de lieu sur/sous/devant/derrière/entre/à côté de.",
-    "mission": "",
-    "grammar": "Il y a indique l'existence d'une chose : « Il y a un lit dans ma chambre. » C'est identifie une seule chose ou personne : « C'est mon bureau. » Ce sont identifie plusieurs choses : « Ce sont mes livres. » Les prépositions de lieu situent les objets : sur (le livre est sur la table), sous (la valise est sous le lit), devant (la chaise est devant le bureau), derrière (le miroir est derrière la porte), entre (l'étagère est entre le bureau et l'armoire), à côté de (le lit est à côté de la fenêtre). Les adjectifs s'accordent avec le nom : une chambre confortable, un lit confortable.",
+    "xpReward": 25,
+    "orderIndex": 83,
+    "estimatedMinutes": 12,
+    "description": "Écris une description de ta chambre.",
+    "intro": "Écris une description de ta chambre.",
+    "mission": "Décris ta chambre en 30 à 40 mots avec au moins trois prépositions de lieu.",
+    "grammar": "",
     "phrases": [
       "Il y a...",
-      "C'est... / Ce sont...",
-      "sur / sous / devant / derrière / entre / à côté de"
+      "à côté de...",
+      "sur / sous..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Dans ma chambre, il y a un lit et une armoire. Le bureau est à côté de la fenêtre, et mes livres sont sur l'étagère.",
+        "translation": "En mi habitación hay una cama y un armario. El escritorio está al lado de la ventana, y mis libros están en el estante."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-chez-moi-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-chez-moi-grammar-q1",
-            "type": "mcq",
-            "prompt": "___ un lit et une armoire dans ma chambre.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "Il y a"
-              },
-              {
-                "id": "b",
-                "text": "C'est"
-              },
-              {
-                "id": "c",
-                "text": "Ce sont"
-              },
-              {
-                "id": "d",
-                "text": "Il est"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-chez-moi-grammar-q2",
-            "type": "mcq",
-            "prompt": "___ mon bureau.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "Il y a"
-              },
-              {
-                "id": "b",
-                "text": "C'est"
-              },
-              {
-                "id": "c",
-                "text": "Ce sont"
-              },
-              {
-                "id": "d",
-                "text": "Il est"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-chez-moi-grammar-q3",
-            "type": "mcq",
-            "prompt": "Le chat dort ___ le lit.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "b",
-                "text": "sous"
-              },
-              {
-                "id": "c",
-                "text": "devant"
-              },
-              {
-                "id": "a",
-                "text": "sur"
-              },
-              {
-                "id": "d",
-                "text": "entre"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-chez-moi-grammar-q4",
-            "type": "mcq",
-            "prompt": "L'étagère est ___ le bureau et l'armoire.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "sur"
-              },
-              {
-                "id": "b",
-                "text": "sous"
-              },
-              {
-                "id": "d",
-                "text": "devant"
-              },
-              {
-                "id": "c",
-                "text": "entre"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-chez-moi-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « C'est un lit et une armoire dans ma chambre. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Il y a un lit et une armoire dans ma chambre."
-              },
-              {
-                "id": "b",
-                "text": "C'est un lit et une armoire dans ma chambre."
-              },
-              {
-                "id": "c",
-                "text": "Ce sont un lit et une armoire dans ma chambre."
-              },
-              {
-                "id": "d",
-                "text": "Il est un lit et une armoire dans ma chambre."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-chez-moi-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Il y a mon bureau. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Il y a mon bureau."
-              },
-              {
-                "id": "b",
-                "text": "C'est mon bureau."
-              },
-              {
-                "id": "c",
-                "text": "Ce sont mon bureau."
-              },
-              {
-                "id": "d",
-                "text": "Il est mon bureau."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-chez-moi-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Le chat dort sous le lit. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Le chat dort sous le lit."
-              },
-              {
-                "id": "c",
-                "text": "Le chat dort devant le lit."
-              },
-              {
-                "id": "a",
-                "text": "Le chat dort sur le lit."
-              },
-              {
-                "id": "d",
-                "text": "Le chat dort entre le lit."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-chez-moi-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « L'étagère est sur le bureau et l'armoire. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "L'étagère est sur le bureau et l'armoire."
-              },
-              {
-                "id": "b",
-                "text": "L'étagère est sous le bureau et l'armoire."
-              },
-              {
-                "id": "d",
-                "text": "L'étagère est devant le bureau et l'armoire."
-              },
-              {
-                "id": "c",
-                "text": "L'étagère est entre le bureau et l'armoire."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Il y a, c'est/ce sont et les prépositions de lieu",
-        "definition": "Il y a indique l'existence d'une chose : « Il y a un lit dans ma chambre. » C'est identifie une seule chose ou personne : « C'est mon bureau. » Ce sont identifie plusieurs choses : « Ce sont mes livres. » Les prépositions de lieu situent les objets : sur (le livre est sur la table), sous (la valise est sous le lit), devant (la chaise est devant le bureau), derrière (le miroir est derrière la porte), entre (l'étagère est entre le bureau et l'armoire), à côté de (le lit est à côté de la fenêtre). Les adjectifs s'accordent avec le nom : une chambre confortable, un lit confortable.",
-        "structure": "Forme à observer : Il y a, c'est/ce sont et les prépositions de lieu. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Il y a, c'est/ce sont, et les prépositions de lieu sur/sous/devant/derrière/entre/à côté de.",
-        "examples": [
-          "Il y a un lit et une armoire dans ma chambre.",
-          "C'est mon bureau.",
-          "Le chat dort sur le lit.",
-          "L'étagère est entre le bureau et l'armoire."
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "___ un lit et une armoire dans ma chambre.",
-        "options": [
-          "Il y a",
-          "C'est",
-          "Ce sont",
-          "Il est"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ mon bureau.",
-        "options": [
-          "Il y a",
-          "C'est",
-          "Ce sont",
-          "Il est"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Le chat dort ___ le lit.",
-        "options": [
-          "sur",
-          "sous",
-          "devant",
-          "entre"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "L'étagère est ___ le bureau et l'armoire.",
-        "options": [
-          "sur",
-          "sous",
-          "entre",
-          "devant"
-        ]
+        "type": "writing",
+        "prompt": "Décris ta chambre (30 à 40 mots) avec au moins trois prépositions de lieu."
       }
     ]
   },
@@ -49644,121 +49333,269 @@
     ]
   },
   {
-    "slug": "french-a1-chez-moi-vocabulary",
+    "slug": "french-a1-chez-moi-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "chez-moi",
-    "title": "La chambre et la maison",
+    "title": "Il y a, c'est/ce sont et les prépositions de lieu",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 85,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire des meubles et des prépositions de lieu.",
-    "intro": "Vocabulaire des meubles et des prépositions de lieu.",
+    "orderIndex": 84,
+    "estimatedMinutes": 8,
+    "description": "Il y a, c'est/ce sont, et les prépositions de lieu sur/sous/devant/derrière/entre/à côté de.",
+    "intro": "Il y a, c'est/ce sont, et les prépositions de lieu sur/sous/devant/derrière/entre/à côté de.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "la chambre",
-        "translation": "la habitación",
-        "example": "Ma chambre est petite."
-      },
-      {
-        "word": "le lit",
-        "translation": "la cama",
-        "example": "Le chat dort sur le lit."
-      },
-      {
-        "word": "l'armoire",
-        "translation": "el armario",
-        "example": "L'armoire est en face du lit."
-      },
-      {
-        "word": "le bureau",
-        "translation": "el escritorio",
-        "example": "Mon ordinateur est sur le bureau."
-      },
-      {
-        "word": "l'étagère",
-        "translation": "el estante",
-        "example": "Mes livres sont sur l'étagère."
-      },
-      {
-        "word": "le miroir",
-        "translation": "el espejo",
-        "example": "Le miroir est derrière la porte."
-      },
-      {
-        "word": "la fenêtre",
-        "translation": "la ventana",
-        "example": "Le lit est à côté de la fenêtre."
-      },
-      {
-        "word": "la porte",
-        "translation": "la puerta",
-        "example": "La porte de ma chambre est bleue."
-      },
-      {
-        "word": "confortable",
-        "translation": "cómodo/a",
-        "example": "Ma chambre est confortable."
-      },
-      {
-        "word": "sur / sous",
-        "translation": "sobre / debajo de",
-        "example": "La valise est sous le lit."
-      },
-      {
-        "word": "devant / derrière",
-        "translation": "delante de / detrás de",
-        "example": "La chaise est devant le bureau."
-      },
-      {
-        "word": "entre",
-        "translation": "entre",
-        "example": "L'étagère est entre le bureau et l'armoire."
-      },
-      {
-        "word": "à côté de",
-        "translation": "al lado de",
-        "example": "Le lit est à côté de la fenêtre."
-      }
+    "grammar": "Il y a indique l'existence d'une chose : « Il y a un lit dans ma chambre. » C'est identifie une seule chose ou personne : « C'est mon bureau. » Ce sont identifie plusieurs choses : « Ce sont mes livres. » Les prépositions de lieu situent les objets : sur (le livre est sur la table), sous (la valise est sous le lit), devant (la chaise est devant le bureau), derrière (le miroir est derrière la porte), entre (l'étagère est entre le bureau et l'armoire), à côté de (le lit est à côté de la fenêtre). Les adjectifs s'accordent avec le nom : une chambre confortable, un lit confortable.",
+    "phrases": [
+      "Il y a...",
+      "C'est... / Ce sont...",
+      "sur / sous / devant / derrière / entre / à côté de"
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-chez-moi-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-chez-moi-grammar-q1",
+            "type": "mcq",
+            "prompt": "___ un lit et une armoire dans ma chambre.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "C'est"
+              },
+              {
+                "id": "b",
+                "text": "Ce sont"
+              },
+              {
+                "id": "c",
+                "text": "Il est"
+              },
+              {
+                "id": "d",
+                "text": "Il y a"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-chez-moi-grammar-q2",
+            "type": "mcq",
+            "prompt": "___ mon bureau.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "Il y a"
+              },
+              {
+                "id": "b",
+                "text": "Ce sont"
+              },
+              {
+                "id": "c",
+                "text": "C'est"
+              },
+              {
+                "id": "d",
+                "text": "Il est"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-chez-moi-grammar-q3",
+            "type": "mcq",
+            "prompt": "Le chat dort ___ le lit.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "sous"
+              },
+              {
+                "id": "b",
+                "text": "devant"
+              },
+              {
+                "id": "c",
+                "text": "sur"
+              },
+              {
+                "id": "d",
+                "text": "entre"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-chez-moi-grammar-q4",
+            "type": "mcq",
+            "prompt": "L'étagère est ___ le bureau et l'armoire.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "sur"
+              },
+              {
+                "id": "b",
+                "text": "entre"
+              },
+              {
+                "id": "c",
+                "text": "sous"
+              },
+              {
+                "id": "d",
+                "text": "devant"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-chez-moi-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Il y a un lit et une armoire dans ma chambre. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Il y a un lit et une armoire dans ma chambre."
+              },
+              {
+                "id": "b",
+                "text": "C'est un lit et une armoire dans ma chambre."
+              },
+              {
+                "id": "c",
+                "text": "Ce sont un lit et une armoire dans ma chambre."
+              },
+              {
+                "id": "d",
+                "text": "Il est un lit et une armoire dans ma chambre."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-chez-moi-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « C'est mon bureau. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Il y a mon bureau."
+              },
+              {
+                "id": "b",
+                "text": "C'est mon bureau."
+              },
+              {
+                "id": "c",
+                "text": "Ce sont mon bureau."
+              },
+              {
+                "id": "d",
+                "text": "Il est mon bureau."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-chez-moi-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Le chat dort sur le lit. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le chat dort sur le lit."
+              },
+              {
+                "id": "b",
+                "text": "Le chat dort sous le lit."
+              },
+              {
+                "id": "c",
+                "text": "Le chat dort devant le lit."
+              },
+              {
+                "id": "d",
+                "text": "Le chat dort entre le lit."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-chez-moi-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « L'étagère est entre le bureau et l'armoire. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "L'étagère est sur le bureau et l'armoire."
+              },
+              {
+                "id": "b",
+                "text": "L'étagère est sous le bureau et l'armoire."
+              },
+              {
+                "id": "c",
+                "text": "L'étagère est entre le bureau et l'armoire."
+              },
+              {
+                "id": "d",
+                "text": "L'étagère est devant le bureau et l'armoire."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « l'armoire » ?",
+        "prompt": "___ un lit et une armoire dans ma chambre.",
         "options": [
-          "El armario",
-          "La cama",
-          "El espejo",
-          "El estante"
+          "Il y a",
+          "C'est",
+          "Ce sont",
+          "Il est"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « à côté de » ?",
+        "prompt": "___ mon bureau.",
         "options": [
-          "Debajo de",
-          "Al lado de",
-          "Detrás de",
-          "Encima de"
+          "Il y a",
+          "C'est",
+          "Ce sont",
+          "Il est"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « confortable » ?",
+        "prompt": "Le chat dort ___ le lit.",
         "options": [
-          "Cómodo/a",
-          "Pequeño/a",
-          "Frío/a",
-          "Vacío/a"
+          "sur",
+          "sous",
+          "devant",
+          "entre"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "L'étagère est ___ le bureau et l'armoire.",
+        "options": [
+          "sur",
+          "sous",
+          "entre",
+          "devant"
         ]
       }
     ]
@@ -51160,91 +50997,121 @@
     ]
   },
   {
-    "slug": "french-a1-chez-moi-dialogue",
+    "slug": "french-a1-chez-moi-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "chez-moi",
-    "title": "Bienvenue chez moi",
+    "title": "La chambre et la maison",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 86,
-    "estimatedMinutes": 10,
-    "description": "Camila montre sa chambre à Karim.",
-    "intro": "Karim visite la maison de la famille Lambert. Camila lui montre sa chambre.",
+    "orderIndex": 85,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire des meubles et des prépositions de lieu.",
+    "intro": "Vocabulaire des meubles et des prépositions de lieu.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Bienvenue chez moi.",
-      "Qu'est-ce que c'est ?",
-      "Ce sont...",
-      "C'est très..."
-    ],
-    "vocabulary": [],
-    "dialogue": [
+    "phrases": [],
+    "vocabulary": [
       {
-        "speaker": "Camila",
-        "line": "Bienvenue chez moi, Karim ! Voici ma chambre.",
-        "translation": "Bienvenido a mi casa, Karim. Esta es mi habitación."
+        "word": "la chambre",
+        "translation": "la habitación",
+        "example": "Ma chambre est petite."
       },
       {
-        "speaker": "Karim",
-        "line": "Elle est belle ! Qu'est-ce que c'est, sur le bureau ?",
-        "translation": "¡Es bonita! ¿Qué es eso, en el escritorio?"
+        "word": "le lit",
+        "translation": "la cama",
+        "example": "Le chat dort sur le lit."
       },
       {
-        "speaker": "Camila",
-        "line": "Ce sont des photos de ma famille à Saint-Domingue.",
-        "translation": "Son fotos de mi familia en Santo Domingo."
+        "word": "l'armoire",
+        "translation": "el armario",
+        "example": "L'armoire est en face du lit."
       },
       {
-        "speaker": "Karim",
-        "line": "Et le chat, il dort toujours ici ?",
-        "translation": "¿Y el gato, siempre duerme aquí?"
+        "word": "le bureau",
+        "translation": "el escritorio",
+        "example": "Mon ordinateur est sur le bureau."
       },
       {
-        "speaker": "Camila",
-        "line": "Oui, Minou adore mon lit !",
-        "translation": "Sí, ¡a Minou le encanta mi cama!"
+        "word": "l'étagère",
+        "translation": "el estante",
+        "example": "Mes livres sont sur l'étagère."
       },
       {
-        "speaker": "Karim",
-        "line": "C'est une chambre très chaleureuse.",
-        "translation": "Es una habitación muy acogedora."
+        "word": "le miroir",
+        "translation": "el espejo",
+        "example": "Le miroir est derrière la porte."
+      },
+      {
+        "word": "la fenêtre",
+        "translation": "la ventana",
+        "example": "Le lit est à côté de la fenêtre."
+      },
+      {
+        "word": "la porte",
+        "translation": "la puerta",
+        "example": "La porte de ma chambre est bleue."
+      },
+      {
+        "word": "confortable",
+        "translation": "cómodo/a",
+        "example": "Ma chambre est confortable."
+      },
+      {
+        "word": "sur / sous",
+        "translation": "sobre / debajo de",
+        "example": "La valise est sous le lit."
+      },
+      {
+        "word": "devant / derrière",
+        "translation": "delante de / detrás de",
+        "example": "La chaise est devant le bureau."
+      },
+      {
+        "word": "entre",
+        "translation": "entre",
+        "example": "L'étagère est entre le bureau et l'armoire."
+      },
+      {
+        "word": "à côté de",
+        "translation": "al lado de",
+        "example": "Le lit est à côté de la fenêtre."
       }
     ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que montre Camila à Karim ?",
+        "prompt": "Que signifie « l'armoire » ?",
         "options": [
-          "La cuisine",
-          "Sa chambre",
-          "Le jardin",
-          "L'école"
+          "El armario",
+          "La cama",
+          "El espejo",
+          "El estante"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Qu'est-ce qu'il y a sur le bureau ?",
+        "prompt": "Que signifie « à côté de » ?",
         "options": [
-          "Des livres",
-          "Des photos de famille",
-          "Un miroir",
-          "Une valise"
+          "Debajo de",
+          "Al lado de",
+          "Detrás de",
+          "Encima de"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Où dort Minou, le chat ?",
+        "prompt": "Que signifie « confortable » ?",
         "options": [
-          "Dans l'armoire",
-          "Sur le lit de Camila",
-          "Sous le bureau",
-          "Dans la cuisine"
+          "Cómodo/a",
+          "Pequeño/a",
+          "Frío/a",
+          "Vacío/a"
         ]
       }
     ]
@@ -51490,88 +51357,91 @@
     ]
   },
   {
-    "slug": "french-a1-dans-ma-ville-reading",
+    "slug": "french-a1-chez-moi-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "dans-ma-ville",
-    "title": "Une promenade dans Tours",
+    "skill": "dialogue",
+    "unitId": "chez-moi",
+    "title": "Bienvenue chez moi",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 90,
+    "xpReward": 20,
+    "orderIndex": 86,
     "estimatedMinutes": 10,
-    "description": "Un guide touristique pour explorer le centre-ville de Tours, en trois parties.",
-    "intro": "Un guide touristique pour explorer le centre-ville de Tours, en trois parties.",
+    "description": "Camila montre sa chambre à Karim.",
+    "intro": "Karim visite la maison de la famille Lambert. Camila lui montre sa chambre.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
+    "phrases": [
+      "Bienvenue chez moi.",
+      "Qu'est-ce que c'est ?",
+      "Ce sont...",
+      "C'est très..."
+    ],
     "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Une promenade dans Tours",
-      "parts": [
-        "Le samedi après-midi, beaucoup d'habitants aiment se promener dans Tours. On peut aller au parc, à la piscine ou au cinéma. Une bonne idée est d'aller à la médiathèque pour emprunter des livres. Le centre-ville de Tours est joli, avec de vieilles maisons et de petites rues. Sur le chemin, on passe souvent devant la cathédrale Saint-Gatien, qui est très grande et impressionnante.",
-        "Ensuite, beaucoup de visiteurs vont au marché pour acheter des fruits. « Excusez-moi, où se trouve le marché ? » demande-t-on souvent à une personne dans la rue. « Tournez à droite, puis continuez tout droit jusqu'à la place. Le marché est juste là, » répond-on généralement. Le célèbre marché de Tours propose beaucoup de fruits, de légumes et de fleurs, chaque samedi matin.",
-        "Après le marché, les visiteurs vont souvent à une boulangerie pour acheter du pain, avant de rentrer. Sur le chemin, on croise parfois des habitants qui vont à la piscine avec leur famille. Cette promenade dans Tours permet de mieux connaître la ville, et chaque semaine, les visiteurs découvrent un nouvel endroit intéressant."
-      ],
-      "questions": [
-        "Où va-t-on au début de la promenade ?",
-        "Que fait-on au marché ?",
-        "Comment appelle-t-on la cathédrale de Tours ?",
-        "Quel jour a lieu le marché ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "On va à la médiathèque.",
-          "On demande où se trouve le marché.",
-          "On achète des fruits au marché.",
-          "On va à la boulangerie avant de rentrer."
-        ]
+    "dialogue": [
+      {
+        "speaker": "Camila",
+        "line": "Bienvenue chez moi, Karim ! Voici ma chambre.",
+        "translation": "Bienvenido a mi casa, Karim. Esta es mi habitación."
       },
-      "text": "Le samedi après-midi, beaucoup d'habitants aiment se promener dans Tours. On peut aller au parc, à la piscine ou au cinéma. Une bonne idée est d'aller à la médiathèque pour emprunter des livres. Le centre-ville de Tours est joli, avec de vieilles maisons et de petites rues. Sur le chemin, on passe souvent devant la cathédrale Saint-Gatien, qui est très grande et impressionnante.\n\nEnsuite, beaucoup de visiteurs vont au marché pour acheter des fruits. « Excusez-moi, où se trouve le marché ? » demande-t-on souvent à une personne dans la rue. « Tournez à droite, puis continuez tout droit jusqu'à la place. Le marché est juste là, » répond-on généralement. Le célèbre marché de Tours propose beaucoup de fruits, de légumes et de fleurs, chaque samedi matin.\n\nAprès le marché, les visiteurs vont souvent à une boulangerie pour acheter du pain, avant de rentrer. Sur le chemin, on croise parfois des habitants qui vont à la piscine avec leur famille. Cette promenade dans Tours permet de mieux connaître la ville, et chaque semaine, les visiteurs découvrent un nouvel endroit intéressant."
-    },
+      {
+        "speaker": "Karim",
+        "line": "Elle est belle ! Qu'est-ce que c'est, sur le bureau ?",
+        "translation": "¡Es bonita! ¿Qué es eso, en el escritorio?"
+      },
+      {
+        "speaker": "Camila",
+        "line": "Ce sont des photos de ma famille à Saint-Domingue.",
+        "translation": "Son fotos de mi familia en Santo Domingo."
+      },
+      {
+        "speaker": "Karim",
+        "line": "Et le chat, il dort toujours ici ?",
+        "translation": "¿Y el gato, siempre duerme aquí?"
+      },
+      {
+        "speaker": "Camila",
+        "line": "Oui, Minou adore mon lit !",
+        "translation": "Sí, ¡a Minou le encanta mi cama!"
+      },
+      {
+        "speaker": "Karim",
+        "line": "C'est une chambre très chaleureuse.",
+        "translation": "Es una habitación muy acogedora."
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Où va-t-on au début de la promenade ?",
+        "prompt": "Que montre Camila à Karim ?",
         "options": [
-          "Au cinéma",
-          "À la médiathèque",
-          "À la piscine",
-          "Au marché"
+          "La cuisine",
+          "Sa chambre",
+          "Le jardin",
+          "L'école"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que fait-on au marché ?",
+        "prompt": "Qu'est-ce qu'il y a sur le bureau ?",
         "options": [
-          "On achète des fruits et des légumes",
-          "On regarde un film",
-          "On nage",
-          "On emprunte des livres"
+          "Des livres",
+          "Des photos de famille",
+          "Un miroir",
+          "Une valise"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Comment appelle-t-on la cathédrale de Tours ?",
+        "prompt": "Où dort Minou, le chat ?",
         "options": [
-          "Cathédrale Saint-Gatien",
-          "Cathédrale Notre-Dame",
-          "Cathédrale Saint-Martin",
-          "Cathédrale Saint-Paul"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Quel jour a lieu le marché ?",
-        "options": [
-          "Le lundi",
-          "Le samedi matin",
-          "Le dimanche soir",
-          "Le mercredi"
+          "Dans l'armoire",
+          "Sur le lit de Camila",
+          "Sous le bureau",
+          "Dans la cuisine"
         ]
       }
     ]
@@ -52079,263 +51949,96 @@
     ]
   },
   {
-    "slug": "french-a1-dans-ma-ville-listening",
+    "slug": "french-a1-dans-ma-ville-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "dans-ma-ville",
-    "title": "Une promenade dans Tours",
+    "title": "Une journée à Sarajevo",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 91,
+    "orderIndex": 90,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Camila qui demande son chemin pour aller à la piscine.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Où se trouve... ?",
-      "Tournez à droite/gauche.",
-      "Continuez tout droit.",
-      "C'est loin ?"
-    ],
-    "vocabulary": [
-      {
-        "word": "Samedi",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "matin",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Camila",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "centre-ville",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "d’abord",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "banque",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Samedi matin, Camila va au centre-ville avec Léa. Elles vont d’abord à la banque, puis à la poste. Ensuite, elles vont au marché pour acheter des fruits. Camila veut aussi aller aux magasins près de la grande place. Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc. » La bibliothèque est à côté du musée. Après la visite, elles vont au parc et s’assoient près de la rivière. Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Une promenade dans Tours",
-      "mainTranscript": "Samedi matin, Camila va au centre-ville avec Léa. Elles vont d’abord à la banque, puis à la poste. Ensuite, elles vont au marché pour acheter des fruits. Camila veut aussi aller aux magasins près de la grande place. Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc. » La bibliothèque est à côté du musée. Après la visite, elles vont au parc et s’assoient près de la rivière. Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Samedi matin, Camila va au centre-ville avec Léa."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Elles vont d’abord à la banque, puis à la poste."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Ensuite, elles vont au marché pour acheter des fruits."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Camila veut aussi aller aux magasins près de la grande place."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "» La bibliothèque est à côté du musée."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Après la visite, elles vont au parc et s’assoient près de la rivière."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir."
-        }
+    "reading": {
+      "title": "Une journée à Sarajevo",
+      "parts": [
+        "Sarajevo est la capitale de la Bosnie-Herzégovine. La ville est entourée de montagnes.",
+        "Dans le centre, les visiteurs trouvent des églises, des mosquées et des marchés anciens. Cette diversité montre les cultures qui ont vécu dans la ville.",
+        "Les habitants prennent souvent un café dans le quartier de Baščaršija. Ils se promènent aussi près de la rivière Miljacka."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "Samedi",
-          "matin",
-          "Camila",
-          "centre-ville",
-          "d’abord",
-          "banque"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-dans-ma-ville-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Une promenade dans Tours » ? “Samedi matin Camila…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Samedi matin, Camila va au centre-ville avec Léa."
-              },
-              {
-                "id": "o2",
-                "text": "Elles vont d’abord à la banque, puis à la poste."
-              },
-              {
-                "id": "o3",
-                "text": "Ensuite, elles vont au marché pour acheter des fruits."
-              },
-              {
-                "id": "o4",
-                "text": "Camila veut aussi aller aux magasins près de la grande place."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Une promenade dans Tours » ? “Camila veut aussi aller…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Samedi matin, Camila va au centre-ville avec Léa."
-              },
-              {
-                "id": "o2",
-                "text": "Camila veut aussi aller aux magasins près de la grande place."
-              },
-              {
-                "id": "o3",
-                "text": "Elles vont d’abord à la banque, puis à la poste."
-              },
-              {
-                "id": "o4",
-                "text": "Ensuite, elles vont au marché pour acheter des fruits."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Une promenade dans Tours » ? “La bibliothèque est…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Samedi matin, Camila va au centre-ville avec Léa."
-              },
-              {
-                "id": "o2",
-                "text": "Elles vont d’abord à la banque, puis à la poste."
-              },
-              {
-                "id": "o3",
-                "text": "» La bibliothèque est à côté du musée."
-              },
-              {
-                "id": "o4",
-                "text": "Ensuite, elles vont au marché pour acheter des fruits."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Une promenade dans Tours » ? “Pour trouver la bibliothèque Léa explique le…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Samedi matin, Camila va au centre-ville avec Léa."
-              },
-              {
-                "id": "o2",
-                "text": "Elles vont d’abord à la banque, puis à la poste."
-              },
-              {
-                "id": "o3",
-                "text": "Ensuite, elles vont au marché pour acheter des fruits."
-              },
-              {
-                "id": "o4",
-                "text": "Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc. » La bibliothèque est à côté du musée."
-              }
-            ]
-          }
+      "questions": [
+        "Quelle ville est la capitale de la Bosnie-Herzégovine ?",
+        "Par quoi Sarajevo est-elle entourée ?",
+        "Que trouve-t-on au centre ?",
+        "Près de quelle rivière les habitants se promènent-ils ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "On va à la médiathèque.",
+          "On demande où se trouve le marché.",
+          "On achète des fruits au marché.",
+          "On va à la boulangerie avant de rentrer."
         ]
       },
-      "grammarTest": null
+      "text": "Sarajevo est la capitale de la Bosnie-Herzégovine. La ville est entourée de montagnes.\n\nDans le centre, les visiteurs trouvent des églises, des mosquées et des marchés anciens. Cette diversité montre les cultures qui ont vécu dans la ville.\n\nLes habitants prennent souvent un café dans le quartier de Baščaršija. Ils se promènent aussi près de la rivière Miljacka.",
+      "illustration": {
+        "alt": "Vue de Sarajevo et de ses montagnes"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Une promenade dans Tours » ? “Samedi matin Camila…”",
+        "prompt": "Quelle ville est la capitale de la Bosnie-Herzégovine ?",
         "options": [
-          "Samedi matin, Camila va au centre-ville avec Léa.",
-          "Elles vont d’abord à la banque, puis à la poste.",
-          "Ensuite, elles vont au marché pour acheter des fruits.",
-          "Camila veut aussi aller aux magasins près de la grande place."
-        ]
+          "Sarajevo",
+          "Paris",
+          "Rome",
+          "Berlin"
+        ],
+        "evidence": "Sarajevo est la capitale de la Bosnie-Herzégovine. La ville est entourée de montagnes. Dans le centre, les visiteurs trouvent des églises, des mosquées et des marchés anciens. Cette diversité montre les cultures qui ont vécu dans la ville. Les habitants prennent souvent un café dans le quartier de Baščaršija. Ils se promènent aussi près de la rivière Miljacka."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Une promenade dans Tours » ? “Camila veut aussi aller…”",
+        "prompt": "Par quoi Sarajevo est-elle entourée ?",
         "options": [
-          "Samedi matin, Camila va au centre-ville avec Léa.",
-          "Camila veut aussi aller aux magasins près de la grande place.",
-          "Elles vont d’abord à la banque, puis à la poste.",
-          "Ensuite, elles vont au marché pour acheter des fruits."
-        ]
+          "Des montagnes",
+          "Des volcans actifs",
+          "La mer uniquement",
+          "Un désert"
+        ],
+        "evidence": "Sarajevo est la capitale de la Bosnie-Herzégovine. La ville est entourée de montagnes. Dans le centre, les visiteurs trouvent des églises, des mosquées et des marchés anciens. Cette diversité montre les cultures qui ont vécu dans la ville. Les habitants prennent souvent un café dans le quartier de Baščaršija. Ils se promènent aussi près de la rivière Miljacka."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Une promenade dans Tours » ? “La bibliothèque est…”",
+        "prompt": "Que trouve-t-on au centre ?",
         "options": [
-          "Samedi matin, Camila va au centre-ville avec Léa.",
-          "Elles vont d’abord à la banque, puis à la poste.",
-          "» La bibliothèque est à côté du musée.",
-          "Ensuite, elles vont au marché pour acheter des fruits."
-        ]
+          "Des églises, des mosquées et des marchés",
+          "Seulement des stades",
+          "Seulement des hôtels",
+          "Seulement des écoles"
+        ],
+        "evidence": "Sarajevo est la capitale de la Bosnie-Herzégovine. La ville est entourée de montagnes. Dans le centre, les visiteurs trouvent des églises, des mosquées et des marchés anciens. Cette diversité montre les cultures qui ont vécu dans la ville. Les habitants prennent souvent un café dans le quartier de Baščaršija. Ils se promènent aussi près de la rivière Miljacka."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Une promenade dans Tours » ? “Pour trouver la bibliothèque Léa explique le…”",
+        "prompt": "Près de quelle rivière les habitants se promènent-ils ?",
         "options": [
-          "Samedi matin, Camila va au centre-ville avec Léa.",
-          "Elles vont d’abord à la banque, puis à la poste.",
-          "Ensuite, elles vont au marché pour acheter des fruits.",
-          "Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc. » La bibliothèque est à côté du musée."
-        ]
+          "La Miljacka",
+          "La Seine",
+          "Le Rhin",
+          "Le Danube"
+        ],
+        "evidence": "Sarajevo est la capitale de la Bosnie-Herzégovine. La ville est entourée de montagnes. Dans le centre, les visiteurs trouvent des églises, des mosquées et des marchés anciens. Cette diversité montre les cultures qui ont vécu dans la ville. Les habitants prennent souvent un café dans le quartier de Baščaršija. Ils se promènent aussi près de la rivière Miljacka."
       }
     ]
   },
@@ -53577,54 +53280,263 @@
     ]
   },
   {
-    "slug": "french-a1-dans-ma-ville-speaking",
+    "slug": "french-a1-dans-ma-ville-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "dans-ma-ville",
-    "title": "Demande ton chemin",
+    "title": "Une promenade dans Tours",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 92,
-    "estimatedMinutes": 8,
-    "description": "Demande et donne des indications à voix haute.",
-    "intro": "Demande et donne des indications à voix haute.",
-    "mission": "Demande et donne des indications à voix haute pour aller à un endroit de ta ville.",
+    "xpReward": 25,
+    "orderIndex": 91,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Camila qui demande son chemin pour aller à la piscine.",
+    "mission": "",
     "grammar": "",
     "phrases": [
       "Où se trouve... ?",
-      "Tournez à...",
-      "Continuez tout droit."
+      "Tournez à droite/gauche.",
+      "Continuez tout droit.",
+      "C'est loin ?"
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Excusez-moi, où se trouve la bibliothèque ?",
-        "translation": "Disculpe, ¿dónde está la biblioteca?"
+        "word": "Samedi",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Tournez à droite, puis continuez tout droit.",
-        "translation": "Gire a la derecha, luego siga todo recto."
+        "word": "matin",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "C'est loin d'ici ?",
-        "translation": "¿Está lejos de aquí?"
+        "word": "Camila",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "centre-ville",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "d’abord",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "banque",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Samedi matin, Camila va au centre-ville avec Léa. Elles vont d’abord à la banque, puis à la poste. Ensuite, elles vont au marché pour acheter des fruits. Camila veut aussi aller aux magasins près de la grande place. Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc. » La bibliothèque est à côté du musée. Après la visite, elles vont au parc et s’assoient près de la rivière. Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Une promenade dans Tours",
+      "mainTranscript": "Samedi matin, Camila va au centre-ville avec Léa. Elles vont d’abord à la banque, puis à la poste. Ensuite, elles vont au marché pour acheter des fruits. Camila veut aussi aller aux magasins près de la grande place. Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc. » La bibliothèque est à côté du musée. Après la visite, elles vont au parc et s’assoient près de la rivière. Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Samedi matin, Camila va au centre-ville avec Léa."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Elles vont d’abord à la banque, puis à la poste."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Ensuite, elles vont au marché pour acheter des fruits."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Camila veut aussi aller aux magasins près de la grande place."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "» La bibliothèque est à côté du musée."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Après la visite, elles vont au parc et s’assoient près de la rivière."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "Samedi",
+          "matin",
+          "Camila",
+          "centre-ville",
+          "d’abord",
+          "banque"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-dans-ma-ville-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Samedi matin, Camila va au centre-ville avec Léa."
+              },
+              {
+                "id": "o2",
+                "text": "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir."
+              },
+              {
+                "id": "o3",
+                "text": "Après la visite, elles vont au parc et s’assoient près de la rivière."
+              },
+              {
+                "id": "o4",
+                "text": "» La bibliothèque est à côté du musée."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir."
+              },
+              {
+                "id": "o2",
+                "text": "Après la visite, elles vont au parc et s’assoient près de la rivière."
+              },
+              {
+                "id": "o3",
+                "text": "» La bibliothèque est à côté du musée."
+              },
+              {
+                "id": "o4",
+                "text": "Ensuite, elles vont au marché pour acheter des fruits."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Elles vont d’abord à la banque, puis à la poste."
+              },
+              {
+                "id": "o2",
+                "text": "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir."
+              },
+              {
+                "id": "o3",
+                "text": "Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc."
+              },
+              {
+                "id": "o4",
+                "text": "Samedi matin, Camila va au centre-ville avec Léa."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Ensuite, elles vont au marché pour acheter des fruits."
+              },
+              {
+                "id": "o2",
+                "text": "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir."
+              },
+              {
+                "id": "o3",
+                "text": "Samedi matin, Camila va au centre-ville avec Léa."
+              },
+              {
+                "id": "o4",
+                "text": "Elles vont d’abord à la banque, puis à la poste."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Demande ton chemin à voix haute pour aller à un endroit de ta ville."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Samedi matin, Camila va au centre-ville avec Léa.",
+          "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir.",
+          "Après la visite, elles vont au parc et s’assoient près de la rivière.",
+          "» La bibliothèque est à côté du musée."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Donne des indications à un(e) camarade pour aller de l'école à un endroit connu."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir.",
+          "Après la visite, elles vont au parc et s’assoient près de la rivière.",
+          "» La bibliothèque est à côté du musée.",
+          "Ensuite, elles vont au marché pour acheter des fruits."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Elles vont d’abord à la banque, puis à la poste.",
+          "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir.",
+          "Pour trouver la bibliothèque, Léa explique le chemin : « Allez tout droit, tournez à gauche, puis continuez jusqu’au parc.",
+          "Samedi matin, Camila va au centre-ville avec Léa."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Ensuite, elles vont au marché pour acheter des fruits.",
+          "Camila aime marcher dans Tours parce que la ville est belle et facile à découvrir.",
+          "Samedi matin, Camila va au centre-ville avec Léa.",
+          "Elles vont d’abord à la banque, puis à la poste."
+        ]
       }
     ]
   },
@@ -53926,30 +53838,41 @@
     ]
   },
   {
-    "slug": "french-a1-dans-ma-ville-writing",
+    "slug": "french-a1-dans-ma-ville-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "dans-ma-ville",
-    "title": "Décris ta ville",
+    "title": "Demande ton chemin",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 93,
-    "estimatedMinutes": 12,
-    "description": "Décris ta ville ou ton quartier.",
-    "intro": "Décris ta ville ou ton quartier.",
-    "mission": "Décris ta ville ou ton quartier en 40 à 50 mots : les endroits importants et comment y aller.",
+    "xpReward": 20,
+    "orderIndex": 92,
+    "estimatedMinutes": 8,
+    "description": "Demande et donne des indications à voix haute.",
+    "intro": "Demande et donne des indications à voix haute.",
+    "mission": "Demande et donne des indications à voix haute pour aller à un endroit de ta ville.",
     "grammar": "",
     "phrases": [
-      "Dans ma ville, il y a...",
-      "Pour aller à..., tournez..."
+      "Où se trouve... ?",
+      "Tournez à...",
+      "Continuez tout droit."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Dans ma ville, il y a un parc, une médiathèque et un grand marché. Pour aller au marché, on continue tout droit puis on tourne à droite.",
-        "translation": "En mi ciudad hay un parque, una mediateca y un gran mercado. Para ir al mercado, se sigue todo recto y luego se gira a la derecha."
+        "speaker": "Toi",
+        "line": "Excusez-moi, où se trouve la bibliothèque ?",
+        "translation": "Disculpe, ¿dónde está la biblioteca?"
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Tournez à droite, puis continuez tout droit.",
+        "translation": "Gire a la derecha, luego siga todo recto."
+      },
+      {
+        "speaker": "Toi",
+        "line": "C'est loin d'ici ?",
+        "translation": "¿Está lejos de aquí?"
       }
     ],
     "reading": null,
@@ -53957,8 +53880,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Décris ta ville ou ton quartier (40 à 50 mots) avec au moins une indication de chemin."
+        "type": "speaking",
+        "prompt": "Demande ton chemin à voix haute pour aller à un endroit de ta ville."
+      },
+      {
+        "type": "practice",
+        "prompt": "Donne des indications à un(e) camarade pour aller de l'école à un endroit connu."
       }
     ]
   },
@@ -54215,283 +54142,39 @@
     ]
   },
   {
-    "slug": "french-a1-dans-ma-ville-grammar",
+    "slug": "french-a1-dans-ma-ville-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "dans-ma-ville",
-    "title": "Le verbe aller et l'impératif",
+    "title": "Décris ta ville",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 94,
-    "estimatedMinutes": 8,
-    "description": "Le verbe aller, les contractions au/à la/à l'/aux et l'impératif pour donner des indications.",
-    "intro": "Le verbe aller, les contractions au/à la/à l'/aux et l'impératif pour donner des indications.",
-    "mission": "",
-    "grammar": "Le verbe aller : je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont. Avec à, la préposition se contracte : à + le = au (au marché), à + la = à la (à la piscine), à + l' = à l' (à l'école), à + les = aux (aux magasins). Pour donner des indications, on utilise l'impératif : tournez à droite, allez tout droit, continuez jusqu'à la place. La question où se trouve... ? sert à demander un lieu : « Où se trouve la gare ? »",
+    "xpReward": 25,
+    "orderIndex": 93,
+    "estimatedMinutes": 12,
+    "description": "Décris ta ville ou ton quartier.",
+    "intro": "Décris ta ville ou ton quartier.",
+    "mission": "Décris ta ville ou ton quartier en 40 à 50 mots : les endroits importants et comment y aller.",
+    "grammar": "",
     "phrases": [
-      "Je vais...",
-      "au / à la / à l' / aux",
-      "Tournez... Continuez...",
-      "Où se trouve... ?"
+      "Dans ma ville, il y a...",
+      "Pour aller à..., tournez..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Dans ma ville, il y a un parc, une médiathèque et un grand marché. Pour aller au marché, on continue tout droit puis on tourne à droite.",
+        "translation": "En mi ciudad hay un parque, una mediateca y un gran mercado. Para ir al mercado, se sigue todo recto y luego se gira a la derecha."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-dans-ma-ville-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-dans-ma-ville-grammar-q1",
-            "type": "mcq",
-            "prompt": "Je vais ___ marché le samedi.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "b",
-                "text": "au"
-              },
-              {
-                "id": "a",
-                "text": "à"
-              },
-              {
-                "id": "c",
-                "text": "à la"
-              },
-              {
-                "id": "d",
-                "text": "aux"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-dans-ma-ville-grammar-q2",
-            "type": "mcq",
-            "prompt": "Nous allons ___ piscine cet après-midi.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "au"
-              },
-              {
-                "id": "b",
-                "text": "à la"
-              },
-              {
-                "id": "c",
-                "text": "à l'"
-              },
-              {
-                "id": "d",
-                "text": "aux"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-dans-ma-ville-grammar-q3",
-            "type": "mcq",
-            "prompt": "___ à droite, puis continuez tout droit.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "Tourne"
-              },
-              {
-                "id": "c",
-                "text": "Tournons"
-              },
-              {
-                "id": "b",
-                "text": "Tournez"
-              },
-              {
-                "id": "d",
-                "text": "Tourner"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-dans-ma-ville-grammar-q4",
-            "type": "mcq",
-            "prompt": "___ se trouve la médiathèque ?",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "b",
-                "text": "Quand"
-              },
-              {
-                "id": "c",
-                "text": "Comment"
-              },
-              {
-                "id": "d",
-                "text": "Quel"
-              },
-              {
-                "id": "a",
-                "text": "Où"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-dans-ma-ville-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Je vais à marché le samedi. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Je vais au marché le samedi."
-              },
-              {
-                "id": "a",
-                "text": "Je vais à marché le samedi."
-              },
-              {
-                "id": "c",
-                "text": "Je vais à la marché le samedi."
-              },
-              {
-                "id": "d",
-                "text": "Je vais aux marché le samedi."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-dans-ma-ville-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Nous allons au piscine cet après-midi. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Nous allons au piscine cet après-midi."
-              },
-              {
-                "id": "b",
-                "text": "Nous allons à la piscine cet après-midi."
-              },
-              {
-                "id": "c",
-                "text": "Nous allons à l' piscine cet après-midi."
-              },
-              {
-                "id": "d",
-                "text": "Nous allons aux piscine cet après-midi."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-dans-ma-ville-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Tourne à droite, puis continuez tout droit. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Tourne à droite, puis continuez tout droit."
-              },
-              {
-                "id": "c",
-                "text": "Tournons à droite, puis continuez tout droit."
-              },
-              {
-                "id": "b",
-                "text": "Tournez à droite, puis continuez tout droit."
-              },
-              {
-                "id": "d",
-                "text": "Tourner à droite, puis continuez tout droit."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-dans-ma-ville-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Quand se trouve la médiathèque ? » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Quand se trouve la médiathèque ?"
-              },
-              {
-                "id": "c",
-                "text": "Comment se trouve la médiathèque ?"
-              },
-              {
-                "id": "d",
-                "text": "Quel se trouve la médiathèque ?"
-              },
-              {
-                "id": "a",
-                "text": "Où se trouve la médiathèque ?"
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Le verbe aller et l'impératif",
-        "definition": "Le verbe aller : je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont. Avec à, la préposition se contracte : à + le = au (au marché), à + la = à la (à la piscine), à + l' = à l' (à l'école), à + les = aux (aux magasins). Pour donner des indications, on utilise l'impératif : tournez à droite, allez tout droit, continuez jusqu'à la place. La question où se trouve... ? sert à demander un lieu : « Où se trouve la gare ? »",
-        "structure": "Forme à observer : Le verbe aller et l'impératif. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Le verbe aller, les contractions au/à la/à l'/aux et l'impératif pour donner des indications.",
-        "examples": [
-          "Je vais au marché le samedi.",
-          "Nous allons à la piscine cet après-midi.",
-          "Tournez à droite, puis continuez tout droit.",
-          "Où se trouve la médiathèque ?"
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "Je vais ___ marché le samedi.",
-        "options": [
-          "à",
-          "au",
-          "à la",
-          "aux"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Nous allons ___ piscine cet après-midi.",
-        "options": [
-          "au",
-          "à la",
-          "à l'",
-          "aux"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ à droite, puis continuez tout droit.",
-        "options": [
-          "Tourne",
-          "Tournez",
-          "Tournons",
-          "Tourner"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ se trouve la médiathèque ?",
-        "options": [
-          "Où",
-          "Quand",
-          "Comment",
-          "Quel"
-        ]
+        "type": "writing",
+        "prompt": "Décris ta ville ou ton quartier (40 à 50 mots) avec au moins une indication de chemin."
       }
     ]
   },
@@ -56095,116 +55778,270 @@
     ]
   },
   {
-    "slug": "french-a1-dans-ma-ville-vocabulary",
+    "slug": "french-a1-dans-ma-ville-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "dans-ma-ville",
-    "title": "Les lieux publics et les directions",
+    "title": "Le verbe aller et l'impératif",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 95,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire des lieux publics et des directions.",
-    "intro": "Vocabulaire des lieux publics et des directions.",
+    "orderIndex": 94,
+    "estimatedMinutes": 8,
+    "description": "Le verbe aller, les contractions au/à la/à l'/aux et l'impératif pour donner des indications.",
+    "intro": "Le verbe aller, les contractions au/à la/à l'/aux et l'impératif pour donner des indications.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "la piscine",
-        "translation": "la piscina",
-        "example": "Karim va à la piscine."
-      },
-      {
-        "word": "le marché",
-        "translation": "el mercado",
-        "example": "Nous achetons des fruits au marché."
-      },
-      {
-        "word": "la médiathèque",
-        "translation": "la mediateca",
-        "example": "Léa emprunte des livres à la médiathèque."
-      },
-      {
-        "word": "la boulangerie",
-        "translation": "la panadería",
-        "example": "Nous achetons du pain à la boulangerie."
-      },
-      {
-        "word": "la cathédrale",
-        "translation": "la catedral",
-        "example": "La cathédrale de Tours est très grande."
-      },
-      {
-        "word": "la place",
-        "translation": "la plaza",
-        "example": "Le marché est sur la place."
-      },
-      {
-        "word": "le centre-ville",
-        "translation": "el centro de la ciudad",
-        "example": "Le centre-ville de Tours est joli."
-      },
-      {
-        "word": "à droite / à gauche",
-        "translation": "a la derecha / a la izquierda",
-        "example": "Tournez à droite."
-      },
-      {
-        "word": "tout droit",
-        "translation": "todo recto",
-        "example": "Continuez tout droit."
-      },
-      {
-        "word": "tourner",
-        "translation": "girar",
-        "example": "Tournez au feu."
-      },
-      {
-        "word": "continuer",
-        "translation": "seguir/continuar",
-        "example": "Continuez jusqu'à la place."
-      },
-      {
-        "word": "où se trouve... ?",
-        "translation": "¿dónde está...?",
-        "example": "Où se trouve la gare ?"
-      }
+    "grammar": "Le verbe aller : je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont. Avec à, la préposition se contracte : à + le = au (au marché), à + la = à la (à la piscine), à + l' = à l' (à l'école), à + les = aux (aux magasins). Pour donner des indications, on utilise l'impératif : tournez à droite, allez tout droit, continuez jusqu'à la place. La question où se trouve... ? sert à demander un lieu : « Où se trouve la gare ? »",
+    "phrases": [
+      "Je vais...",
+      "au / à la / à l' / aux",
+      "Tournez... Continuez...",
+      "Où se trouve... ?"
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-dans-ma-ville-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-dans-ma-ville-grammar-q1",
+            "type": "mcq",
+            "prompt": "Je vais ___ marché le samedi.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "à"
+              },
+              {
+                "id": "b",
+                "text": "à la"
+              },
+              {
+                "id": "c",
+                "text": "aux"
+              },
+              {
+                "id": "d",
+                "text": "au"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-dans-ma-ville-grammar-q2",
+            "type": "mcq",
+            "prompt": "Nous allons ___ piscine cet après-midi.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "au"
+              },
+              {
+                "id": "b",
+                "text": "à la"
+              },
+              {
+                "id": "c",
+                "text": "à l'"
+              },
+              {
+                "id": "d",
+                "text": "aux"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-dans-ma-ville-grammar-q3",
+            "type": "mcq",
+            "prompt": "___ à droite, puis continuez tout droit.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tourne"
+              },
+              {
+                "id": "b",
+                "text": "Tournez"
+              },
+              {
+                "id": "c",
+                "text": "Tournons"
+              },
+              {
+                "id": "d",
+                "text": "Tourner"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-dans-ma-ville-grammar-q4",
+            "type": "mcq",
+            "prompt": "___ se trouve la médiathèque ?",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "Quand"
+              },
+              {
+                "id": "b",
+                "text": "Comment"
+              },
+              {
+                "id": "c",
+                "text": "Où"
+              },
+              {
+                "id": "d",
+                "text": "Quel"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-dans-ma-ville-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Je vais au marché le samedi. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Je vais à marché le samedi."
+              },
+              {
+                "id": "b",
+                "text": "Je vais au marché le samedi."
+              },
+              {
+                "id": "c",
+                "text": "Je vais à la marché le samedi."
+              },
+              {
+                "id": "d",
+                "text": "Je vais aux marché le samedi."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-dans-ma-ville-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Nous allons à la piscine cet après-midi. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Nous allons au piscine cet après-midi."
+              },
+              {
+                "id": "b",
+                "text": "Nous allons à la piscine cet après-midi."
+              },
+              {
+                "id": "c",
+                "text": "Nous allons à l' piscine cet après-midi."
+              },
+              {
+                "id": "d",
+                "text": "Nous allons aux piscine cet après-midi."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-dans-ma-ville-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Tournez à droite, puis continuez tout droit. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tourne à droite, puis continuez tout droit."
+              },
+              {
+                "id": "b",
+                "text": "Tournez à droite, puis continuez tout droit."
+              },
+              {
+                "id": "c",
+                "text": "Tournons à droite, puis continuez tout droit."
+              },
+              {
+                "id": "d",
+                "text": "Tourner à droite, puis continuez tout droit."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-dans-ma-ville-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Où se trouve la médiathèque ? » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Où se trouve la médiathèque ?"
+              },
+              {
+                "id": "b",
+                "text": "Quand se trouve la médiathèque ?"
+              },
+              {
+                "id": "c",
+                "text": "Comment se trouve la médiathèque ?"
+              },
+              {
+                "id": "d",
+                "text": "Quel se trouve la médiathèque ?"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « la boulangerie » ?",
+        "prompt": "Je vais ___ marché le samedi.",
         "options": [
-          "La panadería",
-          "La piscina",
-          "La plaza",
-          "La catedral"
+          "à",
+          "au",
+          "à la",
+          "aux"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « tout droit » ?",
+        "prompt": "Nous allons ___ piscine cet après-midi.",
         "options": [
-          "A la derecha",
-          "A la izquierda",
-          "Todo recto",
-          "Detrás"
+          "au",
+          "à la",
+          "à l'",
+          "aux"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « tourner » ?",
+        "prompt": "___ à droite, puis continuez tout droit.",
         "options": [
-          "Girar",
-          "Continuar",
-          "Parar",
-          "Comprar"
+          "Tourne",
+          "Tournez",
+          "Tournons",
+          "Tourner"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "___ se trouve la médiathèque ?",
+        "options": [
+          "Où",
+          "Quand",
+          "Comment",
+          "Quel"
         ]
       }
     ]
@@ -57606,91 +57443,116 @@
     ]
   },
   {
-    "slug": "french-a1-dans-ma-ville-dialogue",
+    "slug": "french-a1-dans-ma-ville-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "dans-ma-ville",
-    "title": "Où est la gare ?",
+    "title": "Les lieux publics et les directions",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 96,
-    "estimatedMinutes": 10,
-    "description": "Camila demande son chemin pour aller à la gare.",
-    "intro": "Camila doit prendre le train et demande son chemin à un passant dans la rue.",
+    "orderIndex": 95,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire des lieux publics et des directions.",
+    "intro": "Vocabulaire des lieux publics et des directions.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Où est... ?",
-      "Allez tout droit.",
-      "Tournez à gauche.",
-      "C'est à... minutes à pied."
-    ],
-    "vocabulary": [],
-    "dialogue": [
+    "phrases": [],
+    "vocabulary": [
       {
-        "speaker": "Camila",
-        "line": "Excusez-moi, où est la gare, s'il vous plaît ?",
-        "translation": "Disculpe, ¿dónde está la estación de tren, por favor?"
+        "word": "la piscine",
+        "translation": "la piscina",
+        "example": "Karim va à la piscine."
       },
       {
-        "speaker": "Passant",
-        "line": "Allez tout droit, puis tournez à gauche au feu.",
-        "translation": "Vaya todo recto, luego gire a la izquierda en el semáforo."
+        "word": "le marché",
+        "translation": "el mercado",
+        "example": "Nous achetons des fruits au marché."
       },
       {
-        "speaker": "Camila",
-        "line": "C'est loin d'ici ?",
-        "translation": "¿Está lejos de aquí?"
+        "word": "la médiathèque",
+        "translation": "la mediateca",
+        "example": "Léa emprunte des livres à la médiathèque."
       },
       {
-        "speaker": "Passant",
-        "line": "Non, c'est à dix minutes à pied.",
-        "translation": "No, está a diez minutos a pie."
+        "word": "la boulangerie",
+        "translation": "la panadería",
+        "example": "Nous achetons du pain à la boulangerie."
       },
       {
-        "speaker": "Camila",
-        "line": "Merci beaucoup pour votre aide !",
-        "translation": "¡Muchas gracias por su ayuda!"
+        "word": "la cathédrale",
+        "translation": "la catedral",
+        "example": "La cathédrale de Tours est très grande."
       },
       {
-        "speaker": "Passant",
-        "line": "De rien, bon voyage !",
-        "translation": "De nada, ¡buen viaje!"
+        "word": "la place",
+        "translation": "la plaza",
+        "example": "Le marché est sur la place."
+      },
+      {
+        "word": "le centre-ville",
+        "translation": "el centro de la ciudad",
+        "example": "Le centre-ville de Tours est joli."
+      },
+      {
+        "word": "à droite / à gauche",
+        "translation": "a la derecha / a la izquierda",
+        "example": "Tournez à droite."
+      },
+      {
+        "word": "tout droit",
+        "translation": "todo recto",
+        "example": "Continuez tout droit."
+      },
+      {
+        "word": "tourner",
+        "translation": "girar",
+        "example": "Tournez au feu."
+      },
+      {
+        "word": "continuer",
+        "translation": "seguir/continuar",
+        "example": "Continuez jusqu'à la place."
+      },
+      {
+        "word": "où se trouve... ?",
+        "translation": "¿dónde está...?",
+        "example": "Où se trouve la gare ?"
       }
     ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que cherche Camila ?",
+        "prompt": "Que signifie « la boulangerie » ?",
         "options": [
-          "Le marché",
-          "La gare",
-          "La piscine",
-          "La cathédrale"
+          "La panadería",
+          "La piscina",
+          "La plaza",
+          "La catedral"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Comment aller à la gare ?",
+        "prompt": "Que signifie « tout droit » ?",
         "options": [
-          "Tout droit puis à gauche au feu",
-          "À droite seulement",
-          "Tout droit seulement",
-          "À gauche puis à droite"
+          "A la derecha",
+          "A la izquierda",
+          "Todo recto",
+          "Detrás"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "À combien de minutes à pied est la gare ?",
+        "prompt": "Que signifie « tourner » ?",
         "options": [
-          "Cinq minutes",
-          "Dix minutes",
-          "Vingt minutes",
-          "Une heure"
+          "Girar",
+          "Continuar",
+          "Parar",
+          "Comprar"
         ]
       }
     ]
@@ -57936,88 +57798,91 @@
     ]
   },
   {
-    "slug": "french-a1-mes-loisirs-reading",
+    "slug": "french-a1-dans-ma-ville-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "mes-loisirs",
-    "title": "Juan Luis Guerra et la bachata",
+    "skill": "dialogue",
+    "unitId": "dans-ma-ville",
+    "title": "Où est la gare ?",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 100,
+    "xpReward": 20,
+    "orderIndex": 96,
     "estimatedMinutes": 10,
-    "description": "Le musicien dominicain Juan Luis Guerra et la bachata dans le monde, en trois parties.",
-    "intro": "Le musicien dominicain Juan Luis Guerra et la bachata dans le monde, en trois parties.",
+    "description": "Camila demande son chemin pour aller à la gare.",
+    "intro": "Camila doit prendre le train et demande son chemin à un passant dans la rue.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
+    "phrases": [
+      "Où est... ?",
+      "Allez tout droit.",
+      "Tournez à gauche.",
+      "C'est à... minutes à pied."
+    ],
     "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Juan Luis Guerra et la bachata",
-      "parts": [
-        "Juan Luis Guerra est un musicien dominicain très célèbre. Le samedi, beaucoup de personnes aiment faire des activités différentes : le sport, la musique ou la danse. Juan Luis Guerra, lui, fait de la musique depuis très jeune : il chante et il joue de la guitare. Il aime aussi le merengue et la bachata, deux styles de musique de la République dominicaine. Il en joue depuis plus de quarante ans, et il sait chanter dans plusieurs langues, dont le français.",
-        "La bachata est une danse et une musique très populaires dans le monde entier. En France aussi, beaucoup de personnes apprennent à danser la bachata dans des cours de danse. « Tu peux venir avec moi au cours de danse dimanche prochain ? » demande-t-on souvent entre amis. « Bien sûr, j'adore essayer de nouvelles choses ! » répond-on avec plaisir. La musique de Juan Luis Guerra aide beaucoup de gens à découvrir cette danse dominicaine.",
-        "Grâce à des artistes comme Juan Luis Guerra, la culture dominicaine voyage dans le monde entier : la bachata au bord de la Loire, en France, la guitare le soir, la danse entre amis. Et grâce à la musique, les gens de différents pays découvrent petit à petit la danse dominicaine, et ils adorent ça ! On partage ses passions et on apprend des autres, toutes les semaines. Ce mélange de cultures rend la musique vraiment riche, amusante, et pleine de nouvelles découvertes."
-      ],
-      "questions": [
-        "D'où vient Juan Luis Guerra ?",
-        "Que sait bien faire Juan Luis Guerra ?",
-        "Quels styles de musique aime Juan Luis Guerra ?",
-        "Depuis combien de temps Juan Luis Guerra fait-il de la musique ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "On présente Juan Luis Guerra, musicien dominicain.",
-          "On explique ce qu'est la bachata.",
-          "On parle des cours de danse en France.",
-          "La culture dominicaine voyage dans le monde."
-        ]
+    "dialogue": [
+      {
+        "speaker": "Camila",
+        "line": "Excusez-moi, où est la gare, s'il vous plaît ?",
+        "translation": "Disculpe, ¿dónde está la estación de tren, por favor?"
       },
-      "text": "Juan Luis Guerra est un musicien dominicain très célèbre. Le samedi, beaucoup de personnes aiment faire des activités différentes : le sport, la musique ou la danse. Juan Luis Guerra, lui, fait de la musique depuis très jeune : il chante et il joue de la guitare. Il aime aussi le merengue et la bachata, deux styles de musique de la République dominicaine. Il en joue depuis plus de quarante ans, et il sait chanter dans plusieurs langues, dont le français.\n\nLa bachata est une danse et une musique très populaires dans le monde entier. En France aussi, beaucoup de personnes apprennent à danser la bachata dans des cours de danse. « Tu peux venir avec moi au cours de danse dimanche prochain ? » demande-t-on souvent entre amis. « Bien sûr, j'adore essayer de nouvelles choses ! » répond-on avec plaisir. La musique de Juan Luis Guerra aide beaucoup de gens à découvrir cette danse dominicaine.\n\nGrâce à des artistes comme Juan Luis Guerra, la culture dominicaine voyage dans le monde entier : la bachata au bord de la Loire, en France, la guitare le soir, la danse entre amis. Et grâce à la musique, les gens de différents pays découvrent petit à petit la danse dominicaine, et ils adorent ça ! On partage ses passions et on apprend des autres, toutes les semaines. Ce mélange de cultures rend la musique vraiment riche, amusante, et pleine de nouvelles découvertes."
-    },
+      {
+        "speaker": "Passant",
+        "line": "Allez tout droit, puis tournez à gauche au feu.",
+        "translation": "Vaya todo recto, luego gire a la izquierda en el semáforo."
+      },
+      {
+        "speaker": "Camila",
+        "line": "C'est loin d'ici ?",
+        "translation": "¿Está lejos de aquí?"
+      },
+      {
+        "speaker": "Passant",
+        "line": "Non, c'est à dix minutes à pied.",
+        "translation": "No, está a diez minutos a pie."
+      },
+      {
+        "speaker": "Camila",
+        "line": "Merci beaucoup pour votre aide !",
+        "translation": "¡Muchas gracias por su ayuda!"
+      },
+      {
+        "speaker": "Passant",
+        "line": "De rien, bon voyage !",
+        "translation": "De nada, ¡buen viaje!"
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "D'où vient Juan Luis Guerra ?",
+        "prompt": "Que cherche Camila ?",
         "options": [
-          "De France",
-          "De la République dominicaine",
-          "Du Maroc",
-          "D'Espagne"
+          "Le marché",
+          "La gare",
+          "La piscine",
+          "La cathédrale"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que sait bien faire Juan Luis Guerra ?",
+        "prompt": "Comment aller à la gare ?",
         "options": [
-          "Danser la bachata",
-          "Chanter et jouer de la guitare",
-          "Faire du vélo",
-          "Nager"
+          "Tout droit puis à gauche au feu",
+          "À droite seulement",
+          "Tout droit seulement",
+          "À gauche puis à droite"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Quels styles de musique aime Juan Luis Guerra ?",
+        "prompt": "À combien de minutes à pied est la gare ?",
         "options": [
-          "Le rock et le jazz",
-          "Le merengue et la bachata",
-          "La musique classique",
-          "Le rap"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Depuis combien de temps Juan Luis Guerra fait-il de la musique ?",
-        "options": [
-          "Dix ans",
-          "Vingt ans",
-          "Plus de quarante ans",
-          "Cinq ans"
+          "Cinq minutes",
+          "Dix minutes",
+          "Vingt minutes",
+          "Une heure"
         ]
       }
     ]
@@ -58513,258 +58378,96 @@
     ]
   },
   {
-    "slug": "french-a1-mes-loisirs-listening",
+    "slug": "french-a1-mes-loisirs-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "mes-loisirs",
-    "title": "Mes activités préférées",
+    "title": "Lionel Messi, enfant passionné de football",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 101,
+    "orderIndex": 100,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute Camila et Karim qui parlent de leurs loisirs et de leurs compétences.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Tu sais... ?",
-      "Je fais du/de la...",
-      "Je joue au/à la...",
-      "Tu peux... ?"
-    ],
-    "vocabulary": [
-      {
-        "word": "Pendant",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "temps",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "libre",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "faire",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "plusieurs",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "activités",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Pendant mon temps libre, je peux faire plusieurs activités. Le samedi matin, je fais du vélo avec Léa dans le parc. Karim joue au football avec ses amis et Paul joue aux jeux vidéo. Moi, je sais danser et je fais de la danse deux fois par semaine. Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien. Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille. Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis.",
-    "extra": {
-      "listeningType": "story",
-      "storyTitle": "Mes activités préférées",
-      "mainTranscript": "Pendant mon temps libre, je peux faire plusieurs activités. Le samedi matin, je fais du vélo avec Léa dans le parc. Karim joue au football avec ses amis et Paul joue aux jeux vidéo. Moi, je sais danser et je fais de la danse deux fois par semaine. Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien. Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille. Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Pendant mon temps libre, je peux faire plusieurs activités."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Le samedi matin, je fais du vélo avec Léa dans le parc."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Moi, je sais danser et je fais de la danse deux fois par semaine."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis."
-        }
+    "reading": {
+      "title": "Lionel Messi, enfant passionné de football",
+      "parts": [
+        "Lionel Messi est né à Rosario, en Argentine, en 1987. Petit, il passe beaucoup de temps à jouer au football.",
+        "À treize ans, il rejoint une académie professionnelle à Barcelone. Il s’entraine tous les jours et développe son talent.",
+        "Plus tard, il devient champion du monde avec l’Argentine en 2022. Il est considéré comme l’un des grands joueurs de l’histoire."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "Pendant",
-          "temps",
-          "libre",
-          "faire",
-          "plusieurs",
-          "activités"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-mes-loisirs-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Mes activités préférées » ? “Pendant mon temps…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Pendant mon temps libre, je peux faire plusieurs activités."
-              },
-              {
-                "id": "o2",
-                "text": "Le samedi matin, je fais du vélo avec Léa dans le parc."
-              },
-              {
-                "id": "o3",
-                "text": "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
-              },
-              {
-                "id": "o4",
-                "text": "Moi, je sais danser et je fais de la danse deux fois par semaine."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Mes activités préférées » ? “Karim joue au football avec…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Pendant mon temps libre, je peux faire plusieurs activités."
-              },
-              {
-                "id": "o2",
-                "text": "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
-              },
-              {
-                "id": "o3",
-                "text": "Le samedi matin, je fais du vélo avec Léa dans le parc."
-              },
-              {
-                "id": "o4",
-                "text": "Moi, je sais danser et je fais de la danse deux fois par semaine."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Mes activités préférées » ? “Je peux aussi jouer un peu…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Pendant mon temps libre, je peux faire plusieurs activités."
-              },
-              {
-                "id": "o2",
-                "text": "Le samedi matin, je fais du vélo avec Léa dans le parc."
-              },
-              {
-                "id": "o3",
-                "text": "Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien."
-              },
-              {
-                "id": "o4",
-                "text": "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Mes activités préférées » ? “Mes loisirs m’aident à me…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Pendant mon temps libre, je peux faire plusieurs activités."
-              },
-              {
-                "id": "o2",
-                "text": "Le samedi matin, je fais du vélo avec Léa dans le parc."
-              },
-              {
-                "id": "o3",
-                "text": "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
-              },
-              {
-                "id": "o4",
-                "text": "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis."
-              }
-            ]
-          }
+      "questions": [
+        "Où Messi est-il né ?",
+        "Pourquoi Messi rejoint-il Barcelone ?",
+        "Que fait-il tous les jours ?",
+        "Que gagne-t-il en 2022 ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "On présente Juan Luis Guerra, musicien dominicain.",
+          "On explique ce qu'est la bachata.",
+          "On parle des cours de danse en France.",
+          "La culture dominicaine voyage dans le monde."
         ]
       },
-      "grammarTest": null
+      "text": "Lionel Messi est né à Rosario, en Argentine, en 1987. Petit, il passe beaucoup de temps à jouer au football.\n\nÀ treize ans, il rejoint une académie professionnelle à Barcelone. Il s’entraine tous les jours et développe son talent.\n\nPlus tard, il devient champion du monde avec l’Argentine en 2022. Il est considéré comme l’un des grands joueurs de l’histoire.",
+      "illustration": {
+        "alt": "Lionel Messi joue au football"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Mes activités préférées » ? “Pendant mon temps…”",
+        "prompt": "Où Messi est-il né ?",
         "options": [
-          "Pendant mon temps libre, je peux faire plusieurs activités.",
-          "Le samedi matin, je fais du vélo avec Léa dans le parc.",
-          "Karim joue au football avec ses amis et Paul joue aux jeux vidéo.",
-          "Moi, je sais danser et je fais de la danse deux fois par semaine."
-        ]
+          "À Rosario",
+          "À Madrid",
+          "À Paris",
+          "À Lima"
+        ],
+        "evidence": "Lionel Messi est né à Rosario, en Argentine, en 1987. Petit, il passe beaucoup de temps à jouer au football. À treize ans, il rejoint une académie professionnelle à Barcelone. Il s’entraine tous les jours et développe son talent. Plus tard, il devient champion du monde avec l’Argentine en 2022. Il est considéré comme l’un des grands joueurs de l’histoire."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Mes activités préférées » ? “Karim joue au football avec…”",
+        "prompt": "Pourquoi Messi rejoint-il Barcelone ?",
         "options": [
-          "Pendant mon temps libre, je peux faire plusieurs activités.",
-          "Karim joue au football avec ses amis et Paul joue aux jeux vidéo.",
-          "Le samedi matin, je fais du vélo avec Léa dans le parc.",
-          "Moi, je sais danser et je fais de la danse deux fois par semaine."
-        ]
+          "Pour rejoindre une académie de football",
+          "Pour devenir médecin",
+          "Pour étudier la musique",
+          "Pour ouvrir un magasin"
+        ],
+        "evidence": "Lionel Messi est né à Rosario, en Argentine, en 1987. Petit, il passe beaucoup de temps à jouer au football. À treize ans, il rejoint une académie professionnelle à Barcelone. Il s’entraine tous les jours et développe son talent. Plus tard, il devient champion du monde avec l’Argentine en 2022. Il est considéré comme l’un des grands joueurs de l’histoire."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Mes activités préférées » ? “Je peux aussi jouer un peu…”",
+        "prompt": "Que fait-il tous les jours ?",
         "options": [
-          "Pendant mon temps libre, je peux faire plusieurs activités.",
-          "Le samedi matin, je fais du vélo avec Léa dans le parc.",
-          "Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien.",
-          "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
-        ]
+          "Il s’entraine",
+          "Il travaille dans un bureau",
+          "Il cuisine",
+          "Il voyage en bateau"
+        ],
+        "evidence": "Lionel Messi est né à Rosario, en Argentine, en 1987. Petit, il passe beaucoup de temps à jouer au football. À treize ans, il rejoint une académie professionnelle à Barcelone. Il s’entraine tous les jours et développe son talent. Plus tard, il devient champion du monde avec l’Argentine en 2022. Il est considéré comme l’un des grands joueurs de l’histoire."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Mes activités préférées » ? “Mes loisirs m’aident à me…”",
+        "prompt": "Que gagne-t-il en 2022 ?",
         "options": [
-          "Pendant mon temps libre, je peux faire plusieurs activités.",
-          "Le samedi matin, je fais du vélo avec Léa dans le parc.",
-          "Karim joue au football avec ses amis et Paul joue aux jeux vidéo.",
-          "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis."
-        ]
+          "La Coupe du monde",
+          "Un prix Nobel",
+          "Une médaille de danse",
+          "Un tournoi scolaire"
+        ],
+        "evidence": "Lionel Messi est né à Rosario, en Argentine, en 1987. Petit, il passe beaucoup de temps à jouer au football. À treize ans, il rejoint une académie professionnelle à Barcelone. Il s’entraine tous les jours et développe son talent. Plus tard, il devient champion du monde avec l’Argentine en 2022. Il est considéré comme l’un des grands joueurs de l’histoire."
       }
     ]
   },
@@ -59991,55 +59694,258 @@
     ]
   },
   {
-    "slug": "french-a1-mes-loisirs-speaking",
+    "slug": "french-a1-mes-loisirs-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "mes-loisirs",
-    "title": "Parle de tes loisirs",
+    "title": "Mes activités préférées",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 102,
-    "estimatedMinutes": 8,
-    "description": "Décris à voix haute tes loisirs.",
-    "intro": "Décris à voix haute tes loisirs.",
-    "mission": "Dis à voix haute trois loisirs que tu fais et un que tu sais bien faire.",
+    "xpReward": 25,
+    "orderIndex": 101,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute Camila et Karim qui parlent de leurs loisirs et de leurs compétences.",
+    "mission": "",
     "grammar": "",
     "phrases": [
+      "Tu sais... ?",
       "Je fais du/de la...",
       "Je joue au/à la...",
-      "Je sais...",
-      "Je peux..."
+      "Tu peux... ?"
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Je fais du vélo et je joue au volley.",
-        "translation": "Hago ciclismo y juego al vóley."
+        "word": "Pendant",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Et tu sais jouer d'un instrument ?",
-        "translation": "¿Y sabes tocar algún instrumento?"
+        "word": "temps",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Oui, je sais jouer de la guitare.",
-        "translation": "Sí, sé tocar la guitarra."
+        "word": "libre",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "faire",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "plusieurs",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "activités",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Pendant mon temps libre, je peux faire plusieurs activités. Le samedi matin, je fais du vélo avec Léa dans le parc. Karim joue au football avec ses amis et Paul joue aux jeux vidéo. Moi, je sais danser et je fais de la danse deux fois par semaine. Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien. Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille. Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis.",
+    "extra": {
+      "listeningType": "story",
+      "storyTitle": "Mes activités préférées",
+      "mainTranscript": "Pendant mon temps libre, je peux faire plusieurs activités. Le samedi matin, je fais du vélo avec Léa dans le parc. Karim joue au football avec ses amis et Paul joue aux jeux vidéo. Moi, je sais danser et je fais de la danse deux fois par semaine. Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien. Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille. Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Pendant mon temps libre, je peux faire plusieurs activités."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Le samedi matin, je fais du vélo avec Léa dans le parc."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Moi, je sais danser et je fais de la danse deux fois par semaine."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "Pendant",
+          "temps",
+          "libre",
+          "faire",
+          "plusieurs",
+          "activités"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-mes-loisirs-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Pendant mon temps libre, je peux faire plusieurs activités."
+              },
+              {
+                "id": "o2",
+                "text": "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis."
+              },
+              {
+                "id": "o3",
+                "text": "Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille."
+              },
+              {
+                "id": "o4",
+                "text": "Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis."
+              },
+              {
+                "id": "o2",
+                "text": "Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille."
+              },
+              {
+                "id": "o3",
+                "text": "Pendant mon temps libre, je peux faire plusieurs activités."
+              },
+              {
+                "id": "o4",
+                "text": "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Le samedi matin, je fais du vélo avec Léa dans le parc."
+              },
+              {
+                "id": "o2",
+                "text": "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
+              },
+              {
+                "id": "o3",
+                "text": "Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien."
+              },
+              {
+                "id": "o4",
+                "text": "Pendant mon temps libre, je peux faire plusieurs activités."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
+              },
+              {
+                "id": "o2",
+                "text": "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis."
+              },
+              {
+                "id": "o3",
+                "text": "Pendant mon temps libre, je peux faire plusieurs activités."
+              },
+              {
+                "id": "o4",
+                "text": "Le samedi matin, je fais du vélo avec Léa dans le parc."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Dis à voix haute trois loisirs que tu fais et un que tu sais bien faire."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Pendant mon temps libre, je peux faire plusieurs activités.",
+          "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis.",
+          "Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille.",
+          "Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Demande à un(e) camarade ce qu'il/elle sait faire pendant son temps libre."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis.",
+          "Le dimanche, j’écoute de la musique, je lis des histoires et je téléphone à ma famille.",
+          "Pendant mon temps libre, je peux faire plusieurs activités.",
+          "Karim joue au football avec ses amis et Paul joue aux jeux vidéo."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Le samedi matin, je fais du vélo avec Léa dans le parc.",
+          "Karim joue au football avec ses amis et Paul joue aux jeux vidéo.",
+          "Je peux aussi jouer un peu de la guitare, mais je ne sais pas encore jouer très bien.",
+          "Pendant mon temps libre, je peux faire plusieurs activités."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Karim joue au football avec ses amis et Paul joue aux jeux vidéo.",
+          "Mes loisirs m’aident à me détendre et à pratiquer le français avec mes nouveaux amis.",
+          "Pendant mon temps libre, je peux faire plusieurs activités.",
+          "Le samedi matin, je fais du vélo avec Léa dans le parc."
+        ]
       }
     ]
   },
@@ -60341,31 +60247,42 @@
     ]
   },
   {
-    "slug": "french-a1-mes-loisirs-writing",
+    "slug": "french-a1-mes-loisirs-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "mes-loisirs",
-    "title": "Écris sur tes loisirs",
+    "title": "Parle de tes loisirs",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 103,
-    "estimatedMinutes": 12,
-    "description": "Décris tes loisirs préférés.",
-    "intro": "Décris tes loisirs préférés.",
-    "mission": "Décris tes loisirs en 40 à 50 mots avec faire, jouer, savoir ou pouvoir.",
+    "xpReward": 20,
+    "orderIndex": 102,
+    "estimatedMinutes": 8,
+    "description": "Décris à voix haute tes loisirs.",
+    "intro": "Décris à voix haute tes loisirs.",
+    "mission": "Dis à voix haute trois loisirs que tu fais et un que tu sais bien faire.",
     "grammar": "",
     "phrases": [
       "Je fais du/de la...",
       "Je joue au/à la...",
-      "Je sais..."
+      "Je sais...",
+      "Je peux..."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Le week-end, je fais du vélo et je joue au volley avec mes amis. Je sais aussi jouer de la guitare, mais je ne peux pas encore bien danser.",
-        "translation": "El fin de semana, hago ciclismo y juego al vóley con mis amigos. También sé tocar la guitarra, pero todavía no puedo bailar bien."
+        "speaker": "Toi",
+        "line": "Je fais du vélo et je joue au volley.",
+        "translation": "Hago ciclismo y juego al vóley."
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Et tu sais jouer d'un instrument ?",
+        "translation": "¿Y sabes tocar algún instrumento?"
+      },
+      {
+        "speaker": "Toi",
+        "line": "Oui, je sais jouer de la guitare.",
+        "translation": "Sí, sé tocar la guitarra."
       }
     ],
     "reading": null,
@@ -60373,8 +60290,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Décris tes loisirs (40 à 50 mots) avec au moins un verbe faire, jouer, savoir ou pouvoir."
+        "type": "speaking",
+        "prompt": "Dis à voix haute trois loisirs que tu fais et un que tu sais bien faire."
+      },
+      {
+        "type": "practice",
+        "prompt": "Demande à un(e) camarade ce qu'il/elle sait faire pendant son temps libre."
       }
     ]
   },
@@ -60631,282 +60552,40 @@
     ]
   },
   {
-    "slug": "french-a1-mes-loisirs-grammar",
+    "slug": "french-a1-mes-loisirs-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "mes-loisirs",
-    "title": "Faire, jouer, pouvoir et savoir",
+    "title": "Écris sur tes loisirs",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 104,
-    "estimatedMinutes": 8,
-    "description": "Faire du/de la, jouer au/à la/de, pouvoir et savoir.",
-    "intro": "Faire du/de la, jouer au/à la/de, pouvoir et savoir.",
-    "mission": "",
-    "grammar": "Pour les activités et les sports, on utilise faire du (masculin) ou faire de la (féminin) : faire du vélo, faire de la danse. Pour les jeux et sports avec ballon, on utilise jouer au (masculin) ou jouer à la (féminin) : jouer au volley, jouer à la pétanque. Pour un instrument de musique, on utilise jouer de : jouer de la guitare. Le verbe pouvoir (capacité/permission) : je peux, tu peux, il/elle peut, nous pouvons, vous pouvez, ils/elles peuvent. Le verbe savoir (compétence apprise) : je sais, tu sais, il/elle sait, nous savons, vous savez, ils/elles savent. Exemple : « Je sais danser, mais je ne peux pas venir aujourd'hui. »",
+    "xpReward": 25,
+    "orderIndex": 103,
+    "estimatedMinutes": 12,
+    "description": "Décris tes loisirs préférés.",
+    "intro": "Décris tes loisirs préférés.",
+    "mission": "Décris tes loisirs en 40 à 50 mots avec faire, jouer, savoir ou pouvoir.",
+    "grammar": "",
     "phrases": [
-      "faire du / de la...",
-      "jouer au / à la / de...",
-      "Je peux... / Je sais..."
+      "Je fais du/de la...",
+      "Je joue au/à la...",
+      "Je sais..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Le week-end, je fais du vélo et je joue au volley avec mes amis. Je sais aussi jouer de la guitare, mais je ne peux pas encore bien danser.",
+        "translation": "El fin de semana, hago ciclismo y juego al vóley con mis amigos. También sé tocar la guitarra, pero todavía no puedo bailar bien."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-mes-loisirs-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-mes-loisirs-grammar-q1",
-            "type": "mcq",
-            "prompt": "Camila fait ___ vélo le samedi.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "b",
-                "text": "du"
-              },
-              {
-                "id": "a",
-                "text": "au"
-              },
-              {
-                "id": "c",
-                "text": "de la"
-              },
-              {
-                "id": "d",
-                "text": "à la"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-mes-loisirs-grammar-q2",
-            "type": "mcq",
-            "prompt": "Je joue ___ volley avec mes amis.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "b",
-                "text": "du"
-              },
-              {
-                "id": "a",
-                "text": "au"
-              },
-              {
-                "id": "c",
-                "text": "de la"
-              },
-              {
-                "id": "d",
-                "text": "à la"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-mes-loisirs-grammar-q3",
-            "type": "mcq",
-            "prompt": "Karim joue ___ guitare.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "au"
-              },
-              {
-                "id": "b",
-                "text": "du"
-              },
-              {
-                "id": "c",
-                "text": "de la"
-              },
-              {
-                "id": "d",
-                "text": "à"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-mes-loisirs-grammar-q4",
-            "type": "mcq",
-            "prompt": "Tu ___ danser la bachata ?",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "peux"
-              },
-              {
-                "id": "c",
-                "text": "fais"
-              },
-              {
-                "id": "d",
-                "text": "joues"
-              },
-              {
-                "id": "b",
-                "text": "sais"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-mes-loisirs-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Camila fait au vélo le samedi. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Camila fait du vélo le samedi."
-              },
-              {
-                "id": "a",
-                "text": "Camila fait au vélo le samedi."
-              },
-              {
-                "id": "c",
-                "text": "Camila fait de la vélo le samedi."
-              },
-              {
-                "id": "d",
-                "text": "Camila fait à la vélo le samedi."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-mes-loisirs-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Je joue du volley avec mes amis. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Je joue du volley avec mes amis."
-              },
-              {
-                "id": "a",
-                "text": "Je joue au volley avec mes amis."
-              },
-              {
-                "id": "c",
-                "text": "Je joue de la volley avec mes amis."
-              },
-              {
-                "id": "d",
-                "text": "Je joue à la volley avec mes amis."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-mes-loisirs-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Karim joue au guitare. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Karim joue au guitare."
-              },
-              {
-                "id": "b",
-                "text": "Karim joue du guitare."
-              },
-              {
-                "id": "c",
-                "text": "Karim joue de la guitare."
-              },
-              {
-                "id": "d",
-                "text": "Karim joue à guitare."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-mes-loisirs-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Tu peux danser la bachata ? » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Tu peux danser la bachata ?"
-              },
-              {
-                "id": "c",
-                "text": "Tu fais danser la bachata ?"
-              },
-              {
-                "id": "d",
-                "text": "Tu joues danser la bachata ?"
-              },
-              {
-                "id": "b",
-                "text": "Tu sais danser la bachata ?"
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Faire, jouer, pouvoir et savoir",
-        "definition": "Pour les activités et les sports, on utilise faire du (masculin) ou faire de la (féminin) : faire du vélo, faire de la danse. Pour les jeux et sports avec ballon, on utilise jouer au (masculin) ou jouer à la (féminin) : jouer au volley, jouer à la pétanque. Pour un instrument de musique, on utilise jouer de : jouer de la guitare. Le verbe pouvoir (capacité/permission) : je peux, tu peux, il/elle peut, nous pouvons, vous pouvez, ils/elles peuvent. Le verbe savoir (compétence apprise) : je sais, tu sais, il/elle sait, nous savons, vous savez, ils/elles savent. Exemple : « Je sais danser, mais je ne peux pas venir aujourd'hui. »",
-        "structure": "Forme à observer : Faire, jouer, pouvoir et savoir. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Faire du/de la, jouer au/à la/de, pouvoir et savoir.",
-        "examples": [
-          "Camila fait du vélo le samedi.",
-          "Je joue au volley avec mes amis.",
-          "Karim joue de la guitare.",
-          "Tu sais danser la bachata ?"
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "Camila fait ___ vélo le samedi.",
-        "options": [
-          "au",
-          "du",
-          "de la",
-          "à la"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Je joue ___ volley avec mes amis.",
-        "options": [
-          "au",
-          "du",
-          "de la",
-          "à la"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Karim joue ___ guitare.",
-        "options": [
-          "au",
-          "du",
-          "de la",
-          "à"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Tu ___ danser la bachata ?",
-        "options": [
-          "peux",
-          "sais",
-          "fais",
-          "joues"
-        ]
+        "type": "writing",
+        "prompt": "Décris tes loisirs (40 à 50 mots) avec au moins un verbe faire, jouer, savoir ou pouvoir."
       }
     ]
   },
@@ -62510,116 +62189,269 @@
     ]
   },
   {
-    "slug": "french-a1-mes-loisirs-vocabulary",
+    "slug": "french-a1-mes-loisirs-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "mes-loisirs",
-    "title": "Les loisirs et les sports",
+    "title": "Faire, jouer, pouvoir et savoir",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 105,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire des loisirs et des sports.",
-    "intro": "Vocabulaire des loisirs et des sports.",
+    "orderIndex": 104,
+    "estimatedMinutes": 8,
+    "description": "Faire du/de la, jouer au/à la/de, pouvoir et savoir.",
+    "intro": "Faire du/de la, jouer au/à la/de, pouvoir et savoir.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "faire du vélo",
-        "translation": "andar en bicicleta",
-        "example": "Nous faisons du vélo au bord de la Loire."
-      },
-      {
-        "word": "faire de la danse",
-        "translation": "bailar (practicar danza)",
-        "example": "Camila fait de la danse le dimanche."
-      },
-      {
-        "word": "jouer au volley",
-        "translation": "jugar al vóley",
-        "example": "Je joue au volley l'après-midi."
-      },
-      {
-        "word": "jouer de la guitare",
-        "translation": "tocar la guitarra",
-        "example": "Karim joue de la guitare."
-      },
-      {
-        "word": "le sport",
-        "translation": "el deporte",
-        "example": "Le sport, c'est important pour moi."
-      },
-      {
-        "word": "la musique",
-        "translation": "la música",
-        "example": "J'aime la musique française."
-      },
-      {
-        "word": "le match",
-        "translation": "el partido",
-        "example": "Karim a un match de football."
-      },
-      {
-        "word": "le week-end",
-        "translation": "el fin de semana",
-        "example": "Le week-end, je me repose."
-      },
-      {
-        "word": "pouvoir",
-        "translation": "poder",
-        "example": "Tu peux venir avec moi ?"
-      },
-      {
-        "word": "savoir",
-        "translation": "saber",
-        "example": "Je sais danser la bachata."
-      },
-      {
-        "word": "depuis",
-        "translation": "desde (hace)",
-        "example": "Il joue de la guitare depuis quatre ans."
-      },
-      {
-        "word": "une passion",
-        "translation": "una pasión",
-        "example": "La danse est ma passion."
-      }
+    "grammar": "Pour les activités et les sports, on utilise faire du (masculin) ou faire de la (féminin) : faire du vélo, faire de la danse. Pour les jeux et sports avec ballon, on utilise jouer au (masculin) ou jouer à la (féminin) : jouer au volley, jouer à la pétanque. Pour un instrument de musique, on utilise jouer de : jouer de la guitare. Le verbe pouvoir (capacité/permission) : je peux, tu peux, il/elle peut, nous pouvons, vous pouvez, ils/elles peuvent. Le verbe savoir (compétence apprise) : je sais, tu sais, il/elle sait, nous savons, vous savez, ils/elles savent. Exemple : « Je sais danser, mais je ne peux pas venir aujourd'hui. »",
+    "phrases": [
+      "faire du / de la...",
+      "jouer au / à la / de...",
+      "Je peux... / Je sais..."
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-mes-loisirs-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-mes-loisirs-grammar-q1",
+            "type": "mcq",
+            "prompt": "Camila fait ___ vélo le samedi.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "au"
+              },
+              {
+                "id": "b",
+                "text": "du"
+              },
+              {
+                "id": "c",
+                "text": "de la"
+              },
+              {
+                "id": "d",
+                "text": "à la"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-mes-loisirs-grammar-q2",
+            "type": "mcq",
+            "prompt": "Je joue ___ volley avec mes amis.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "au"
+              },
+              {
+                "id": "b",
+                "text": "du"
+              },
+              {
+                "id": "c",
+                "text": "de la"
+              },
+              {
+                "id": "d",
+                "text": "à la"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-mes-loisirs-grammar-q3",
+            "type": "mcq",
+            "prompt": "Karim joue ___ guitare.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "au"
+              },
+              {
+                "id": "b",
+                "text": "du"
+              },
+              {
+                "id": "c",
+                "text": "à"
+              },
+              {
+                "id": "d",
+                "text": "de la"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-mes-loisirs-grammar-q4",
+            "type": "mcq",
+            "prompt": "Tu ___ danser la bachata ?",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "peux"
+              },
+              {
+                "id": "b",
+                "text": "fais"
+              },
+              {
+                "id": "c",
+                "text": "joues"
+              },
+              {
+                "id": "d",
+                "text": "sais"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-mes-loisirs-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Camila fait du vélo le samedi. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Camila fait au vélo le samedi."
+              },
+              {
+                "id": "b",
+                "text": "Camila fait du vélo le samedi."
+              },
+              {
+                "id": "c",
+                "text": "Camila fait de la vélo le samedi."
+              },
+              {
+                "id": "d",
+                "text": "Camila fait à la vélo le samedi."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-mes-loisirs-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Je joue au volley avec mes amis. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Je joue au volley avec mes amis."
+              },
+              {
+                "id": "b",
+                "text": "Je joue du volley avec mes amis."
+              },
+              {
+                "id": "c",
+                "text": "Je joue de la volley avec mes amis."
+              },
+              {
+                "id": "d",
+                "text": "Je joue à la volley avec mes amis."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-mes-loisirs-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Karim joue de la guitare. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Karim joue au guitare."
+              },
+              {
+                "id": "b",
+                "text": "Karim joue du guitare."
+              },
+              {
+                "id": "c",
+                "text": "Karim joue de la guitare."
+              },
+              {
+                "id": "d",
+                "text": "Karim joue à guitare."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-mes-loisirs-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Tu sais danser la bachata ? » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tu peux danser la bachata ?"
+              },
+              {
+                "id": "b",
+                "text": "Tu sais danser la bachata ?"
+              },
+              {
+                "id": "c",
+                "text": "Tu fais danser la bachata ?"
+              },
+              {
+                "id": "d",
+                "text": "Tu joues danser la bachata ?"
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « le match » ?",
+        "prompt": "Camila fait ___ vélo le samedi.",
         "options": [
-          "El partido",
-          "La música",
-          "El deporte",
-          "La pasión"
+          "au",
+          "du",
+          "de la",
+          "à la"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « savoir » ?",
+        "prompt": "Je joue ___ volley avec mes amis.",
         "options": [
-          "Poder",
-          "Saber",
-          "Jugar",
-          "Hacer"
+          "au",
+          "du",
+          "de la",
+          "à la"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « depuis » ?",
+        "prompt": "Karim joue ___ guitare.",
         "options": [
-          "Desde (hace)",
-          "Después",
-          "Antes",
-          "Durante"
+          "au",
+          "du",
+          "de la",
+          "à"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Tu ___ danser la bachata ?",
+        "options": [
+          "peux",
+          "sais",
+          "fais",
+          "joues"
         ]
       }
     ]
@@ -64021,91 +63853,116 @@
     ]
   },
   {
-    "slug": "french-a1-mes-loisirs-dialogue",
+    "slug": "french-a1-mes-loisirs-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "mes-loisirs",
-    "title": "Qu'est-ce que tu fais le week-end ?",
+    "title": "Les loisirs et les sports",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 106,
-    "estimatedMinutes": 10,
-    "description": "Léa demande à Camila ses projets du week-end.",
-    "intro": "Léa demande à Camila ce qu'elle fait pendant le week-end.",
+    "orderIndex": 105,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire des loisirs et des sports.",
+    "intro": "Vocabulaire des loisirs et des sports.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Qu'est-ce que tu fais le week-end ?",
-      "Je fais du/de la...",
-      "Tu veux venir ?",
-      "Je peux apprendre."
-    ],
-    "vocabulary": [],
-    "dialogue": [
+    "phrases": [],
+    "vocabulary": [
       {
-        "speaker": "Léa",
-        "line": "Qu'est-ce que tu fais le week-end, Camila ?",
-        "translation": "¿Qué haces el fin de semana, Camila?"
+        "word": "faire du vélo",
+        "translation": "andar en bicicleta",
+        "example": "Nous faisons du vélo au bord de la Loire."
       },
       {
-        "speaker": "Camila",
-        "line": "Le samedi, je fais du vélo et je joue au volley.",
-        "translation": "Los sábados, hago ciclismo y juego al vóley."
+        "word": "faire de la danse",
+        "translation": "bailar (practicar danza)",
+        "example": "Camila fait de la danse le dimanche."
       },
       {
-        "speaker": "Léa",
-        "line": "Et le dimanche ?",
-        "translation": "¿Y el domingo?"
+        "word": "jouer au volley",
+        "translation": "jugar al vóley",
+        "example": "Je joue au volley l'après-midi."
       },
       {
-        "speaker": "Camila",
-        "line": "Le dimanche, je fais de la danse. Tu veux venir avec moi ?",
-        "translation": "El domingo, hago baile. ¿Quieres venir conmigo?"
+        "word": "jouer de la guitare",
+        "translation": "tocar la guitarra",
+        "example": "Karim joue de la guitare."
       },
       {
-        "speaker": "Léa",
-        "line": "J'adorerais ! Je ne sais pas danser, mais je peux apprendre.",
-        "translation": "Me encantaría. No sé bailar, pero puedo aprender."
+        "word": "le sport",
+        "translation": "el deporte",
+        "example": "Le sport, c'est important pour moi."
       },
       {
-        "speaker": "Camila",
-        "line": "Parfait, je vais t'apprendre quelques pas !",
-        "translation": "¡Perfecto, te voy a enseñar unos pasos!"
+        "word": "la musique",
+        "translation": "la música",
+        "example": "J'aime la musique française."
+      },
+      {
+        "word": "le match",
+        "translation": "el partido",
+        "example": "Karim a un match de football."
+      },
+      {
+        "word": "le week-end",
+        "translation": "el fin de semana",
+        "example": "Le week-end, je me repose."
+      },
+      {
+        "word": "pouvoir",
+        "translation": "poder",
+        "example": "Tu peux venir avec moi ?"
+      },
+      {
+        "word": "savoir",
+        "translation": "saber",
+        "example": "Je sais danser la bachata."
+      },
+      {
+        "word": "depuis",
+        "translation": "desde (hace)",
+        "example": "Il joue de la guitare depuis quatre ans."
+      },
+      {
+        "word": "une passion",
+        "translation": "una pasión",
+        "example": "La danse est ma passion."
       }
     ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que fait Camila le samedi ?",
+        "prompt": "Que signifie « le match » ?",
         "options": [
-          "Elle danse",
-          "Elle fait du vélo et joue au volley",
-          "Elle joue de la guitare",
-          "Elle regarde un film"
+          "El partido",
+          "La música",
+          "El deporte",
+          "La pasión"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que fait Camila le dimanche ?",
+        "prompt": "Que signifie « savoir » ?",
         "options": [
-          "Du sport",
-          "De la danse",
-          "De la musique",
-          "Rien"
+          "Poder",
+          "Saber",
+          "Jugar",
+          "Hacer"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Léa sait-elle déjà danser ?",
+        "prompt": "Que signifie « depuis » ?",
         "options": [
-          "Oui, très bien",
-          "Non, mais elle veut apprendre",
-          "Elle déteste danser",
-          "Elle ne répond pas"
+          "Desde (hace)",
+          "Después",
+          "Antes",
+          "Durante"
         ]
       }
     ]
@@ -64351,88 +64208,91 @@
     ]
   },
   {
-    "slug": "french-a1-les-vetements-et-les-achats-reading",
+    "slug": "french-a1-mes-loisirs-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "les-vetements-et-les-achats",
-    "title": "Coco Chanel et la mode française",
+    "skill": "dialogue",
+    "unitId": "mes-loisirs",
+    "title": "Qu'est-ce que tu fais le week-end ?",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 110,
+    "xpReward": 20,
+    "orderIndex": 106,
     "estimatedMinutes": 10,
-    "description": "Une courte histoire de Coco Chanel, créatrice de mode française, en trois parties.",
-    "intro": "Une courte histoire de Coco Chanel, créatrice de mode française, en trois parties.",
+    "description": "Léa demande à Camila ses projets du week-end.",
+    "intro": "Léa demande à Camila ce qu'elle fait pendant le week-end.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
+    "phrases": [
+      "Qu'est-ce que tu fais le week-end ?",
+      "Je fais du/de la...",
+      "Tu veux venir ?",
+      "Je peux apprendre."
+    ],
     "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Coco Chanel et la mode française",
-      "parts": [
-        "Coco Chanel est une créatrice de mode très célèbre, née en France en 1883. Au début du vingtième siècle, elle ouvre un petit magasin de vêtements à Paris. « Regardez cette robe noire, elle est simple et élégante ! » disent souvent les clientes de son magasin. Coco Chanel préfère des couleurs simples : le noir, le blanc et le beige. Une vendeuse demande toujours aux clientes : « Vous cherchez quelque chose de particulier ? »",
-        "Coco Chanel invente la fameuse « petite robe noire », une robe simple que toutes les femmes peuvent porter. « Combien coûte cette robe ? » demandent les clientes. À l'époque, ses vêtements coûtent assez cher, mais ils deviennent très populaires. Elle crée aussi des chapeaux, des chaussures et un parfum célèbre, le Chanel N°5. « Ces vêtements vont très bien à toutes les femmes ! » disent les journalistes de mode.",
-        "Aujourd'hui, la maison Chanel vend encore des vêtements, des chapeaux et des parfums dans le monde entier. Beaucoup de gens vont à Paris pour découvrir la mode française et visiter les magasins Chanel. Cette histoire de Coco Chanel montre comment une idée simple, la petite robe noire, peut changer la mode pour toujours. Elle reste un symbole important de l'élégance française."
-      ],
-      "questions": [
-        "Où Coco Chanel ouvre-t-elle son magasin ?",
-        "Quelles couleurs préfère Coco Chanel ?",
-        "Comment s'appelle la robe inventée par Coco Chanel ?",
-        "Que crée aussi Coco Chanel ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "Coco Chanel ouvre un magasin à Paris.",
-          "Elle invente la petite robe noire.",
-          "Elle crée un parfum célèbre.",
-          "La maison Chanel devient connue dans le monde entier."
-        ]
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "line": "Qu'est-ce que tu fais le week-end, Camila ?",
+        "translation": "¿Qué haces el fin de semana, Camila?"
       },
-      "text": "Coco Chanel est une créatrice de mode très célèbre, née en France en 1883. Au début du vingtième siècle, elle ouvre un petit magasin de vêtements à Paris. « Regardez cette robe noire, elle est simple et élégante ! » disent souvent les clientes de son magasin. Coco Chanel préfère des couleurs simples : le noir, le blanc et le beige. Une vendeuse demande toujours aux clientes : « Vous cherchez quelque chose de particulier ? »\n\nCoco Chanel invente la fameuse « petite robe noire », une robe simple que toutes les femmes peuvent porter. « Combien coûte cette robe ? » demandent les clientes. À l'époque, ses vêtements coûtent assez cher, mais ils deviennent très populaires. Elle crée aussi des chapeaux, des chaussures et un parfum célèbre, le Chanel N°5. « Ces vêtements vont très bien à toutes les femmes ! » disent les journalistes de mode.\n\nAujourd'hui, la maison Chanel vend encore des vêtements, des chapeaux et des parfums dans le monde entier. Beaucoup de gens vont à Paris pour découvrir la mode française et visiter les magasins Chanel. Cette histoire de Coco Chanel montre comment une idée simple, la petite robe noire, peut changer la mode pour toujours. Elle reste un symbole important de l'élégance française."
-    },
+      {
+        "speaker": "Camila",
+        "line": "Le samedi, je fais du vélo et je joue au volley.",
+        "translation": "Los sábados, hago ciclismo y juego al vóley."
+      },
+      {
+        "speaker": "Léa",
+        "line": "Et le dimanche ?",
+        "translation": "¿Y el domingo?"
+      },
+      {
+        "speaker": "Camila",
+        "line": "Le dimanche, je fais de la danse. Tu veux venir avec moi ?",
+        "translation": "El domingo, hago baile. ¿Quieres venir conmigo?"
+      },
+      {
+        "speaker": "Léa",
+        "line": "J'adorerais ! Je ne sais pas danser, mais je peux apprendre.",
+        "translation": "Me encantaría. No sé bailar, pero puedo aprender."
+      },
+      {
+        "speaker": "Camila",
+        "line": "Parfait, je vais t'apprendre quelques pas !",
+        "translation": "¡Perfecto, te voy a enseñar unos pasos!"
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Où Coco Chanel ouvre-t-elle son magasin ?",
+        "prompt": "Que fait Camila le samedi ?",
         "options": [
-          "À l'école",
-          "À Paris",
-          "Pour un voyage",
-          "À Tours"
+          "Elle danse",
+          "Elle fait du vélo et joue au volley",
+          "Elle joue de la guitare",
+          "Elle regarde un film"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Quelles couleurs préfère Coco Chanel ?",
+        "prompt": "Que fait Camila le dimanche ?",
         "options": [
-          "Le rouge et le violet",
-          "Le noir, le blanc et le beige",
-          "Le vert et le jaune",
-          "Le rose"
+          "Du sport",
+          "De la danse",
+          "De la musique",
+          "Rien"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Comment s'appelle la robe inventée par Coco Chanel ?",
+        "prompt": "Léa sait-elle déjà danser ?",
         "options": [
-          "La robe verte",
-          "La petite robe noire",
-          "La robe bleue",
-          "La robe blanche"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Que crée aussi Coco Chanel ?",
-        "options": [
-          "Un parfum célèbre",
-          "Une école de musique",
-          "Un restaurant",
-          "Un journal"
+          "Oui, très bien",
+          "Non, mais elle veut apprendre",
+          "Elle déteste danser",
+          "Elle ne répond pas"
         ]
       }
     ]
@@ -64829,279 +64689,96 @@
     ]
   },
   {
-    "slug": "french-a1-les-vetements-et-les-achats-listening",
+    "slug": "french-a1-les-vetements-et-les-achats-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "les-vetements-et-les-achats",
-    "title": "La tenue de Camila",
+    "title": "Coco Chanel transforme la mode",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 111,
+    "orderIndex": 110,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute une première fois pour comprendre la situation, puis une deuxième fois pour vérifier les détails.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Je cherche...",
-      "Quelle couleur... ?",
-      "Combien coûte... ?",
-      "Je le/la prends."
-    ],
-    "vocabulary": [
-      {
-        "word": "Samedi",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "après-midi",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Camila",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "magasin",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "cherche",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "tenue",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Samedi après-midi, Camila va dans un magasin avec Léa. Elle cherche une tenue pour la fête de l’école. Elle regarde un pantalon noir, une robe violette et des chaussures blanches. Cette robe lui plaît beaucoup, mais elle est un peu chère. Camila demande à la vendeuse : « Combien coûte cette robe ? » La vendeuse répond : « Elle coûte trente euros. » Camila essaie la robe et les chaussures. La robe est à sa taille et les chaussures sont confortables. Léa préfère le pantalon, mais Camila choisit la robe. À la caisse, elle paie cinquante euros et garde le reçu. Elle est prête pour la fête.",
-    "extra": {
-      "listeningType": "story",
-      "listeningFormat": "story",
-      "storyTitle": "La tenue de Camila",
-      "mainTranscript": "Samedi après-midi, Camila va dans un magasin avec Léa. Elle cherche une tenue pour la fête de l’école. Elle regarde un pantalon noir, une robe violette et des chaussures blanches. Cette robe lui plaît beaucoup, mais elle est un peu chère. Camila demande à la vendeuse : « Combien coûte cette robe ? » La vendeuse répond : « Elle coûte trente euros. » Camila essaie la robe et les chaussures. La robe est à sa taille et les chaussures sont confortables. Léa préfère le pantalon, mais Camila choisit la robe. À la caisse, elle paie cinquante euros et garde le reçu. Elle est prête pour la fête.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Samedi après-midi, Camila va dans un magasin avec Léa."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Elle cherche une tenue pour la fête de l’école."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Cette robe lui plaît beaucoup, mais elle est un peu chère."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Camila demande à la vendeuse : « Combien coûte cette robe ? »"
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "La vendeuse répond : « Elle coûte trente euros. »"
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Camila essaie la robe et les chaussures."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "La robe est à sa taille et les chaussures sont confortables."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "Léa préfère le pantalon, mais Camila choisit la robe."
-        },
-        {
-          "id": "segment-10",
-          "order": 10,
-          "text": "À la caisse, elle paie cinquante euros et garde le reçu."
-        },
-        {
-          "id": "segment-11",
-          "order": 11,
-          "text": "Elle est prête pour la fête."
-        }
+    "reading": {
+      "title": "Coco Chanel transforme la mode",
+      "parts": [
+        "Coco Chanel est née en France en 1883. Elle ouvre d’abord une boutique de chapeaux à Paris.",
+        "Elle propose des vêtements simples et confortables. Elle crée notamment la petite robe noire.",
+        "Ses idées changent la mode féminine au XXe siècle. Aujourd’hui, la maison Chanel est connue dans le monde entier."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "Samedi",
-          "après-midi",
-          "Camila",
-          "magasin",
-          "cherche",
-          "tenue"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-les-vetements-et-les-achats-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « La tenue de Camila » ? “Samedi après-midi Camila…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Samedi après-midi, Camila va dans un magasin avec Léa."
-              },
-              {
-                "id": "o2",
-                "text": "Elle cherche une tenue pour la fête de l’école."
-              },
-              {
-                "id": "o3",
-                "text": "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
-              },
-              {
-                "id": "o4",
-                "text": "Cette robe lui plaît beaucoup, mais elle est un peu chère."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « La tenue de Camila » ? “Camila demande à…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Samedi après-midi, Camila va dans un magasin avec Léa."
-              },
-              {
-                "id": "o2",
-                "text": "Camila demande à la vendeuse : « Combien coûte cette robe ? »"
-              },
-              {
-                "id": "o3",
-                "text": "Elle cherche une tenue pour la fête de l’école."
-              },
-              {
-                "id": "o4",
-                "text": "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « La tenue de Camila » ? “La robe est à…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Samedi après-midi, Camila va dans un magasin avec Léa."
-              },
-              {
-                "id": "o2",
-                "text": "Elle cherche une tenue pour la fête de l’école."
-              },
-              {
-                "id": "o3",
-                "text": "La robe est à sa taille et les chaussures sont confortables."
-              },
-              {
-                "id": "o4",
-                "text": "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « La tenue de Camila » ? “Camila demande à la vendeuse Combien coûte…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Samedi après-midi, Camila va dans un magasin avec Léa."
-              },
-              {
-                "id": "o2",
-                "text": "Elle cherche une tenue pour la fête de l’école."
-              },
-              {
-                "id": "o3",
-                "text": "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
-              },
-              {
-                "id": "o4",
-                "text": "Camila demande à la vendeuse : « Combien coûte cette robe ? » La vendeuse répond : « Elle coûte trente euros. » Camila essaie la robe et les chaussures."
-              }
-            ]
-          }
+      "questions": [
+        "Où Coco Chanel est-elle née ?",
+        "Que vend-elle au début ?",
+        "Quel vêtement célèbre crée-t-elle ?",
+        "Comment ses idées changent-elles la mode ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "Coco Chanel ouvre un magasin à Paris.",
+          "Elle invente la petite robe noire.",
+          "Elle crée un parfum célèbre.",
+          "La maison Chanel devient connue dans le monde entier."
         ]
       },
-      "grammarTest": null
+      "text": "Coco Chanel est née en France en 1883. Elle ouvre d’abord une boutique de chapeaux à Paris.\n\nElle propose des vêtements simples et confortables. Elle crée notamment la petite robe noire.\n\nSes idées changent la mode féminine au XXe siècle. Aujourd’hui, la maison Chanel est connue dans le monde entier.",
+      "illustration": {
+        "alt": "Une exposition sur les créations de Coco Chanel"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « La tenue de Camila » ? “Samedi après-midi Camila…”",
+        "prompt": "Où Coco Chanel est-elle née ?",
         "options": [
-          "Samedi après-midi, Camila va dans un magasin avec Léa.",
-          "Elle cherche une tenue pour la fête de l’école.",
-          "Elle regarde un pantalon noir, une robe violette et des chaussures blanches.",
-          "Cette robe lui plaît beaucoup, mais elle est un peu chère."
-        ]
+          "En France",
+          "Aux États-Unis",
+          "En Italie",
+          "Au Mexique"
+        ],
+        "evidence": "Coco Chanel est née en France en 1883. Elle ouvre d’abord une boutique de chapeaux à Paris. Elle propose des vêtements simples et confortables. Elle crée notamment la petite robe noire. Ses idées changent la mode féminine au XXe siècle. Aujourd’hui, la maison Chanel est connue dans le monde entier."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « La tenue de Camila » ? “Camila demande à…”",
+        "prompt": "Que vend-elle au début ?",
         "options": [
-          "Samedi après-midi, Camila va dans un magasin avec Léa.",
-          "Camila demande à la vendeuse : « Combien coûte cette robe ? »",
-          "Elle cherche une tenue pour la fête de l’école.",
-          "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
-        ]
+          "Des chapeaux",
+          "Des voitures",
+          "Des ordinateurs",
+          "Des instruments de musique"
+        ],
+        "evidence": "Coco Chanel est née en France en 1883. Elle ouvre d’abord une boutique de chapeaux à Paris. Elle propose des vêtements simples et confortables. Elle crée notamment la petite robe noire. Ses idées changent la mode féminine au XXe siècle. Aujourd’hui, la maison Chanel est connue dans le monde entier."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « La tenue de Camila » ? “La robe est à…”",
+        "prompt": "Quel vêtement célèbre crée-t-elle ?",
         "options": [
-          "Samedi après-midi, Camila va dans un magasin avec Léa.",
-          "Elle cherche une tenue pour la fête de l’école.",
-          "La robe est à sa taille et les chaussures sont confortables.",
-          "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
-        ]
+          "La petite robe noire",
+          "Un uniforme militaire",
+          "Un costume traditionnel",
+          "Une combinaison de ski"
+        ],
+        "evidence": "Coco Chanel est née en France en 1883. Elle ouvre d’abord une boutique de chapeaux à Paris. Elle propose des vêtements simples et confortables. Elle crée notamment la petite robe noire. Ses idées changent la mode féminine au XXe siècle. Aujourd’hui, la maison Chanel est connue dans le monde entier."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « La tenue de Camila » ? “Camila demande à la vendeuse Combien coûte…”",
+        "prompt": "Comment ses idées changent-elles la mode ?",
         "options": [
-          "Samedi après-midi, Camila va dans un magasin avec Léa.",
-          "Elle cherche une tenue pour la fête de l’école.",
-          "Elle regarde un pantalon noir, une robe violette et des chaussures blanches.",
-          "Camila demande à la vendeuse : « Combien coûte cette robe ? » La vendeuse répond : « Elle coûte trente euros. » Camila essaie la robe et les chaussures."
-        ]
+          "Elle propose des vêtements simples et confortables",
+          "Elle rend les vêtements plus lourds",
+          "Elle ferme toutes les boutiques",
+          "Elle interdit la mode"
+        ],
+        "evidence": "Coco Chanel est née en France en 1883. Elle ouvre d’abord une boutique de chapeaux à Paris. Elle propose des vêtements simples et confortables. Elle crée notamment la petite robe noire. Ses idées changent la mode féminine au XXe siècle. Aujourd’hui, la maison Chanel est connue dans le monde entier."
       }
     ]
   },
@@ -66103,54 +65780,279 @@
     ]
   },
   {
-    "slug": "french-a1-les-vetements-et-les-achats-speaking",
+    "slug": "french-a1-les-vetements-et-les-achats-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "les-vetements-et-les-achats",
-    "title": "Fais du shopping",
+    "title": "La tenue de Camila",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 112,
-    "estimatedMinutes": 8,
-    "description": "Joue une scène d'achat de vêtements.",
-    "intro": "Joue une scène d'achat de vêtements.",
-    "mission": "Joue une scène d'achat : demande le prix et dis ce que tu cherches.",
+    "xpReward": 25,
+    "orderIndex": 111,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute une première fois pour comprendre la situation, puis une deuxième fois pour vérifier les détails.",
+    "mission": "",
     "grammar": "",
     "phrases": [
       "Je cherche...",
+      "Quelle couleur... ?",
       "Combien coûte... ?",
-      "Je prends..."
+      "Je le/la prends."
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Je cherche une robe pour une fête.",
-        "translation": "Busco un vestido para una fiesta."
+        "word": "Samedi",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Vendeur/Vendeuse",
-        "line": "Voici cette robe bleue. Combien coûte cette robe, vous demandez-vous ?",
-        "translation": "Aquí tiene este vestido azul. ¿Cuánto cuesta este vestido, se pregunta usted?"
+        "word": "après-midi",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Elle coûte combien ? Je la prends si le prix est bon.",
-        "translation": "¿Cuánto cuesta? Me lo llevo si el precio es bueno."
+        "word": "Camila",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "magasin",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "cherche",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "tenue",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Samedi après-midi, Camila va dans un magasin avec Léa. Elle cherche une tenue pour la fête de l’école. Elle regarde un pantalon noir, une robe violette et des chaussures blanches. Cette robe lui plaît beaucoup, mais elle est un peu chère. Camila demande à la vendeuse : « Combien coûte cette robe ? » La vendeuse répond : « Elle coûte trente euros. » Camila essaie la robe et les chaussures. La robe est à sa taille et les chaussures sont confortables. Léa préfère le pantalon, mais Camila choisit la robe. À la caisse, elle paie cinquante euros et garde le reçu. Elle est prête pour la fête.",
+    "extra": {
+      "listeningType": "story",
+      "listeningFormat": "story",
+      "storyTitle": "La tenue de Camila",
+      "mainTranscript": "Samedi après-midi, Camila va dans un magasin avec Léa. Elle cherche une tenue pour la fête de l’école. Elle regarde un pantalon noir, une robe violette et des chaussures blanches. Cette robe lui plaît beaucoup, mais elle est un peu chère. Camila demande à la vendeuse : « Combien coûte cette robe ? » La vendeuse répond : « Elle coûte trente euros. » Camila essaie la robe et les chaussures. La robe est à sa taille et les chaussures sont confortables. Léa préfère le pantalon, mais Camila choisit la robe. À la caisse, elle paie cinquante euros et garde le reçu. Elle est prête pour la fête.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Samedi après-midi, Camila va dans un magasin avec Léa."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Elle cherche une tenue pour la fête de l’école."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Cette robe lui plaît beaucoup, mais elle est un peu chère."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Camila demande à la vendeuse : « Combien coûte cette robe ? »"
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "La vendeuse répond : « Elle coûte trente euros. »"
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Camila essaie la robe et les chaussures."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "La robe est à sa taille et les chaussures sont confortables."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "Léa préfère le pantalon, mais Camila choisit la robe."
+        },
+        {
+          "id": "segment-10",
+          "order": 10,
+          "text": "À la caisse, elle paie cinquante euros et garde le reçu."
+        },
+        {
+          "id": "segment-11",
+          "order": 11,
+          "text": "Elle est prête pour la fête."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "Samedi",
+          "après-midi",
+          "Camila",
+          "magasin",
+          "cherche",
+          "tenue"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-les-vetements-et-les-achats-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Samedi après-midi, Camila va dans un magasin avec Léa."
+              },
+              {
+                "id": "o2",
+                "text": "Elle est prête pour la fête."
+              },
+              {
+                "id": "o3",
+                "text": "À la caisse, elle paie cinquante euros et garde le reçu."
+              },
+              {
+                "id": "o4",
+                "text": "Léa préfère le pantalon, mais Camila choisit la robe."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Elle est prête pour la fête."
+              },
+              {
+                "id": "o2",
+                "text": "À la caisse, elle paie cinquante euros et garde le reçu."
+              },
+              {
+                "id": "o3",
+                "text": "Léa préfère le pantalon, mais Camila choisit la robe."
+              },
+              {
+                "id": "o4",
+                "text": "Cette robe lui plaît beaucoup, mais elle est un peu chère."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Elle cherche une tenue pour la fête de l’école."
+              },
+              {
+                "id": "o2",
+                "text": "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
+              },
+              {
+                "id": "o3",
+                "text": "Camila essaie la robe et les chaussures."
+              },
+              {
+                "id": "o4",
+                "text": "Samedi après-midi, Camila va dans un magasin avec Léa."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Elle regarde un pantalon noir, une robe violette et des chaussures blanches."
+              },
+              {
+                "id": "o2",
+                "text": "Elle est prête pour la fête."
+              },
+              {
+                "id": "o3",
+                "text": "Samedi après-midi, Camila va dans un magasin avec Léa."
+              },
+              {
+                "id": "o4",
+                "text": "Elle cherche une tenue pour la fête de l’école."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Joue une scène d'achat de vêtements avec un(e) camarade : demande le prix et dis ce que tu cherches."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Samedi après-midi, Camila va dans un magasin avec Léa.",
+          "Elle est prête pour la fête.",
+          "À la caisse, elle paie cinquante euros et garde le reçu.",
+          "Léa préfère le pantalon, mais Camila choisit la robe."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Décris à voix haute une tenue que tu portes aujourd'hui."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "Elle est prête pour la fête.",
+          "À la caisse, elle paie cinquante euros et garde le reçu.",
+          "Léa préfère le pantalon, mais Camila choisit la robe.",
+          "Cette robe lui plaît beaucoup, mais elle est un peu chère."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Elle cherche une tenue pour la fête de l’école.",
+          "Elle regarde un pantalon noir, une robe violette et des chaussures blanches.",
+          "Camila essaie la robe et les chaussures.",
+          "Samedi après-midi, Camila va dans un magasin avec Léa."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Elle regarde un pantalon noir, une robe violette et des chaussures blanches.",
+          "Elle est prête pour la fête.",
+          "Samedi après-midi, Camila va dans un magasin avec Léa.",
+          "Elle cherche une tenue pour la fête de l’école."
+        ]
       }
     ]
   },
@@ -66410,30 +66312,41 @@
     ]
   },
   {
-    "slug": "french-a1-les-vetements-et-les-achats-writing",
+    "slug": "french-a1-les-vetements-et-les-achats-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "les-vetements-et-les-achats",
-    "title": "Décris ta tenue",
+    "title": "Fais du shopping",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 113,
-    "estimatedMinutes": 12,
-    "description": "Décris une tenue que tu aimes.",
-    "intro": "Décris une tenue que tu aimes.",
-    "mission": "Décris une tenue que tu aimes en 40 à 50 mots, avec des couleurs et des adjectifs démonstratifs.",
+    "xpReward": 20,
+    "orderIndex": 112,
+    "estimatedMinutes": 8,
+    "description": "Joue une scène d'achat de vêtements.",
+    "intro": "Joue une scène d'achat de vêtements.",
+    "mission": "Joue une scène d'achat : demande le prix et dis ce que tu cherches.",
     "grammar": "",
     "phrases": [
-      "J'aime ce/cette...",
-      "Ces vêtements sont..."
+      "Je cherche...",
+      "Combien coûte... ?",
+      "Je prends..."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "J'aime cette robe bleue et ces chaussures blanches. Ce pull rouge est aussi très joli pour l'hiver.",
-        "translation": "Me gusta este vestido azul y estos zapatos blancos. Este suéter rojo también es muy bonito para el invierno."
+        "speaker": "Toi",
+        "line": "Je cherche une robe pour une fête.",
+        "translation": "Busco un vestido para una fiesta."
+      },
+      {
+        "speaker": "Vendeur/Vendeuse",
+        "line": "Voici cette robe bleue. Combien coûte cette robe, vous demandez-vous ?",
+        "translation": "Aquí tiene este vestido azul. ¿Cuánto cuesta este vestido, se pregunta usted?"
+      },
+      {
+        "speaker": "Toi",
+        "line": "Elle coûte combien ? Je la prends si le prix est bon.",
+        "translation": "¿Cuánto cuesta? Me lo llevo si el precio es bueno."
       }
     ],
     "reading": null,
@@ -66441,8 +66354,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Décris une tenue que tu aimes (40 à 50 mots) avec des couleurs et des adjectifs démonstratifs."
+        "type": "speaking",
+        "prompt": "Joue une scène d'achat de vêtements avec un(e) camarade : demande le prix et dis ce que tu cherches."
+      },
+      {
+        "type": "practice",
+        "prompt": "Décris à voix haute une tenue que tu portes aujourd'hui."
       }
     ]
   },
@@ -66654,282 +66571,39 @@
     ]
   },
   {
-    "slug": "french-a1-les-vetements-et-les-achats-grammar",
+    "slug": "french-a1-les-vetements-et-les-achats-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "les-vetements-et-les-achats",
-    "title": "Les adjectifs démonstratifs et les prix",
+    "title": "Décris ta tenue",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 114,
-    "estimatedMinutes": 8,
-    "description": "Ce/cet/cette/ces, combien coûte, je cherche/je prends.",
-    "intro": "Ce/cet/cette/ces, combien coûte, je cherche/je prends.",
-    "mission": "",
-    "grammar": "Les adjectifs démonstratifs indiquent une chose précise : ce (masculin devant consonne : ce pull), cet (masculin devant voyelle ou h muet : cet été), cette (féminin : cette robe), ces (pluriel : ces chaussures). Pour demander un prix : « Combien coûte cette robe ? » « Elle coûte quarante-cinq euros. » Pour exprimer une recherche ou une décision : je cherche (je cherche un pull), je prends (je prends ce chemisier). Les couleurs s'accordent en genre et en nombre : un pull rouge, une robe rouge, des chaussures rouges.",
+    "xpReward": 25,
+    "orderIndex": 113,
+    "estimatedMinutes": 12,
+    "description": "Décris une tenue que tu aimes.",
+    "intro": "Décris une tenue que tu aimes.",
+    "mission": "Décris une tenue que tu aimes en 40 à 50 mots, avec des couleurs et des adjectifs démonstratifs.",
+    "grammar": "",
     "phrases": [
-      "Ce/cet/cette/ces...",
-      "Combien coûte... ?",
-      "Je cherche... / Je prends..."
+      "J'aime ce/cette...",
+      "Ces vêtements sont..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "J'aime cette robe bleue et ces chaussures blanches. Ce pull rouge est aussi très joli pour l'hiver.",
+        "translation": "Me gusta este vestido azul y estos zapatos blancos. Este suéter rojo también es muy bonito para el invierno."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-les-vetements-et-les-achats-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-les-vetements-et-les-achats-grammar-q1",
-            "type": "mcq",
-            "prompt": "___ robe est très jolie.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "c",
-                "text": "Cette"
-              },
-              {
-                "id": "a",
-                "text": "Ce"
-              },
-              {
-                "id": "b",
-                "text": "Cet"
-              },
-              {
-                "id": "d",
-                "text": "Ces"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-les-vetements-et-les-achats-grammar-q2",
-            "type": "mcq",
-            "prompt": "___ chaussures sont blanches.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "Ce"
-              },
-              {
-                "id": "d",
-                "text": "Ces"
-              },
-              {
-                "id": "b",
-                "text": "Cet"
-              },
-              {
-                "id": "c",
-                "text": "Cette"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-les-vetements-et-les-achats-grammar-q3",
-            "type": "mcq",
-            "prompt": "___ coûte ce chapeau ?",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "Quel"
-              },
-              {
-                "id": "c",
-                "text": "Comment"
-              },
-              {
-                "id": "b",
-                "text": "Combien"
-              },
-              {
-                "id": "d",
-                "text": "Où"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-les-vetements-et-les-achats-grammar-q4",
-            "type": "mcq",
-            "prompt": "Je ___ cette jupe noire.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "a",
-                "text": "cherche"
-              },
-              {
-                "id": "c",
-                "text": "coûte"
-              },
-              {
-                "id": "d",
-                "text": "porte"
-              },
-              {
-                "id": "b",
-                "text": "prends"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-les-vetements-et-les-achats-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Ce robe est très jolie. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "c",
-                "text": "Cette robe est très jolie."
-              },
-              {
-                "id": "a",
-                "text": "Ce robe est très jolie."
-              },
-              {
-                "id": "b",
-                "text": "Cet robe est très jolie."
-              },
-              {
-                "id": "d",
-                "text": "Ces robe est très jolie."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-les-vetements-et-les-achats-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Ce chaussures sont blanches. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Ce chaussures sont blanches."
-              },
-              {
-                "id": "d",
-                "text": "Ces chaussures sont blanches."
-              },
-              {
-                "id": "b",
-                "text": "Cet chaussures sont blanches."
-              },
-              {
-                "id": "c",
-                "text": "Cette chaussures sont blanches."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-les-vetements-et-les-achats-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Quel coûte ce chapeau ? » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Quel coûte ce chapeau ?"
-              },
-              {
-                "id": "c",
-                "text": "Comment coûte ce chapeau ?"
-              },
-              {
-                "id": "b",
-                "text": "Combien coûte ce chapeau ?"
-              },
-              {
-                "id": "d",
-                "text": "Où coûte ce chapeau ?"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-les-vetements-et-les-achats-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Je cherche cette jupe noire. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Je cherche cette jupe noire."
-              },
-              {
-                "id": "c",
-                "text": "Je coûte cette jupe noire."
-              },
-              {
-                "id": "d",
-                "text": "Je porte cette jupe noire."
-              },
-              {
-                "id": "b",
-                "text": "Je prends cette jupe noire."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Les adjectifs démonstratifs et les prix",
-        "definition": "Les adjectifs démonstratifs indiquent une chose précise : ce (masculin devant consonne : ce pull), cet (masculin devant voyelle ou h muet : cet été), cette (féminin : cette robe), ces (pluriel : ces chaussures). Pour demander un prix : « Combien coûte cette robe ? » « Elle coûte quarante-cinq euros. » Pour exprimer une recherche ou une décision : je cherche (je cherche un pull), je prends (je prends ce chemisier). Les couleurs s'accordent en genre et en nombre : un pull rouge, une robe rouge, des chaussures rouges.",
-        "structure": "Forme à observer : Les adjectifs démonstratifs et les prix. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Ce/cet/cette/ces, combien coûte, je cherche/je prends.",
-        "examples": [
-          "Cette robe est très jolie.",
-          "Ces chaussures sont blanches.",
-          "Combien coûte ce chapeau ?",
-          "Je prends cette jupe noire."
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "___ robe est très jolie.",
-        "options": [
-          "Ce",
-          "Cet",
-          "Cette",
-          "Ces"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ chaussures sont blanches.",
-        "options": [
-          "Ce",
-          "Cet",
-          "Cette",
-          "Ces"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "___ coûte ce chapeau ?",
-        "options": [
-          "Quel",
-          "Combien",
-          "Comment",
-          "Où"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Je ___ cette jupe noire.",
-        "options": [
-          "cherche",
-          "prends",
-          "coûte",
-          "porte"
-        ]
+        "type": "writing",
+        "prompt": "Décris une tenue que tu aimes (40 à 50 mots) avec des couleurs et des adjectifs démonstratifs."
       }
     ]
   },
@@ -68200,111 +67874,269 @@
     ]
   },
   {
-    "slug": "french-a1-les-vetements-et-les-achats-vocabulary",
+    "slug": "french-a1-les-vetements-et-les-achats-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "les-vetements-et-les-achats",
-    "title": "Les vêtements et les couleurs",
+    "title": "Les adjectifs démonstratifs et les prix",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 115,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire des vêtements et des couleurs.",
-    "intro": "Vocabulaire des vêtements et des couleurs.",
+    "orderIndex": 114,
+    "estimatedMinutes": 8,
+    "description": "Ce/cet/cette/ces, combien coûte, je cherche/je prends.",
+    "intro": "Ce/cet/cette/ces, combien coûte, je cherche/je prends.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "le pull",
-        "translation": "el suéter",
-        "example": "Ce pull rouge est joli."
-      },
-      {
-        "word": "la robe",
-        "translation": "el vestido",
-        "example": "Léa aime cette robe bleue."
-      },
-      {
-        "word": "le jean",
-        "translation": "los jeans",
-        "example": "Je préfère ce jean noir."
-      },
-      {
-        "word": "la jupe",
-        "translation": "la falda",
-        "example": "Léa prend cette jupe noire."
-      },
-      {
-        "word": "le chemisier",
-        "translation": "la blusa",
-        "example": "J'achète ce chemisier jaune."
-      },
-      {
-        "word": "les chaussures",
-        "translation": "los zapatos",
-        "example": "Ces chaussures sont blanches."
-      },
-      {
-        "word": "le chapeau",
-        "translation": "el sombrero",
-        "example": "Léa prend ce chapeau blanc."
-      },
-      {
-        "word": "rouge, bleu, vert",
-        "translation": "rojo, azul, verde",
-        "example": "Ce pull est rouge."
-      },
-      {
-        "word": "jaune, blanc, noir, violet",
-        "translation": "amarillo, blanco, negro, morado",
-        "example": "Ce chemisier est jaune."
-      },
-      {
-        "word": "combien coûte... ?",
-        "translation": "¿cuánto cuesta...?",
-        "example": "Combien coûte cette robe ?"
-      },
-      {
-        "word": "cher / chère",
-        "translation": "caro/a",
-        "example": "Cette robe est un peu chère."
-      }
+    "grammar": "Les adjectifs démonstratifs indiquent une chose précise : ce (masculin devant consonne : ce pull), cet (masculin devant voyelle ou h muet : cet été), cette (féminin : cette robe), ces (pluriel : ces chaussures). Pour demander un prix : « Combien coûte cette robe ? » « Elle coûte quarante-cinq euros. » Pour exprimer une recherche ou une décision : je cherche (je cherche un pull), je prends (je prends ce chemisier). Les couleurs s'accordent en genre et en nombre : un pull rouge, une robe rouge, des chaussures rouges.",
+    "phrases": [
+      "Ce/cet/cette/ces...",
+      "Combien coûte... ?",
+      "Je cherche... / Je prends..."
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-les-vetements-et-les-achats-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-les-vetements-et-les-achats-grammar-q1",
+            "type": "mcq",
+            "prompt": "___ robe est très jolie.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "Ce"
+              },
+              {
+                "id": "b",
+                "text": "Cet"
+              },
+              {
+                "id": "c",
+                "text": "Ces"
+              },
+              {
+                "id": "d",
+                "text": "Cette"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-les-vetements-et-les-achats-grammar-q2",
+            "type": "mcq",
+            "prompt": "___ chaussures sont blanches.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "Ce"
+              },
+              {
+                "id": "b",
+                "text": "Cet"
+              },
+              {
+                "id": "c",
+                "text": "Ces"
+              },
+              {
+                "id": "d",
+                "text": "Cette"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-les-vetements-et-les-achats-grammar-q3",
+            "type": "mcq",
+            "prompt": "___ coûte ce chapeau ?",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "Quel"
+              },
+              {
+                "id": "b",
+                "text": "Comment"
+              },
+              {
+                "id": "c",
+                "text": "Où"
+              },
+              {
+                "id": "d",
+                "text": "Combien"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-les-vetements-et-les-achats-grammar-q4",
+            "type": "mcq",
+            "prompt": "Je ___ cette jupe noire.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "prends"
+              },
+              {
+                "id": "b",
+                "text": "cherche"
+              },
+              {
+                "id": "c",
+                "text": "coûte"
+              },
+              {
+                "id": "d",
+                "text": "porte"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-les-vetements-et-les-achats-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Cette robe est très jolie. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Ce robe est très jolie."
+              },
+              {
+                "id": "b",
+                "text": "Cet robe est très jolie."
+              },
+              {
+                "id": "c",
+                "text": "Cette robe est très jolie."
+              },
+              {
+                "id": "d",
+                "text": "Ces robe est très jolie."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-les-vetements-et-les-achats-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Ces chaussures sont blanches. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Ce chaussures sont blanches."
+              },
+              {
+                "id": "b",
+                "text": "Cet chaussures sont blanches."
+              },
+              {
+                "id": "c",
+                "text": "Cette chaussures sont blanches."
+              },
+              {
+                "id": "d",
+                "text": "Ces chaussures sont blanches."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-les-vetements-et-les-achats-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Combien coûte ce chapeau ? » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Quel coûte ce chapeau ?"
+              },
+              {
+                "id": "b",
+                "text": "Combien coûte ce chapeau ?"
+              },
+              {
+                "id": "c",
+                "text": "Comment coûte ce chapeau ?"
+              },
+              {
+                "id": "d",
+                "text": "Où coûte ce chapeau ?"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-les-vetements-et-les-achats-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Je prends cette jupe noire. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Je cherche cette jupe noire."
+              },
+              {
+                "id": "b",
+                "text": "Je prends cette jupe noire."
+              },
+              {
+                "id": "c",
+                "text": "Je coûte cette jupe noire."
+              },
+              {
+                "id": "d",
+                "text": "Je porte cette jupe noire."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « le chemisier » ?",
+        "prompt": "___ robe est très jolie.",
         "options": [
-          "La blusa",
-          "La falda",
-          "El suéter",
-          "El sombrero"
+          "Ce",
+          "Cet",
+          "Cette",
+          "Ces"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « cher » ?",
+        "prompt": "___ chaussures sont blanches.",
         "options": [
-          "Barato",
-          "Caro",
-          "Bonito",
-          "Feo"
+          "Ce",
+          "Cet",
+          "Cette",
+          "Ces"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « les chaussures » ?",
+        "prompt": "___ coûte ce chapeau ?",
         "options": [
-          "Los zapatos",
-          "Los pantalones",
-          "Las camisas",
-          "Los sombreros"
+          "Quel",
+          "Combien",
+          "Comment",
+          "Où"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Je ___ cette jupe noire.",
+        "options": [
+          "cherche",
+          "prends",
+          "coûte",
+          "porte"
         ]
       }
     ]
@@ -69641,91 +69473,111 @@
     ]
   },
   {
-    "slug": "french-a1-les-vetements-et-les-achats-dialogue",
+    "slug": "french-a1-les-vetements-et-les-achats-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "les-vetements-et-les-achats",
-    "title": "Dans un magasin de vêtements",
+    "title": "Les vêtements et les couleurs",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 116,
-    "estimatedMinutes": 10,
-    "description": "Léa et Camila essaient des vêtements dans un magasin.",
-    "intro": "Léa et Camila essaient des vêtements dans un magasin du centre-ville.",
+    "orderIndex": 115,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire des vêtements et des couleurs.",
+    "intro": "Vocabulaire des vêtements et des couleurs.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Elle te va bien.",
-      "Je préfère...",
-      "Vous voulez essayer... ?",
-      "Combien coûte... ?"
-    ],
-    "vocabulary": [],
-    "dialogue": [
+    "phrases": [],
+    "vocabulary": [
       {
-        "speaker": "Léa",
-        "line": "Regarde cette jupe noire, Camila ! Elle te va bien.",
-        "translation": "Mira esta falda negra, Camila. Te queda bien."
+        "word": "le pull",
+        "translation": "el suéter",
+        "example": "Ce pull rouge est joli."
       },
       {
-        "speaker": "Camila",
-        "line": "Merci ! Et toi, tu préfères quelle couleur ?",
-        "translation": "¡Gracias! ¿Y tú, qué color prefieres?"
+        "word": "la robe",
+        "translation": "el vestido",
+        "example": "Léa aime cette robe bleue."
       },
       {
-        "speaker": "Léa",
-        "line": "Moi, je préfère cette robe bleue.",
-        "translation": "Yo prefiero este vestido azul."
+        "word": "le jean",
+        "translation": "los jeans",
+        "example": "Je préfère ce jean noir."
       },
       {
-        "speaker": "Vendeuse",
-        "line": "Vous voulez essayer ces vêtements ?",
-        "translation": "¿Quieren probarse estas prendas?"
+        "word": "la jupe",
+        "translation": "la falda",
+        "example": "Léa prend cette jupe noire."
       },
       {
-        "speaker": "Camila",
-        "line": "Oui, s'il vous plaît. Combien coûte la jupe ?",
-        "translation": "Sí, por favor. ¿Cuánto cuesta la falda?"
+        "word": "le chemisier",
+        "translation": "la blusa",
+        "example": "J'achète ce chemisier jaune."
       },
       {
-        "speaker": "Vendeuse",
-        "line": "Elle coûte vingt-cinq euros.",
-        "translation": "Cuesta veinticinco euros."
+        "word": "les chaussures",
+        "translation": "los zapatos",
+        "example": "Ces chaussures sont blanches."
+      },
+      {
+        "word": "le chapeau",
+        "translation": "el sombrero",
+        "example": "Léa prend ce chapeau blanc."
+      },
+      {
+        "word": "rouge, bleu, vert",
+        "translation": "rojo, azul, verde",
+        "example": "Ce pull est rouge."
+      },
+      {
+        "word": "jaune, blanc, noir, violet",
+        "translation": "amarillo, blanco, negro, morado",
+        "example": "Ce chemisier est jaune."
+      },
+      {
+        "word": "combien coûte... ?",
+        "translation": "¿cuánto cuesta...?",
+        "example": "Combien coûte cette robe ?"
+      },
+      {
+        "word": "cher / chère",
+        "translation": "caro/a",
+        "example": "Cette robe est un peu chère."
       }
     ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle couleur préfère Léa ?",
+        "prompt": "Que signifie « le chemisier » ?",
         "options": [
-          "Noir",
-          "Bleu",
-          "Jaune",
-          "Violet"
+          "La blusa",
+          "La falda",
+          "El suéter",
+          "El sombrero"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que demande Camila à la vendeuse ?",
+        "prompt": "Que signifie « cher » ?",
         "options": [
-          "L'heure",
-          "Le prix de la jupe",
-          "Le prix de la robe",
-          "Où est la caisse"
+          "Barato",
+          "Caro",
+          "Bonito",
+          "Feo"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Combien coûte la jupe ?",
+        "prompt": "Que signifie « les chaussures » ?",
         "options": [
-          "Quinze euros",
-          "Vingt-cinq euros",
-          "Trente euros",
-          "Quarante-cinq euros"
+          "Los zapatos",
+          "Los pantalones",
+          "Las camisas",
+          "Los sombreros"
         ]
       }
     ]
@@ -69881,88 +69733,91 @@
     ]
   },
   {
-    "slug": "french-a1-la-meteo-et-les-voyages-reading",
+    "slug": "french-a1-les-vetements-et-les-achats-dialogue",
     "level": "A1",
-    "skill": "reading",
-    "unitId": "la-meteo-et-les-voyages",
-    "title": "Un voyage à Paris en train",
+    "skill": "dialogue",
+    "unitId": "les-vetements-et-les-achats",
+    "title": "Dans un magasin de vêtements",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 120,
+    "xpReward": 20,
+    "orderIndex": 116,
     "estimatedMinutes": 10,
-    "description": "Un guide pratique pour visiter Paris en train depuis Tours, en trois parties.",
-    "intro": "Un guide pratique pour visiter Paris en train depuis Tours, en trois parties.",
+    "description": "Léa et Camila essaient des vêtements dans un magasin.",
+    "intro": "Léa et Camila essaient des vêtements dans un magasin du centre-ville.",
     "mission": "",
     "grammar": "",
-    "phrases": [],
+    "phrases": [
+      "Elle te va bien.",
+      "Je préfère...",
+      "Vous voulez essayer... ?",
+      "Combien coûte... ?"
+    ],
     "vocabulary": [],
-    "dialogue": [],
-    "reading": {
-      "title": "Un voyage à Paris en train",
-      "parts": [
-        "Chaque mois, des milliers de visiteurs voyagent de Tours à Paris. Beaucoup de touristes vont visiter la tour Eiffel, le Louvre et Notre-Dame. Avant de partir, il est utile de regarder la météo sur son téléphone. « Il va faire beau et il va faire seize degrés, » dit souvent l'application. « Parfait, » disent les voyageurs prudents, « mais nous allons quand même prendre des parapluies, au cas où ! » La tour Eiffel, disent les guides touristiques, est magnifique à toutes les saisons.",
-        "Le jour du départ, il fait souvent beau, mais un peu frais le matin. Les voyageurs prennent le train à la gare de Tours. Le voyage dure environ une heure. Dans le train, on peut regarder le paysage : des champs, des rivières et de petits villages. « Le train arrive à Paris vers midi, » annonce souvent le contrôleur. Beaucoup de jeunes voyageurs sont très excités, parce que c'est parfois leur premier voyage à Paris.",
-        "À Paris, il commence parfois à pleuvoir un peu l'après-midi, mais cela n'empêche pas les visiteurs de voir la tour Eiffel. « Il pleut, mais ce n'est pas grave, » disent souvent les touristes en riant, « nous avons des parapluies ! » Pour beaucoup de voyageurs, ce trajet Tours-Paris devient l'un des meilleurs souvenirs de leur année, un moment qu'ils gardent dans leur cœur pour toujours."
-      ],
-      "questions": [
-        "Où voyagent les touristes dans ce texte ?",
-        "Comment voyagent-ils de Tours à Paris ?",
-        "Combien de temps dure le voyage en train ?",
-        "Quel temps fait-il parfois l'après-midi à Paris ?"
-      ],
-      "ordering": {
-        "prompt": "Remets les événements de l'histoire dans l'ordre.",
-        "events": [
-          "Les voyageurs regardent la météo avant de partir.",
-          "Ils prennent le train à la gare de Tours.",
-          "Ils arrivent à Paris vers midi.",
-          "Il commence parfois à pleuvoir l'après-midi à Paris."
-        ]
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "line": "Regarde cette jupe noire, Camila ! Elle te va bien.",
+        "translation": "Mira esta falda negra, Camila. Te queda bien."
       },
-      "text": "Chaque mois, des milliers de visiteurs voyagent de Tours à Paris. Beaucoup de touristes vont visiter la tour Eiffel, le Louvre et Notre-Dame. Avant de partir, il est utile de regarder la météo sur son téléphone. « Il va faire beau et il va faire seize degrés, » dit souvent l'application. « Parfait, » disent les voyageurs prudents, « mais nous allons quand même prendre des parapluies, au cas où ! » La tour Eiffel, disent les guides touristiques, est magnifique à toutes les saisons.\n\nLe jour du départ, il fait souvent beau, mais un peu frais le matin. Les voyageurs prennent le train à la gare de Tours. Le voyage dure environ une heure. Dans le train, on peut regarder le paysage : des champs, des rivières et de petits villages. « Le train arrive à Paris vers midi, » annonce souvent le contrôleur. Beaucoup de jeunes voyageurs sont très excités, parce que c'est parfois leur premier voyage à Paris.\n\nÀ Paris, il commence parfois à pleuvoir un peu l'après-midi, mais cela n'empêche pas les visiteurs de voir la tour Eiffel. « Il pleut, mais ce n'est pas grave, » disent souvent les touristes en riant, « nous avons des parapluies ! » Pour beaucoup de voyageurs, ce trajet Tours-Paris devient l'un des meilleurs souvenirs de leur année, un moment qu'ils gardent dans leur cœur pour toujours."
-    },
+      {
+        "speaker": "Camila",
+        "line": "Merci ! Et toi, tu préfères quelle couleur ?",
+        "translation": "¡Gracias! ¿Y tú, qué color prefieres?"
+      },
+      {
+        "speaker": "Léa",
+        "line": "Moi, je préfère cette robe bleue.",
+        "translation": "Yo prefiero este vestido azul."
+      },
+      {
+        "speaker": "Vendeuse",
+        "line": "Vous voulez essayer ces vêtements ?",
+        "translation": "¿Quieren probarse estas prendas?"
+      },
+      {
+        "speaker": "Camila",
+        "line": "Oui, s'il vous plaît. Combien coûte la jupe ?",
+        "translation": "Sí, por favor. ¿Cuánto cuesta la falda?"
+      },
+      {
+        "speaker": "Vendeuse",
+        "line": "Elle coûte vingt-cinq euros.",
+        "translation": "Cuesta veinticinco euros."
+      }
+    ],
+    "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Où voyagent les touristes dans ce texte ?",
+        "prompt": "Quelle couleur préfère Léa ?",
         "options": [
-          "À Tours",
-          "À Paris",
-          "À Saint-Domingue",
-          "Au Maroc"
+          "Noir",
+          "Bleu",
+          "Jaune",
+          "Violet"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Comment voyagent-ils de Tours à Paris ?",
+        "prompt": "Que demande Camila à la vendeuse ?",
         "options": [
-          "En avion",
-          "En train",
-          "En voiture",
-          "À vélo"
+          "L'heure",
+          "Le prix de la jupe",
+          "Le prix de la robe",
+          "Où est la caisse"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Combien de temps dure le voyage en train ?",
+        "prompt": "Combien coûte la jupe ?",
         "options": [
-          "Trente minutes",
-          "Une heure",
-          "Deux heures",
-          "Trois heures"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Quel temps fait-il parfois l'après-midi à Paris ?",
-        "options": [
-          "Il fait très chaud",
-          "Il neige",
-          "Il pleut un peu",
-          "Il fait très froid"
+          "Quinze euros",
+          "Vingt-cinq euros",
+          "Trente euros",
+          "Quarante-cinq euros"
         ]
       }
     ]
@@ -70359,269 +70214,96 @@
     ]
   },
   {
-    "slug": "french-a1-la-meteo-et-les-voyages-listening",
+    "slug": "french-a1-la-meteo-et-les-voyages-reading",
     "level": "A1",
-    "skill": "listening",
+    "skill": "reading",
     "unitId": "la-meteo-et-les-voyages",
-    "title": "Le week-end à Paris",
+    "title": "Edmund Hillary et Tenzing Norgay",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 25,
-    "orderIndex": 121,
+    "orderIndex": 120,
     "estimatedMinutes": 10,
-    "description": "Official French A1 listening story.",
-    "intro": "Écoute une première fois pour comprendre la situation, puis une deuxième fois pour vérifier les détails.",
+    "description": "Une histoire réelle adaptée au niveau français A1.",
+    "intro": "Une histoire réelle adaptée au niveau français A1.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Quel temps va-t-il faire ?",
-      "Il va faire...",
-      "Il va pleuvoir.",
-      "Je vais prendre..."
-    ],
-    "vocabulary": [
-      {
-        "word": "Vendredi",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "famille",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Lambert",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "prépare",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "voyage",
-        "translation": "",
-        "example": ""
-      },
-      {
-        "word": "Paris",
-        "translation": "",
-        "example": ""
-      }
-    ],
+    "phrases": [],
+    "vocabulary": [],
     "dialogue": [],
-    "reading": null,
-    "transcript": "Vendredi soir, la famille Lambert prépare un voyage à Paris. Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir. Elle met donc un manteau et un parapluie dans son sac. Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi. Samedi, la famille va visiter la tour Eiffel et marcher près de la Seine. Dimanche, il va faire beau et il y aura du soleil. Ils vont visiter un musée, puis se reposer dans un parc. Le soir, ils vont reprendre le train pour rentrer à Tours. Camila pense que ce voyage va être inoubliable.",
-    "extra": {
-      "listeningType": "story",
-      "listeningFormat": "story",
-      "storyTitle": "Le week-end à Paris",
-      "mainTranscript": "Vendredi soir, la famille Lambert prépare un voyage à Paris. Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir. Elle met donc un manteau et un parapluie dans son sac. Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi. Samedi, la famille va visiter la tour Eiffel et marcher près de la Seine. Dimanche, il va faire beau et il y aura du soleil. Ils vont visiter un musée, puis se reposer dans un parc. Le soir, ils vont reprendre le train pour rentrer à Tours. Camila pense que ce voyage va être inoubliable.",
-      "transcriptSegments": [
-        {
-          "id": "segment-01",
-          "order": 1,
-          "text": "Vendredi soir, la famille Lambert prépare un voyage à Paris."
-        },
-        {
-          "id": "segment-02",
-          "order": 2,
-          "text": "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir."
-        },
-        {
-          "id": "segment-03",
-          "order": 3,
-          "text": "Elle met donc un manteau et un parapluie dans son sac."
-        },
-        {
-          "id": "segment-04",
-          "order": 4,
-          "text": "Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi."
-        },
-        {
-          "id": "segment-05",
-          "order": 5,
-          "text": "Samedi, la famille va visiter la tour Eiffel et marcher près de la Seine."
-        },
-        {
-          "id": "segment-06",
-          "order": 6,
-          "text": "Dimanche, il va faire beau et il y aura du soleil."
-        },
-        {
-          "id": "segment-07",
-          "order": 7,
-          "text": "Ils vont visiter un musée, puis se reposer dans un parc."
-        },
-        {
-          "id": "segment-08",
-          "order": 8,
-          "text": "Le soir, ils vont reprendre le train pour rentrer à Tours."
-        },
-        {
-          "id": "segment-09",
-          "order": 9,
-          "text": "Camila pense que ce voyage va être inoubliable."
-        }
+    "reading": {
+      "title": "Edmund Hillary et Tenzing Norgay",
+      "parts": [
+        "L’Everest est la plus haute montagne du monde. Elle se trouve dans l’Himalaya, à la frontière entre le Népal et le Tibet.",
+        "En 1953, Edmund Hillary de Nouvelle-Zélande et Tenzing Norgay du Népal atteignent ensemble le sommet.",
+        "Les deux hommes affrontent le froid, le vent et le manque d’oxygène. Leur succès reste un moment important de l’histoire de l’alpinisme."
       ],
-      "phoneticSupport": {
-        "enabled": true,
-        "locale": "fr-FR",
-        "focusWords": [
-          "Vendredi",
-          "famille",
-          "Lambert",
-          "prépare",
-          "voyage",
-          "Paris"
-        ],
-        "segments": [],
-        "fullIpa": null,
-        "reviewStatus": "focus-only"
-      },
-      "dictationSegmentCount": 3,
-      "listeningComprehension": {
-        "id": "french-a1-la-meteo-et-les-voyages-listening-listening-comprehension",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "q1",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Le week-end à Paris » ? “Vendredi soir la famille…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Vendredi soir, la famille Lambert prépare un voyage à Paris."
-              },
-              {
-                "id": "o2",
-                "text": "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir."
-              },
-              {
-                "id": "o3",
-                "text": "Elle met donc un manteau et un parapluie dans son sac."
-              },
-              {
-                "id": "o4",
-                "text": "Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi."
-              }
-            ]
-          },
-          {
-            "id": "q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Le week-end à Paris » ? “Le train va partir de la gare…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Vendredi soir, la famille Lambert prépare un voyage à Paris."
-              },
-              {
-                "id": "o2",
-                "text": "Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi."
-              },
-              {
-                "id": "o3",
-                "text": "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir."
-              },
-              {
-                "id": "o4",
-                "text": "Elle met donc un manteau et un parapluie dans son sac."
-              }
-            ]
-          },
-          {
-            "id": "q3",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Le week-end à Paris » ? “Dimanche il va faire…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Vendredi soir, la famille Lambert prépare un voyage à Paris."
-              },
-              {
-                "id": "o2",
-                "text": "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir."
-              },
-              {
-                "id": "o3",
-                "text": "Dimanche, il va faire beau et il y aura du soleil."
-              },
-              {
-                "id": "o4",
-                "text": "Elle met donc un manteau et un parapluie dans son sac."
-              }
-            ]
-          },
-          {
-            "id": "q4",
-            "type": "mcq",
-            "prompt": "Quelle affirmation complète ce moment de l’audio « Le week-end à Paris » ? “Camila pense que…”",
-            "options": [
-              {
-                "id": "o1",
-                "text": "Vendredi soir, la famille Lambert prépare un voyage à Paris."
-              },
-              {
-                "id": "o2",
-                "text": "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir."
-              },
-              {
-                "id": "o3",
-                "text": "Elle met donc un manteau et un parapluie dans son sac."
-              },
-              {
-                "id": "o4",
-                "text": "Camila pense que ce voyage va être inoubliable."
-              }
-            ]
-          }
+      "questions": [
+        "Où se trouve l’Everest ?",
+        "Qui atteint le sommet en 1953 ?",
+        "Quels dangers rencontrent les deux hommes ?",
+        "Pourquoi leur réussite est-elle importante ?"
+      ],
+      "ordering": {
+        "prompt": "Remets les événements de l'histoire dans l'ordre.",
+        "events": [
+          "Les voyageurs regardent la météo avant de partir.",
+          "Ils prennent le train à la gare de Tours.",
+          "Ils arrivent à Paris vers midi.",
+          "Il commence parfois à pleuvoir l'après-midi à Paris."
         ]
       },
-      "grammarTest": null
+      "text": "L’Everest est la plus haute montagne du monde. Elle se trouve dans l’Himalaya, à la frontière entre le Népal et le Tibet.\n\nEn 1953, Edmund Hillary de Nouvelle-Zélande et Tenzing Norgay du Népal atteignent ensemble le sommet.\n\nLes deux hommes affrontent le froid, le vent et le manque d’oxygène. Leur succès reste un moment important de l’histoire de l’alpinisme.",
+      "illustration": {
+        "alt": "Tenzing Norgay et Edmund Hillary près de l’Everest"
+      }
     },
+    "transcript": "",
+    "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Le week-end à Paris » ? “Vendredi soir la famille…”",
+        "prompt": "Où se trouve l’Everest ?",
         "options": [
-          "Vendredi soir, la famille Lambert prépare un voyage à Paris.",
-          "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir.",
-          "Elle met donc un manteau et un parapluie dans son sac.",
-          "Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi."
-        ]
+          "Dans l’Himalaya",
+          "Dans les Alpes",
+          "Dans les Andes",
+          "En Afrique"
+        ],
+        "evidence": "L’Everest est la plus haute montagne du monde. Elle se trouve dans l’Himalaya, à la frontière entre le Népal et le Tibet. En 1953, Edmund Hillary de Nouvelle-Zélande et Tenzing Norgay du Népal atteignent ensemble le sommet. Les deux hommes affrontent le froid, le vent et le manque d’oxygène. Leur succès reste un moment important de l’histoire de l’alpinisme."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Le week-end à Paris » ? “Le train va partir de la gare…”",
+        "prompt": "Qui atteint le sommet en 1953 ?",
         "options": [
-          "Vendredi soir, la famille Lambert prépare un voyage à Paris.",
-          "Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi.",
-          "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir.",
-          "Elle met donc un manteau et un parapluie dans son sac."
-        ]
+          "Hillary et Tenzing Norgay",
+          "Zidane et Mbappé",
+          "Marie Curie et Pierre Curie",
+          "Messi et Serena"
+        ],
+        "evidence": "L’Everest est la plus haute montagne du monde. Elle se trouve dans l’Himalaya, à la frontière entre le Népal et le Tibet. En 1953, Edmund Hillary de Nouvelle-Zélande et Tenzing Norgay du Népal atteignent ensemble le sommet. Les deux hommes affrontent le froid, le vent et le manque d’oxygène. Leur succès reste un moment important de l’histoire de l’alpinisme."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Le week-end à Paris » ? “Dimanche il va faire…”",
+        "prompt": "Quels dangers rencontrent les deux hommes ?",
         "options": [
-          "Vendredi soir, la famille Lambert prépare un voyage à Paris.",
-          "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir.",
-          "Dimanche, il va faire beau et il y aura du soleil.",
-          "Elle met donc un manteau et un parapluie dans son sac."
-        ]
+          "Le froid, le vent et le manque d’oxygène",
+          "La chaleur et la pluie seulement",
+          "Les embouteillages",
+          "Les animaux domestiques"
+        ],
+        "evidence": "L’Everest est la plus haute montagne du monde. Elle se trouve dans l’Himalaya, à la frontière entre le Népal et le Tibet. En 1953, Edmund Hillary de Nouvelle-Zélande et Tenzing Norgay du Népal atteignent ensemble le sommet. Les deux hommes affrontent le froid, le vent et le manque d’oxygène. Leur succès reste un moment important de l’histoire de l’alpinisme."
       },
       {
         "type": "mcq",
-        "prompt": "Quelle affirmation complète ce moment de l’audio « Le week-end à Paris » ? “Camila pense que…”",
+        "prompt": "Pourquoi leur réussite est-elle importante ?",
         "options": [
-          "Vendredi soir, la famille Lambert prépare un voyage à Paris.",
-          "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir.",
-          "Elle met donc un manteau et un parapluie dans son sac.",
-          "Camila pense que ce voyage va être inoubliable."
-        ]
+          "Elle marque l’histoire de l’alpinisme",
+          "Elle commence une guerre",
+          "Elle change la météo",
+          "Elle crée une ville"
+        ],
+        "evidence": "L’Everest est la plus haute montagne du monde. Elle se trouve dans l’Himalaya, à la frontière entre le Népal et le Tibet. En 1953, Edmund Hillary de Nouvelle-Zélande et Tenzing Norgay du Népal atteignent ensemble le sommet. Les deux hommes affrontent le froid, le vent et le manque d’oxygène. Leur succès reste un moment important de l’histoire de l’alpinisme."
       }
     ]
   },
@@ -71613,54 +71295,269 @@
     ]
   },
   {
-    "slug": "french-a1-la-meteo-et-les-voyages-speaking",
+    "slug": "french-a1-la-meteo-et-les-voyages-listening",
     "level": "A1",
-    "skill": "speaking",
+    "skill": "listening",
     "unitId": "la-meteo-et-les-voyages",
-    "title": "Parle de tes projets",
+    "title": "Le week-end à Paris",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 122,
-    "estimatedMinutes": 8,
-    "description": "Dis à voix haute un projet de voyage.",
-    "intro": "Dis à voix haute un projet de voyage.",
-    "mission": "Dis à voix haute un projet de voyage avec le futur proche (aller + infinitif).",
+    "xpReward": 25,
+    "orderIndex": 121,
+    "estimatedMinutes": 10,
+    "description": "Official French A1 listening story.",
+    "intro": "Écoute une première fois pour comprendre la situation, puis une deuxième fois pour vérifier les détails.",
+    "mission": "",
     "grammar": "",
     "phrases": [
-      "Je vais...",
-      "Nous allons...",
-      "Il va faire..."
+      "Quel temps va-t-il faire ?",
+      "Il va faire...",
+      "Il va pleuvoir.",
+      "Je vais prendre..."
     ],
-    "vocabulary": [],
-    "dialogue": [
+    "vocabulary": [
       {
-        "speaker": "Toi",
-        "line": "Le mois prochain, je vais voyager avec ma famille.",
-        "translation": "El mes que viene, voy a viajar con mi familia."
+        "word": "Vendredi",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Camarade",
-        "line": "Où allez-vous voyager ?",
-        "translation": "¿A dónde van a viajar?"
+        "word": "famille",
+        "translation": "",
+        "example": ""
       },
       {
-        "speaker": "Toi",
-        "line": "Nous allons visiter une grande ville.",
-        "translation": "Vamos a visitar una gran ciudad."
+        "word": "Lambert",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "prépare",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "voyage",
+        "translation": "",
+        "example": ""
+      },
+      {
+        "word": "Paris",
+        "translation": "",
+        "example": ""
       }
     ],
+    "dialogue": [],
     "reading": null,
-    "transcript": "",
-    "extra": null,
+    "transcript": "Vendredi soir, la famille Lambert prépare un voyage à Paris. Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir. Elle met donc un manteau et un parapluie dans son sac. Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi. Samedi, la famille va visiter la tour Eiffel et marcher près de la Seine. Dimanche, il va faire beau et il y aura du soleil. Ils vont visiter un musée, puis se reposer dans un parc. Le soir, ils vont reprendre le train pour rentrer à Tours. Camila pense que ce voyage va être inoubliable.",
+    "extra": {
+      "listeningType": "story",
+      "listeningFormat": "story",
+      "storyTitle": "Le week-end à Paris",
+      "mainTranscript": "Vendredi soir, la famille Lambert prépare un voyage à Paris. Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir. Elle met donc un manteau et un parapluie dans son sac. Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi. Samedi, la famille va visiter la tour Eiffel et marcher près de la Seine. Dimanche, il va faire beau et il y aura du soleil. Ils vont visiter un musée, puis se reposer dans un parc. Le soir, ils vont reprendre le train pour rentrer à Tours. Camila pense que ce voyage va être inoubliable.",
+      "transcriptSegments": [
+        {
+          "id": "segment-01",
+          "order": 1,
+          "text": "Vendredi soir, la famille Lambert prépare un voyage à Paris."
+        },
+        {
+          "id": "segment-02",
+          "order": 2,
+          "text": "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir."
+        },
+        {
+          "id": "segment-03",
+          "order": 3,
+          "text": "Elle met donc un manteau et un parapluie dans son sac."
+        },
+        {
+          "id": "segment-04",
+          "order": 4,
+          "text": "Le train va partir de la gare de Tours à huit heures et va arriver à Paris avant midi."
+        },
+        {
+          "id": "segment-05",
+          "order": 5,
+          "text": "Samedi, la famille va visiter la tour Eiffel et marcher près de la Seine."
+        },
+        {
+          "id": "segment-06",
+          "order": 6,
+          "text": "Dimanche, il va faire beau et il y aura du soleil."
+        },
+        {
+          "id": "segment-07",
+          "order": 7,
+          "text": "Ils vont visiter un musée, puis se reposer dans un parc."
+        },
+        {
+          "id": "segment-08",
+          "order": 8,
+          "text": "Le soir, ils vont reprendre le train pour rentrer à Tours."
+        },
+        {
+          "id": "segment-09",
+          "order": 9,
+          "text": "Camila pense que ce voyage va être inoubliable."
+        }
+      ],
+      "phoneticSupport": {
+        "enabled": true,
+        "locale": "fr-FR",
+        "focusWords": [
+          "Vendredi",
+          "famille",
+          "Lambert",
+          "prépare",
+          "voyage",
+          "Paris"
+        ],
+        "segments": [],
+        "fullIpa": null,
+        "reviewStatus": "focus-only"
+      },
+      "dictationSegmentCount": 3,
+      "listeningComprehension": {
+        "id": "french-a1-la-meteo-et-les-voyages-listening-comprehension",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "q1",
+            "type": "mcq",
+            "prompt": "Quel détail ouvre l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Vendredi soir, la famille Lambert prépare un voyage à Paris."
+              },
+              {
+                "id": "o2",
+                "text": "Camila pense que ce voyage va être inoubliable."
+              },
+              {
+                "id": "o3",
+                "text": "Le soir, ils vont reprendre le train pour rentrer à Tours."
+              },
+              {
+                "id": "o4",
+                "text": "Ils vont visiter un musée, puis se reposer dans un parc."
+              }
+            ]
+          },
+          {
+            "id": "q2",
+            "type": "mcq",
+            "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Camila pense que ce voyage va être inoubliable."
+              },
+              {
+                "id": "o2",
+                "text": "Le soir, ils vont reprendre le train pour rentrer à Tours."
+              },
+              {
+                "id": "o3",
+                "text": "Ils vont visiter un musée, puis se reposer dans un parc."
+              },
+              {
+                "id": "o4",
+                "text": "Elle met donc un manteau et un parapluie dans son sac."
+              }
+            ]
+          },
+          {
+            "id": "q3",
+            "type": "mcq",
+            "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir."
+              },
+              {
+                "id": "o2",
+                "text": "Elle met donc un manteau et un parapluie dans son sac."
+              },
+              {
+                "id": "o3",
+                "text": "Dimanche, il va faire beau et il y aura du soleil."
+              },
+              {
+                "id": "o4",
+                "text": "Vendredi soir, la famille Lambert prépare un voyage à Paris."
+              }
+            ]
+          },
+          {
+            "id": "q4",
+            "type": "mcq",
+            "prompt": "Comment se termine l’histoire ?",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Elle met donc un manteau et un parapluie dans son sac."
+              },
+              {
+                "id": "o2",
+                "text": "Camila pense que ce voyage va être inoubliable."
+              },
+              {
+                "id": "o3",
+                "text": "Vendredi soir, la famille Lambert prépare un voyage à Paris."
+              },
+              {
+                "id": "o4",
+                "text": "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir."
+              }
+            ]
+          }
+        ]
+      },
+      "grammarTest": null
+    },
     "exercises": [
       {
-        "type": "speaking",
-        "prompt": "Dis à voix haute un projet de voyage avec le futur proche."
+        "type": "mcq",
+        "prompt": "Quel détail ouvre l’histoire ?",
+        "options": [
+          "Vendredi soir, la famille Lambert prépare un voyage à Paris.",
+          "Camila pense que ce voyage va être inoubliable.",
+          "Le soir, ils vont reprendre le train pour rentrer à Tours.",
+          "Ils vont visiter un musée, puis se reposer dans un parc."
+        ]
       },
       {
-        "type": "practice",
-        "prompt": "Demande à un(e) camarade quel temps il va faire demain et ce qu'il/elle va faire."
+        "type": "mcq",
+        "prompt": "Que se passe-t-il ensuite dans l’histoire ?",
+        "options": [
+          "Camila pense que ce voyage va être inoubliable.",
+          "Le soir, ils vont reprendre le train pour rentrer à Tours.",
+          "Ils vont visiter un musée, puis se reposer dans un parc.",
+          "Elle met donc un manteau et un parapluie dans son sac."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quel événement arrive plus tard dans l’histoire ?",
+        "options": [
+          "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir.",
+          "Elle met donc un manteau et un parapluie dans son sac.",
+          "Dimanche, il va faire beau et il y aura du soleil.",
+          "Vendredi soir, la famille Lambert prépare un voyage à Paris."
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Comment se termine l’histoire ?",
+        "options": [
+          "Elle met donc un manteau et un parapluie dans son sac.",
+          "Camila pense que ce voyage va être inoubliable.",
+          "Vendredi soir, la famille Lambert prépare un voyage à Paris.",
+          "Camila regarde la météo : samedi matin, il va faire froid et il va pleuvoir."
+        ]
       }
     ]
   },
@@ -71920,31 +71817,41 @@
     ]
   },
   {
-    "slug": "french-a1-la-meteo-et-les-voyages-writing",
+    "slug": "french-a1-la-meteo-et-les-voyages-speaking",
     "level": "A1",
-    "skill": "writing",
+    "skill": "speaking",
     "unitId": "la-meteo-et-les-voyages",
-    "title": "Écris un message sur ton voyage",
+    "title": "Parle de tes projets",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 25,
-    "orderIndex": 123,
-    "estimatedMinutes": 12,
-    "description": "Écris un message sur un voyage prochain.",
-    "intro": "Écris un message sur un voyage prochain.",
-    "mission": "Écris un message à un(e) ami(e) sur un voyage prochain, en 40 à 60 mots, avec le futur proche.",
+    "xpReward": 20,
+    "orderIndex": 122,
+    "estimatedMinutes": 8,
+    "description": "Dis à voix haute un projet de voyage.",
+    "intro": "Dis à voix haute un projet de voyage.",
+    "mission": "Dis à voix haute un projet de voyage avec le futur proche (aller + infinitif).",
     "grammar": "",
     "phrases": [
       "Je vais...",
-      "Il va faire...",
-      "Nous allons..."
+      "Nous allons...",
+      "Il va faire..."
     ],
     "vocabulary": [],
     "dialogue": [
       {
-        "speaker": "Modèle",
-        "line": "Le mois prochain, je vais voyager à Paris avec la famille Lambert. Il va faire beau. Nous allons visiter la tour Eiffel et prendre beaucoup de photos.",
-        "translation": "El mes que viene, voy a viajar a París con la familia Lambert. Va a hacer buen tiempo. Vamos a visitar la torre Eiffel y tomar muchas fotos."
+        "speaker": "Toi",
+        "line": "Le mois prochain, je vais voyager avec ma famille.",
+        "translation": "El mes que viene, voy a viajar con mi familia."
+      },
+      {
+        "speaker": "Camarade",
+        "line": "Où allez-vous voyager ?",
+        "translation": "¿A dónde van a viajar?"
+      },
+      {
+        "speaker": "Toi",
+        "line": "Nous allons visiter une grande ville.",
+        "translation": "Vamos a visitar una gran ciudad."
       }
     ],
     "reading": null,
@@ -71952,8 +71859,12 @@
     "extra": null,
     "exercises": [
       {
-        "type": "writing",
-        "prompt": "Écris un message sur un voyage prochain (40 à 60 mots) avec le futur proche."
+        "type": "speaking",
+        "prompt": "Dis à voix haute un projet de voyage avec le futur proche."
+      },
+      {
+        "type": "practice",
+        "prompt": "Demande à un(e) camarade quel temps il va faire demain et ce qu'il/elle va faire."
       }
     ]
   },
@@ -72165,281 +72076,40 @@
     ]
   },
   {
-    "slug": "french-a1-la-meteo-et-les-voyages-grammar",
+    "slug": "french-a1-la-meteo-et-les-voyages-writing",
     "level": "A1",
-    "skill": "grammar",
+    "skill": "writing",
     "unitId": "la-meteo-et-les-voyages",
-    "title": "Le futur proche et la météo",
+    "title": "Écris un message sur ton voyage",
     "accessTier": "premium",
     "isFree": false,
-    "xpReward": 20,
-    "orderIndex": 124,
-    "estimatedMinutes": 8,
-    "description": "Exprimer la météo et parler du futur avec aller + infinitif.",
-    "intro": "Exprimer la météo et parler du futur avec aller + infinitif.",
-    "mission": "",
-    "grammar": "Pour parler de la météo : « Il fait beau. » « Il fait froid. » « Il y a du soleil. » « Il pleut. » Le futur proche exprime une action prévue dans un futur proche : aller (au présent) + infinitif. Je vais voyager, tu vas visiter, il/elle va arriver, nous allons prendre, vous allez partir, ils/elles vont adorer. Exemple : « Demain, il va faire beau. Nous allons visiter Paris. »",
+    "xpReward": 25,
+    "orderIndex": 123,
+    "estimatedMinutes": 12,
+    "description": "Écris un message sur un voyage prochain.",
+    "intro": "Écris un message sur un voyage prochain.",
+    "mission": "Écris un message à un(e) ami(e) sur un voyage prochain, en 40 à 60 mots, avec le futur proche.",
+    "grammar": "",
     "phrases": [
-      "Il fait... / Il pleut.",
-      "Je vais... / Nous allons..."
+      "Je vais...",
+      "Il va faire...",
+      "Nous allons..."
     ],
     "vocabulary": [],
-    "dialogue": [],
+    "dialogue": [
+      {
+        "speaker": "Modèle",
+        "line": "Le mois prochain, je vais voyager à Paris avec la famille Lambert. Il va faire beau. Nous allons visiter la tour Eiffel et prendre beaucoup de photos.",
+        "translation": "El mes que viene, voy a viajar a París con la familia Lambert. Va a hacer buen tiempo. Vamos a visitar la torre Eiffel y tomar muchas fotos."
+      }
+    ],
     "reading": null,
     "transcript": "",
-    "extra": {
-      "grammarTest": {
-        "id": "french-a1-la-meteo-et-les-voyages-grammar-test",
-        "passingScore": 70,
-        "questions": [
-          {
-            "id": "french-a1-la-meteo-et-les-voyages-grammar-q1",
-            "type": "mcq",
-            "prompt": "Demain, il ___ beau.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "a",
-                "text": "va faire"
-              },
-              {
-                "id": "b",
-                "text": "fait"
-              },
-              {
-                "id": "c",
-                "text": "va faisant"
-              },
-              {
-                "id": "d",
-                "text": "faire"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-la-meteo-et-les-voyages-grammar-q2",
-            "type": "mcq",
-            "prompt": "Nous ___ prendre le train.",
-            "difficulty": "application",
-            "options": [
-              {
-                "id": "b",
-                "text": "allez"
-              },
-              {
-                "id": "a",
-                "text": "allons"
-              },
-              {
-                "id": "c",
-                "text": "vont"
-              },
-              {
-                "id": "d",
-                "text": "va"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-la-meteo-et-les-voyages-grammar-q3",
-            "type": "mcq",
-            "prompt": "Il ___ un peu cet après-midi.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "b",
-                "text": "pleut va"
-              },
-              {
-                "id": "c",
-                "text": "va pleuvant"
-              },
-              {
-                "id": "a",
-                "text": "va pleuvoir"
-              },
-              {
-                "id": "d",
-                "text": "pleuvoir va"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-la-meteo-et-les-voyages-grammar-q4",
-            "type": "mcq",
-            "prompt": "Tu ___ visiter la tour Eiffel.",
-            "difficulty": "analysis",
-            "options": [
-              {
-                "id": "b",
-                "text": "va"
-              },
-              {
-                "id": "c",
-                "text": "vais"
-              },
-              {
-                "id": "d",
-                "text": "allez"
-              },
-              {
-                "id": "a",
-                "text": "vas"
-              }
-            ]
-          },
-          {
-            "id": "french-a1-la-meteo-et-les-voyages-grammar-q5",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Demain, il fait beau. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "a",
-                "text": "Demain, il va faire beau."
-              },
-              {
-                "id": "b",
-                "text": "Demain, il fait beau."
-              },
-              {
-                "id": "c",
-                "text": "Demain, il va faisant beau."
-              },
-              {
-                "id": "d",
-                "text": "Demain, il faire beau."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-la-meteo-et-les-voyages-grammar-q6",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Nous allez prendre le train. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Nous allez prendre le train."
-              },
-              {
-                "id": "a",
-                "text": "Nous allons prendre le train."
-              },
-              {
-                "id": "c",
-                "text": "Nous vont prendre le train."
-              },
-              {
-                "id": "d",
-                "text": "Nous va prendre le train."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-la-meteo-et-les-voyages-grammar-q7",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Il pleut va un peu cet après-midi. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Il pleut va un peu cet après-midi."
-              },
-              {
-                "id": "c",
-                "text": "Il va pleuvant un peu cet après-midi."
-              },
-              {
-                "id": "a",
-                "text": "Il va pleuvoir un peu cet après-midi."
-              },
-              {
-                "id": "d",
-                "text": "Il pleuvoir va un peu cet après-midi."
-              }
-            ]
-          },
-          {
-            "id": "french-a1-la-meteo-et-les-voyages-grammar-q8",
-            "type": "mcq",
-            "prompt": "Quelle version corrige entièrement la phrase « Tu va visiter la tour Eiffel. » ?",
-            "difficulty": "precision",
-            "options": [
-              {
-                "id": "b",
-                "text": "Tu va visiter la tour Eiffel."
-              },
-              {
-                "id": "c",
-                "text": "Tu vais visiter la tour Eiffel."
-              },
-              {
-                "id": "d",
-                "text": "Tu allez visiter la tour Eiffel."
-              },
-              {
-                "id": "a",
-                "text": "Tu vas visiter la tour Eiffel."
-              }
-            ]
-          }
-        ]
-      },
-      "grammarProfile": {
-        "name": "Le futur proche et la météo",
-        "definition": "Pour parler de la météo : « Il fait beau. » « Il fait froid. » « Il y a du soleil. » « Il pleut. » Le futur proche exprime une action prévue dans un futur proche : aller (au présent) + infinitif. Je vais voyager, tu vas visiter, il/elle va arriver, nous allons prendre, vous allez partir, ils/elles vont adorer. Exemple : « Demain, il va faire beau. Nous allons visiter Paris. »",
-        "structure": "Forme à observer : Le futur proche et la météo. Comparez le sujet, le temps, les marqueurs et l’ordre des mots dans les exemples.",
-        "function": "Exprimer la météo et parler du futur avec aller + infinitif.",
-        "examples": [
-          "Demain, il va faire beau.",
-          "Nous allons prendre le train.",
-          "Il va pleuvoir un peu cet après-midi.",
-          "Tu vas visiter la tour Eiffel."
-        ]
-      },
-      "listeningComprehension": null
-    },
+    "extra": null,
     "exercises": [
       {
-        "type": "mcq",
-        "prompt": "Demain, il ___ beau.",
-        "options": [
-          "va faire",
-          "fait",
-          "va faisant",
-          "faire"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Nous ___ prendre le train.",
-        "options": [
-          "allons",
-          "allez",
-          "vont",
-          "va"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Il ___ un peu cet après-midi.",
-        "options": [
-          "va pleuvoir",
-          "pleut va",
-          "va pleuvant",
-          "pleuvoir va"
-        ]
-      },
-      {
-        "type": "mcq",
-        "prompt": "Tu ___ visiter la tour Eiffel.",
-        "options": [
-          "vas",
-          "va",
-          "vais",
-          "allez"
-        ]
+        "type": "writing",
+        "prompt": "Écris un message sur un voyage prochain (40 à 60 mots) avec le futur proche."
       }
     ]
   },
@@ -73710,111 +73380,268 @@
     ]
   },
   {
-    "slug": "french-a1-la-meteo-et-les-voyages-vocabulary",
+    "slug": "french-a1-la-meteo-et-les-voyages-grammar",
     "level": "A1",
-    "skill": "vocabulary",
+    "skill": "grammar",
     "unitId": "la-meteo-et-les-voyages",
-    "title": "La météo et les voyages",
+    "title": "Le futur proche et la météo",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 125,
-    "estimatedMinutes": 6,
-    "description": "Vocabulaire de la météo et des voyages.",
-    "intro": "Vocabulaire de la météo et des voyages.",
+    "orderIndex": 124,
+    "estimatedMinutes": 8,
+    "description": "Exprimer la météo et parler du futur avec aller + infinitif.",
+    "intro": "Exprimer la météo et parler du futur avec aller + infinitif.",
     "mission": "",
-    "grammar": "",
-    "phrases": [],
-    "vocabulary": [
-      {
-        "word": "il fait beau",
-        "translation": "hace buen tiempo",
-        "example": "Demain, il va faire beau."
-      },
-      {
-        "word": "il fait froid",
-        "translation": "hace frío",
-        "example": "Le matin, il fait froid."
-      },
-      {
-        "word": "il pleut",
-        "translation": "llueve",
-        "example": "Il pleut un peu l'après-midi."
-      },
-      {
-        "word": "il y a du soleil",
-        "translation": "hay sol",
-        "example": "Aujourd'hui, il y a du soleil."
-      },
-      {
-        "word": "le degré",
-        "translation": "el grado",
-        "example": "Il va faire seize degrés."
-      },
-      {
-        "word": "le train",
-        "translation": "el tren",
-        "example": "Nous prenons le train pour Paris."
-      },
-      {
-        "word": "la gare",
-        "translation": "la estación",
-        "example": "La gare de Tours est grande."
-      },
-      {
-        "word": "voyager",
-        "translation": "viajar",
-        "example": "Je vais voyager à Paris."
-      },
-      {
-        "word": "partir / arriver",
-        "translation": "partir / llegar",
-        "example": "Nous allons arriver à midi."
-      },
-      {
-        "word": "le parapluie",
-        "translation": "el paraguas",
-        "example": "N'oublie pas ton parapluie."
-      },
-      {
-        "word": "le voyage",
-        "translation": "el viaje",
-        "example": "Ce voyage va être inoubliable."
-      }
+    "grammar": "Pour parler de la météo : « Il fait beau. » « Il fait froid. » « Il y a du soleil. » « Il pleut. » Le futur proche exprime une action prévue dans un futur proche : aller (au présent) + infinitif. Je vais voyager, tu vas visiter, il/elle va arriver, nous allons prendre, vous allez partir, ils/elles vont adorer. Exemple : « Demain, il va faire beau. Nous allons visiter Paris. »",
+    "phrases": [
+      "Il fait... / Il pleut.",
+      "Je vais... / Nous allons..."
     ],
+    "vocabulary": [],
     "dialogue": [],
     "reading": null,
     "transcript": "",
-    "extra": null,
+    "extra": {
+      "grammarTest": {
+        "id": "french-a1-la-meteo-et-les-voyages-grammar-test",
+        "passingScore": 70,
+        "questions": [
+          {
+            "id": "french-a1-la-meteo-et-les-voyages-grammar-q1",
+            "type": "mcq",
+            "prompt": "Demain, il ___ beau.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "fait"
+              },
+              {
+                "id": "b",
+                "text": "va faire"
+              },
+              {
+                "id": "c",
+                "text": "va faisant"
+              },
+              {
+                "id": "d",
+                "text": "faire"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-la-meteo-et-les-voyages-grammar-q2",
+            "type": "mcq",
+            "prompt": "Nous ___ prendre le train.",
+            "difficulty": "application",
+            "options": [
+              {
+                "id": "a",
+                "text": "allez"
+              },
+              {
+                "id": "b",
+                "text": "vont"
+              },
+              {
+                "id": "c",
+                "text": "va"
+              },
+              {
+                "id": "d",
+                "text": "allons"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-la-meteo-et-les-voyages-grammar-q3",
+            "type": "mcq",
+            "prompt": "Il ___ un peu cet après-midi.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "pleut va"
+              },
+              {
+                "id": "b",
+                "text": "va pleuvant"
+              },
+              {
+                "id": "c",
+                "text": "va pleuvoir"
+              },
+              {
+                "id": "d",
+                "text": "pleuvoir va"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-la-meteo-et-les-voyages-grammar-q4",
+            "type": "mcq",
+            "prompt": "Tu ___ visiter la tour Eiffel.",
+            "difficulty": "analysis",
+            "options": [
+              {
+                "id": "a",
+                "text": "va"
+              },
+              {
+                "id": "b",
+                "text": "vas"
+              },
+              {
+                "id": "c",
+                "text": "vais"
+              },
+              {
+                "id": "d",
+                "text": "allez"
+              }
+            ]
+          },
+          {
+            "id": "french-a1-la-meteo-et-les-voyages-grammar-q5",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Demain, il va faire beau. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Demain, il va faire beau."
+              },
+              {
+                "id": "b",
+                "text": "Demain, il fait beau."
+              },
+              {
+                "id": "c",
+                "text": "Demain, il va faisant beau."
+              },
+              {
+                "id": "d",
+                "text": "Demain, il faire beau."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-la-meteo-et-les-voyages-grammar-q6",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Nous allons prendre le train. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Nous allons prendre le train."
+              },
+              {
+                "id": "b",
+                "text": "Nous allez prendre le train."
+              },
+              {
+                "id": "c",
+                "text": "Nous vont prendre le train."
+              },
+              {
+                "id": "d",
+                "text": "Nous va prendre le train."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-la-meteo-et-les-voyages-grammar-q7",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Il va pleuvoir un peu cet après-midi. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Il va pleuvoir un peu cet après-midi."
+              },
+              {
+                "id": "b",
+                "text": "Il pleut va un peu cet après-midi."
+              },
+              {
+                "id": "c",
+                "text": "Il va pleuvant un peu cet après-midi."
+              },
+              {
+                "id": "d",
+                "text": "Il pleuvoir va un peu cet après-midi."
+              }
+            ]
+          },
+          {
+            "id": "french-a1-la-meteo-et-les-voyages-grammar-q8",
+            "type": "mcq",
+            "prompt": "Selon la structure étudiée, quelle phrase exprime correctement l’idée suivante : « Tu vas visiter la tour Eiffel. » ?",
+            "difficulty": "precision",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tu vas visiter la tour Eiffel."
+              },
+              {
+                "id": "b",
+                "text": "Tu va visiter la tour Eiffel."
+              },
+              {
+                "id": "c",
+                "text": "Tu vais visiter la tour Eiffel."
+              },
+              {
+                "id": "d",
+                "text": "Tu allez visiter la tour Eiffel."
+              }
+            ]
+          }
+        ]
+      },
+      "listeningComprehension": null
+    },
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Que signifie « il pleut » ?",
+        "prompt": "Demain, il ___ beau.",
         "options": [
-          "Hace sol",
-          "Llueve",
-          "Hace frío",
-          "Nieva"
+          "va faire",
+          "fait",
+          "va faisant",
+          "faire"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « le parapluie » ?",
+        "prompt": "Nous ___ prendre le train.",
         "options": [
-          "El paraguas",
-          "El tren",
-          "La estación",
-          "El grado"
+          "allons",
+          "allez",
+          "vont",
+          "va"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Que signifie « voyager » ?",
+        "prompt": "Il ___ un peu cet après-midi.",
         "options": [
-          "Viajar",
-          "Llegar",
-          "Partir",
-          "Llover"
+          "va pleuvoir",
+          "pleut va",
+          "va pleuvant",
+          "pleuvoir va"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Tu ___ visiter la tour Eiffel.",
+        "options": [
+          "vas",
+          "va",
+          "vais",
+          "allez"
         ]
       }
     ]
@@ -75151,91 +74978,111 @@
     ]
   },
   {
-    "slug": "french-a1-la-meteo-et-les-voyages-dialogue",
+    "slug": "french-a1-la-meteo-et-les-voyages-vocabulary",
     "level": "A1",
-    "skill": "dialogue",
+    "skill": "vocabulary",
     "unitId": "la-meteo-et-les-voyages",
-    "title": "À la gare",
+    "title": "La météo et les voyages",
     "accessTier": "premium",
     "isFree": false,
     "xpReward": 20,
-    "orderIndex": 126,
-    "estimatedMinutes": 10,
-    "description": "La famille Lambert et Camila prennent le train pour Paris.",
-    "intro": "La famille Lambert et Camila sont à la gare de Tours pour prendre le train vers Paris.",
+    "orderIndex": 125,
+    "estimatedMinutes": 6,
+    "description": "Vocabulaire de la météo et des voyages.",
+    "intro": "Vocabulaire de la météo et des voyages.",
     "mission": "",
     "grammar": "",
-    "phrases": [
-      "Le train part dans...",
-      "Nous allons arriver...",
-      "J'ai hâte de...",
-      "Bon voyage !"
-    ],
-    "vocabulary": [],
-    "dialogue": [
+    "phrases": [],
+    "vocabulary": [
       {
-        "speaker": "Monsieur Lambert",
-        "line": "Le train part dans dix minutes, dépêchons-nous !",
-        "translation": "El tren sale en diez minutos, ¡démonos prisa!"
+        "word": "il fait beau",
+        "translation": "hace buen tiempo",
+        "example": "Demain, il va faire beau."
       },
       {
-        "speaker": "Camila",
-        "line": "D'accord ! J'ai déjà mon billet.",
-        "translation": "De acuerdo. Ya tengo mi billete."
+        "word": "il fait froid",
+        "translation": "hace frío",
+        "example": "Le matin, il fait froid."
       },
       {
-        "speaker": "Léa",
-        "line": "Nous allons arriver à Paris vers midi.",
-        "translation": "Vamos a llegar a París hacia el mediodía."
+        "word": "il pleut",
+        "translation": "llueve",
+        "example": "Il pleut un peu l'après-midi."
       },
       {
-        "speaker": "Camila",
-        "line": "J'ai hâte de voir la tour Eiffel !",
-        "translation": "¡Tengo muchas ganas de ver la torre Eiffel!"
+        "word": "il y a du soleil",
+        "translation": "hay sol",
+        "example": "Aujourd'hui, il y a du soleil."
       },
       {
-        "speaker": "Madame Lambert",
-        "line": "Le train arrive, montons vite !",
-        "translation": "El tren llega, ¡subamos rápido!"
+        "word": "le degré",
+        "translation": "el grado",
+        "example": "Il va faire seize degrés."
       },
       {
-        "speaker": "Camila",
-        "line": "Bon voyage à tous !",
-        "translation": "¡Buen viaje a todos!"
+        "word": "le train",
+        "translation": "el tren",
+        "example": "Nous prenons le train pour Paris."
+      },
+      {
+        "word": "la gare",
+        "translation": "la estación",
+        "example": "La gare de Tours est grande."
+      },
+      {
+        "word": "voyager",
+        "translation": "viajar",
+        "example": "Je vais voyager à Paris."
+      },
+      {
+        "word": "partir / arriver",
+        "translation": "partir / llegar",
+        "example": "Nous allons arriver à midi."
+      },
+      {
+        "word": "le parapluie",
+        "translation": "el paraguas",
+        "example": "N'oublie pas ton parapluie."
+      },
+      {
+        "word": "le voyage",
+        "translation": "el viaje",
+        "example": "Ce voyage va être inoubliable."
       }
     ],
+    "dialogue": [],
     "reading": null,
     "transcript": "",
     "extra": null,
     "exercises": [
       {
         "type": "mcq",
-        "prompt": "Où va la famille ?",
+        "prompt": "Que signifie « il pleut » ?",
         "options": [
-          "À Tours",
-          "À Paris",
-          "À Saint-Domingue",
-          "Au Maroc"
+          "Hace sol",
+          "Llueve",
+          "Hace frío",
+          "Nieva"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Quand le train part-il ?",
+        "prompt": "Que signifie « le parapluie » ?",
         "options": [
-          "Dans dix minutes",
-          "Dans une heure",
-          "Demain",
-          "Ce soir"
+          "El paraguas",
+          "El tren",
+          "La estación",
+          "El grado"
         ]
       },
       {
         "type": "mcq",
-        "prompt": "Qu'est-ce que Camila a hâte de voir ?",
+        "prompt": "Que signifie « voyager » ?",
         "options": [
-          "Le Louvre",
-          "La tour Eiffel",
-          "Notre-Dame",
-          "La gare"
+          "Viajar",
+          "Llegar",
+          "Partir",
+          "Llover"
         ]
       }
     ]
@@ -75389,41 +75236,101 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "french-a1-la-meteo-et-les-voyages-dialogue",
+    "level": "A1",
+    "skill": "dialogue",
+    "unitId": "la-meteo-et-les-voyages",
+    "title": "À la gare",
+    "accessTier": "premium",
+    "isFree": false,
+    "xpReward": 20,
+    "orderIndex": 126,
+    "estimatedMinutes": 10,
+    "description": "La famille Lambert et Camila prennent le train pour Paris.",
+    "intro": "La famille Lambert et Camila sont à la gare de Tours pour prendre le train vers Paris.",
+    "mission": "",
+    "grammar": "",
+    "phrases": [
+      "Le train part dans...",
+      "Nous allons arriver...",
+      "J'ai hâte de...",
+      "Bon voyage !"
+    ],
+    "vocabulary": [],
+    "dialogue": [
+      {
+        "speaker": "Monsieur Lambert",
+        "line": "Le train part dans dix minutes, dépêchons-nous !",
+        "translation": "El tren sale en diez minutos, ¡démonos prisa!"
+      },
+      {
+        "speaker": "Camila",
+        "line": "D'accord ! J'ai déjà mon billet.",
+        "translation": "De acuerdo. Ya tengo mi billete."
+      },
+      {
+        "speaker": "Léa",
+        "line": "Nous allons arriver à Paris vers midi.",
+        "translation": "Vamos a llegar a París hacia el mediodía."
+      },
+      {
+        "speaker": "Camila",
+        "line": "J'ai hâte de voir la tour Eiffel !",
+        "translation": "¡Tengo muchas ganas de ver la torre Eiffel!"
+      },
+      {
+        "speaker": "Madame Lambert",
+        "line": "Le train arrive, montons vite !",
+        "translation": "El tren llega, ¡subamos rápido!"
+      },
+      {
+        "speaker": "Camila",
+        "line": "Bon voyage à tous !",
+        "translation": "¡Buen viaje a todos!"
+      }
+    ],
+    "reading": null,
+    "transcript": "",
+    "extra": null,
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Où va la famille ?",
+        "options": [
+          "À Tours",
+          "À Paris",
+          "À Saint-Domingue",
+          "Au Maroc"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Quand le train part-il ?",
+        "options": [
+          "Dans dix minutes",
+          "Dans une heure",
+          "Demain",
+          "Ce soir"
+        ]
+      },
+      {
+        "type": "mcq",
+        "prompt": "Qu'est-ce que Camila a hâte de voir ?",
+        "options": [
+          "Le Louvre",
+          "La tour Eiffel",
+          "Notre-Dame",
+          "La gare"
+        ]
+      }
+    ]
   }
 ];
 
   window.ANDERGO_LANGUAGE_WORLDS.units = window.ANDERGO_LANGUAGE_WORLDS.units || {};
   window.ANDERGO_LANGUAGE_WORLDS.units.french = [
-  {
-    "id": "bonjour-et-bienvenue",
-    "slug": "bonjour-et-bienvenue",
-    "level": "A1",
-    "title": "Bonjour et bienvenue",
-    "titleEs": "Hola y bienvenida",
-    "description": "Salutations, présentations et l'alphabet, avec Camila à son premier jour à Tours.",
-    "order": 1,
-    "unitOverview": {
-      "objective": "Se présenter, saluer et rencontrer d'autres personnes.",
-      "outcomes": [
-        "dire ton nom",
-        "demander le nom de quelqu'un d'autre",
-        "utiliser des salutations formelles et informelles",
-        "épeler des informations de base"
-      ],
-      "grammar": [
-        "verbe être",
-        "pronoms sujets",
-        "questions de base"
-      ],
-      "vocabulary": [
-        "salutations",
-        "noms",
-        "expressions de classe",
-        "nombres 0–20"
-      ],
-      "scenario": "Ton premier jour dans un cours de français."
-    }
-  },
   {
     "id": "les-achats",
     "slug": "les-achats",
@@ -75582,14 +75489,34 @@
     }
   },
   {
-    "id": "je-me-presente",
-    "slug": "je-me-presente",
+    "id": "bonjour-et-bienvenue",
+    "slug": "bonjour-et-bienvenue",
     "level": "A1",
-    "title": "Je me présente",
-    "titleEs": "Me presento",
-    "description": "Âge, nationalité et centres d'intérêt : Camila et ses camarades se présentent.",
-    "order": 2,
-    "unitOverview": null
+    "title": "Bonjour et bienvenue",
+    "titleEs": "Hola y bienvenida",
+    "description": "Salutations, présentations et l'alphabet, avec Camila à son premier jour à Tours.",
+    "order": 1,
+    "unitOverview": {
+      "objective": "Se présenter, saluer et rencontrer d'autres personnes.",
+      "outcomes": [
+        "dire ton nom",
+        "demander le nom de quelqu'un d'autre",
+        "utiliser des salutations formelles et informelles",
+        "épeler des informations de base"
+      ],
+      "grammar": [
+        "verbe être",
+        "pronoms sujets",
+        "questions de base"
+      ],
+      "vocabulary": [
+        "salutations",
+        "noms",
+        "expressions de classe",
+        "nombres 0–20"
+      ],
+      "scenario": "Ton premier jour dans un cours de français."
+    }
   },
   {
     "id": "au-restaurant",
@@ -75747,13 +75674,13 @@
     }
   },
   {
-    "id": "ma-famille-et-mes-amis",
-    "slug": "ma-famille-et-mes-amis",
+    "id": "je-me-presente",
+    "slug": "je-me-presente",
     "level": "A1",
-    "title": "Ma famille et mes amis",
-    "titleEs": "Mi familia y mis amigos",
-    "description": "Camila présente sa famille de Saint-Domingue et sa famille d'accueil à Tours.",
-    "order": 3,
+    "title": "Je me présente",
+    "titleEs": "Me presento",
+    "description": "Âge, nationalité et centres d'intérêt : Camila et ses camarades se présentent.",
+    "order": 2,
     "unitOverview": null
   },
   {
@@ -75910,13 +75837,13 @@
     }
   },
   {
-    "id": "a-l-ecole",
-    "slug": "a-l-ecole",
+    "id": "ma-famille-et-mes-amis",
+    "slug": "ma-famille-et-mes-amis",
     "level": "A1",
-    "title": "À l'école",
-    "titleEs": "En la escuela",
-    "description": "Karim fait visiter le collège de Tours à Camila.",
-    "order": 4,
+    "title": "Ma famille et mes amis",
+    "titleEs": "Mi familia y mis amigos",
+    "description": "Camila présente sa famille de Saint-Domingue et sa famille d'accueil à Tours.",
+    "order": 3,
     "unitOverview": null
   },
   {
@@ -76073,13 +76000,13 @@
     }
   },
   {
-    "id": "ma-journee",
-    "slug": "ma-journee",
+    "id": "a-l-ecole",
+    "slug": "a-l-ecole",
     "level": "A1",
-    "title": "Ma journée",
-    "titleEs": "Mi día",
-    "description": "La routine quotidienne de Camila chez la famille Lambert.",
-    "order": 5,
+    "title": "À l'école",
+    "titleEs": "En la escuela",
+    "description": "Karim fait visiter le collège de Tours à Camila.",
+    "order": 4,
     "unitOverview": null
   },
   {
@@ -76236,13 +76163,13 @@
     }
   },
   {
-    "id": "l-heure-et-les-dates",
-    "slug": "l-heure-et-les-dates",
+    "id": "ma-journee",
+    "slug": "ma-journee",
     "level": "A1",
-    "title": "L'heure et les dates",
-    "titleEs": "La hora y las fechas",
-    "description": "Camila et Karim organisent une fête surprise pour l'anniversaire de Léa.",
-    "order": 6,
+    "title": "Ma journée",
+    "titleEs": "Mi día",
+    "description": "La routine quotidienne de Camila chez la famille Lambert.",
+    "order": 5,
     "unitOverview": null
   },
   {
@@ -76399,13 +76326,13 @@
     }
   },
   {
-    "id": "a-table",
-    "slug": "a-table",
+    "id": "l-heure-et-les-dates",
+    "slug": "l-heure-et-les-dates",
     "level": "A1",
-    "title": "À table",
-    "titleEs": "A la mesa",
-    "description": "Camila découvre les repas en famille et la nourriture française.",
-    "order": 7,
+    "title": "L'heure et les dates",
+    "titleEs": "La hora y las fechas",
+    "description": "Camila et Karim organisent une fête surprise pour l'anniversaire de Léa.",
+    "order": 6,
     "unitOverview": null
   },
   {
@@ -76562,13 +76489,13 @@
     }
   },
   {
-    "id": "chez-moi",
-    "slug": "chez-moi",
+    "id": "a-table",
+    "slug": "a-table",
     "level": "A1",
-    "title": "Chez moi",
-    "titleEs": "En mi casa",
-    "description": "Camila décrit sa chambre chez la famille Lambert.",
-    "order": 8,
+    "title": "À table",
+    "titleEs": "A la mesa",
+    "description": "Camila découvre les repas en famille et la nourriture française.",
+    "order": 7,
     "unitOverview": null
   },
   {
@@ -76725,13 +76652,13 @@
     }
   },
   {
-    "id": "dans-ma-ville",
-    "slug": "dans-ma-ville",
+    "id": "chez-moi",
+    "slug": "chez-moi",
     "level": "A1",
-    "title": "Dans ma ville",
-    "titleEs": "En mi ciudad",
-    "description": "Camila et Léa se promènent dans Tours et demandent leur chemin.",
-    "order": 9,
+    "title": "Chez moi",
+    "titleEs": "En mi casa",
+    "description": "Camila décrit sa chambre chez la famille Lambert.",
+    "order": 8,
     "unitOverview": null
   },
   {
@@ -76888,13 +76815,13 @@
     }
   },
   {
-    "id": "mes-loisirs",
-    "slug": "mes-loisirs",
+    "id": "dans-ma-ville",
+    "slug": "dans-ma-ville",
     "level": "A1",
-    "title": "Mes loisirs",
-    "titleEs": "Mis pasatiempos",
-    "description": "Camila, Léa et Karim partagent leurs loisirs le week-end.",
-    "order": 10,
+    "title": "Dans ma ville",
+    "titleEs": "En mi ciudad",
+    "description": "Camila et Léa se promènent dans Tours et demandent leur chemin.",
+    "order": 9,
     "unitOverview": null
   },
   {
@@ -77051,13 +76978,13 @@
     }
   },
   {
-    "id": "les-vetements-et-les-achats",
-    "slug": "les-vetements-et-les-achats",
+    "id": "mes-loisirs",
+    "slug": "mes-loisirs",
     "level": "A1",
-    "title": "Les vêtements et les achats",
-    "titleEs": "La ropa y las compras",
-    "description": "Léa et Camila font du shopping dans le centre-ville de Tours.",
-    "order": 11,
+    "title": "Mes loisirs",
+    "titleEs": "Mis pasatiempos",
+    "description": "Camila, Léa et Karim partagent leurs loisirs le week-end.",
+    "order": 10,
     "unitOverview": null
   },
   {
@@ -77185,13 +77112,13 @@
     }
   },
   {
-    "id": "la-meteo-et-les-voyages",
-    "slug": "la-meteo-et-les-voyages",
+    "id": "les-vetements-et-les-achats",
+    "slug": "les-vetements-et-les-achats",
     "level": "A1",
-    "title": "La météo et les voyages",
-    "titleEs": "El clima y los viajes",
-    "description": "Camila prépare un voyage à Paris avec la famille Lambert.",
-    "order": 12,
+    "title": "Les vêtements et les achats",
+    "titleEs": "La ropa y las compras",
+    "description": "Léa et Camila font du shopping dans le centre-ville de Tours.",
+    "order": 11,
     "unitOverview": null
   },
   {
@@ -77317,6 +77244,16 @@
         "correction grammaticale constante"
       ]
     }
+  },
+  {
+    "id": "la-meteo-et-les-voyages",
+    "slug": "la-meteo-et-les-voyages",
+    "level": "A1",
+    "title": "La météo et les voyages",
+    "titleEs": "El clima y los viajes",
+    "description": "Camila prépare un voyage à Paris avec la famille Lambert.",
+    "order": 12,
+    "unitOverview": null
   }
 ];
 })();

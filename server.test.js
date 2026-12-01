@@ -746,7 +746,7 @@ test('isPremiumActive rejects a free-tier profile', () => {
 const seedUnits = require('./lib/seed-units.json');
 const seedLessons = require('./lib/seed-lessons.json');
 
-test('English A1 My Family reading has five verifiable server-side answers', () => {
+test('English A1 Curie Family reading has five verifiable server-side answers', () => {
   const lesson = seedLessons.find(
     (row) => row.slug === 'english-a1-family-and-friends-reading'
   );
@@ -757,7 +757,7 @@ test('English A1 My Family reading has five verifiable server-side answers', () 
   assert.equal(questions.length, 5);
   assert.deepEqual(
     questions.map((question) => question.options[question.answer]),
-    ['Julio', 'Sixteen', 'The grandmother', 'Soccer', 'kind']
+    ['Warsaw', 'Polonium and radium', 'Irene Curie', 'Two', 'The history of science']
   );
 });
 
