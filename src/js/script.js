@@ -11075,6 +11075,14 @@ function renderUnitOverviewBody(data) {
 function renderUnitOverviewCard(unit) {
   const data = getUnitOverviewData(unit);
   const action = getUnitActionState(unit);
+  const actionVerb = action.label.startsWith('Repasar')
+    ? routeText('reviewNow')
+    : action.label.startsWith('Continuar')
+      ? routeText('continueNow')
+      : routeText('startNow');
+  const activityProgressLabel = routeText('activityProgress')
+    .replace('{current}', String(action.targetStep))
+    .replace('{total}', String(action.total));
   const actionLesson = learningPathState.lessons.find(
     (lesson) => lesson.slug === action.targetSlug
   );
@@ -11118,22 +11126,25 @@ function renderUnitOverviewCard(unit) {
       </div>
       `}
       <div class="unit-overview-actions unit-overview-actions--primary${stageProgress ? ' unit-overview-actions--staged' : ''}">
-        ${stageProgress ? '' : `<span><strong>${escapeHtml(routeText('step'))} ${action.targetStep}</strong> · ${escapeHtml(routeText('recommended'))}</span>`}
-        <button type="button" class="primary-btn unit-action-btn" data-lesson-slug="${escapeHtml(action.targetSlug)}" data-lesson-skill="${escapeHtml(action.targetSkill || actionLesson?.skill || '')}">${escapeHtml(action.label)}${stageProgress ? ` · ${escapeHtml(routeText(recommendedStage?.labelKey || 'stageUnderstand'))}` : ''} <span aria-hidden="true">→</span></button>
+        <span class="unit-overview-next-step"><strong>${escapeHtml(activityProgressLabel)}</strong> · ${escapeHtml(routeText('recommended'))}</span>
+        <button type="button" class="primary-btn unit-action-btn" data-lesson-slug="${escapeHtml(action.targetSlug)}" data-lesson-skill="${escapeHtml(action.targetSkill || actionLesson?.skill || '')}">${escapeHtml(actionVerb)}: ${escapeHtml(getSkillLabel(action.targetSkill || actionLesson?.skill || ''))} <span aria-hidden="true">→</span></button>
       </div>
-      <div class="unit-overview-sequence${stageProgress ? ' unit-overview-sequence--stages' : ''}">
-        <div class="unit-sequence-heading">
-          <strong>${escapeHtml(routeText(stageProgress ? 'stages' : 'activities'))}</strong>
-          <span>${escapeHtml(routeText(stageProgress ? 'stageHelp' : 'directOpen'))}</span>
+      <details class="unit-overview-activities">
+        <summary>${escapeHtml(routeText('viewActivities'))} · ${action.completedCount}/${action.total} ${escapeHtml(routeText('completed'))}</summary>
+        <div class="unit-overview-sequence${stageProgress ? ' unit-overview-sequence--stages' : ''}">
+          <div class="unit-sequence-heading">
+            <strong>${escapeHtml(routeText(stageProgress ? 'stages' : 'activities'))}</strong>
+            <span>${escapeHtml(routeText(stageProgress ? 'stageHelp' : 'directOpen'))}</span>
+          </div>
+          <div class="unit-sequence-steps">${renderUnitSequenceStepsHtml(unit.id)}</div>
         </div>
-        <div class="unit-sequence-steps">${renderUnitSequenceStepsHtml(unit.id)}</div>
-      </div>
-      ${missionPilot && (!stageProgress || finalUnlocked) ? `
-      <div class="unit-final-challenge-card${finalUnlocked ? ' is-unlocked' : ''}">
-        <span class="unit-final-challenge-icon" aria-hidden="true">★</span>
-        <span><strong>Reto final de la misión</strong><small>${finalUnlocked ? 'Ya completaste las seis actividades. El reto está disponible.' : `Completa las ${unitMetrics.total} actividades para desbloquearlo.`}</small></span>
-        <button type="button" class="${finalUnlocked ? 'primary-btn' : 'secondary-btn'} unit-final-challenge-btn" data-unit-final-challenge="${escapeHtml(unit.id)}" ${finalUnlocked ? '' : 'disabled'}>${finalUnlocked ? 'Comenzar reto →' : 'Bloqueado'}</button>
-      </div>` : ''}
+        ${missionPilot && (!stageProgress || finalUnlocked) ? `
+        <div class="unit-final-challenge-card${finalUnlocked ? ' is-unlocked' : ''}">
+          <span class="unit-final-challenge-icon" aria-hidden="true">★</span>
+          <span><strong>Reto final de la misión</strong><small>${finalUnlocked ? 'Ya completaste las seis actividades. El reto está disponible.' : `Completa las ${unitMetrics.total} actividades para desbloquearlo.`}</small></span>
+          <button type="button" class="${finalUnlocked ? 'primary-btn' : 'secondary-btn'} unit-final-challenge-btn" data-unit-final-challenge="${escapeHtml(unit.id)}" ${finalUnlocked ? '' : 'disabled'}>${finalUnlocked ? 'Comenzar reto →' : 'Bloqueado'}</button>
+        </div>` : ''}
+      </details>
       ${
         bodyHtml
           ? `
@@ -11573,7 +11584,7 @@ const ROUTE_COPY = {
     recommended: 'Sigue con la actividad recomendada', activities: 'Actividades de la unidad', directOpen: 'También puedes abrir directamente cualquier actividad disponible.',
     learningOutcomes: 'Hoy aprenderás a', grammar: 'Gramática que usarás', keyVocabulary: 'Palabras clave', details: 'Ver detalles de la unidad',
     extraPractice: 'Práctica complementaria', stages: 'Tres etapas para aprender', stageHelp: 'Cada etapa agrupa habilidades; tu avance individual se conserva.', stage: 'Etapa', stageActivities: 'actividades', stageUnderstand: 'Comprender', stageBuild: 'Construir', stageCommunicate: 'Comunicar', planToday: 'PLAN DE HOY', review: 'REPASO ESPACIADO', bestNext: 'SIGUIENTE MEJOR PASO',
-    startNow: 'Empezar ahora', reviewNow: 'Repasar ahora', personalize: 'Personalizar plan', learningGoal: 'Objetivo de aprendizaje'
+    startNow: 'Comenzar', continueNow: 'Continuar', reviewNow: 'Repasar', activityProgress: 'Actividad {current} de {total}', viewActivities: 'Ver actividades', personalize: 'Personalizar plan', learningGoal: 'Objetivo de aprendizaje'
   },
   english: {
     unit: 'Unit', chooseUnit: 'Choose a unit', chooseUnitHelp: 'Choose a unit; its next activity will appear on the right.',
@@ -11582,7 +11593,7 @@ const ROUTE_COPY = {
     recommended: 'Continue with the recommended activity', activities: 'Unit activities', directOpen: 'You can also open any available activity directly.',
     learningOutcomes: 'Today you will learn to', grammar: 'Grammar you will use', keyVocabulary: 'Key words', details: 'View unit details',
     extraPractice: 'Extra practice', stages: 'Three learning stages', stageHelp: 'Each stage groups skills; individual progress is preserved.', stage: 'Stage', stageActivities: 'activities', stageUnderstand: 'Understand', stageBuild: 'Build', stageCommunicate: 'Communicate', planToday: "TODAY'S PLAN", review: 'SPACED REVIEW', bestNext: 'BEST NEXT STEP',
-    startNow: 'Start now', reviewNow: 'Review now', personalize: 'Personalize plan', learningGoal: 'Learning goal'
+    startNow: 'Start', continueNow: 'Continue', reviewNow: 'Review', activityProgress: 'Activity {current} of {total}', viewActivities: 'View activities', personalize: 'Personalize plan', learningGoal: 'Learning goal'
   },
   french: {
     unit: 'Unité', chooseUnit: 'Choisissez une unité', chooseUnitHelp: 'Choisissez une unité ; sa prochaine activité apparaîtra à droite.',
@@ -11591,7 +11602,7 @@ const ROUTE_COPY = {
     recommended: "Continuez avec l’activité recommandée", activities: "Activités de l’unité", directOpen: 'Vous pouvez aussi ouvrir directement toute activité disponible.',
     learningOutcomes: 'Aujourd’hui, vous apprendrez à', grammar: 'Grammaire à utiliser', keyVocabulary: 'Mots clés', details: "Voir les détails de l’unité",
     extraPractice: 'Pratique complémentaire', stages: 'Trois étapes d’apprentissage', stageHelp: 'Chaque étape regroupe des compétences ; leur progression reste distincte.', stage: 'Étape', stageActivities: 'activités', stageUnderstand: 'Comprendre', stageBuild: 'Construire', stageCommunicate: 'Communiquer', planToday: "PLAN DU JOUR", review: 'RÉVISION ESPACÉE', bestNext: 'MEILLEURE PROCHAINE ÉTAPE',
-    startNow: 'Commencer', reviewNow: 'Réviser maintenant', personalize: 'Personnaliser le plan', learningGoal: "Objectif d’apprentissage"
+    startNow: 'Commencer', continueNow: 'Continuer', reviewNow: 'Réviser', activityProgress: 'Activité {current} sur {total}', viewActivities: 'Voir les activités', personalize: 'Personnaliser le plan', learningGoal: "Objectif d’apprentissage"
   }
 };
 

@@ -26116,6 +26116,60 @@ body {
   background: rgba(248, 250, 252, 0.88);
 }
 
+/* Keep the next lesson prominent while the full sequence stays one tap away. */
+.unit-overview-next-step {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.unit-overview-activities {
+  margin: 0.85rem 0 0;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 14px;
+  background: rgba(248, 250, 252, 0.72);
+}
+
+.unit-overview-activities > summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 0.65rem 0.9rem;
+  color: var(--blue);
+  font-weight: 750;
+  cursor: pointer;
+  list-style: none;
+}
+
+.unit-overview-activities > summary::-webkit-details-marker {
+  display: none;
+}
+
+.unit-overview-activities > summary::after {
+  content: "+";
+  margin-left: auto;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.unit-overview-activities[open] > summary::after {
+  content: "−";
+}
+
+.unit-overview-activities[open] > summary {
+  border-bottom: 1px solid rgba(37, 99, 235, 0.1);
+}
+
+.unit-overview-activities .unit-overview-sequence {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.unit-overview-activities .unit-final-challenge-card {
+  margin: 0 0.8rem 0.8rem;
+}
+
 @media (max-width: 1024px) {
   .learning-path-layout {
     grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1.28fr);
@@ -41109,4 +41163,118 @@ body.tutor-robot-speaking #tutor .tutor-mentor-lips {
 /* Keep the current lesson focused by removing the duplicate stage strip above it. */
 .skill-view-section .unit-mission-strip {
   display: none !important;
+}
+
+/* Holiday homepage: a quiet snowy backdrop and a small tree beside the tutor. */
+body.andergo-modern.andergo-holiday {
+  background-color: #f5f8f4;
+  background-image:
+    radial-gradient(2px 2px at 7% 8%, #ffffffc9 45%, transparent 60%),
+    radial-gradient(1.5px 1.5px at 18% 24%, #ffffffbd 45%, transparent 60%),
+    radial-gradient(2px 2px at 89% 17%, #ffffffcf 45%, transparent 60%),
+    radial-gradient(1.5px 1.5px at 76% 37%, #ffffffb8 45%, transparent 60%),
+    radial-gradient(ellipse at 5% 0%, #dbeee0 0%, transparent 35rem),
+    radial-gradient(ellipse at 100% 8%, #f4e5df 0%, transparent 32rem),
+    linear-gradient(180deg, #f5f8f4 0%, #fbfaf6 48%, #f6f8f4 100%);
+}
+
+body.andergo-modern.andergo-holiday .hero {
+  background-color: transparent;
+  background-image:
+    radial-gradient(2px 2px at 12% 18%, #ffffffd9 45%, transparent 60%),
+    radial-gradient(1.5px 1.5px at 35% 8%, #ffffffbd 45%, transparent 60%),
+    radial-gradient(2px 2px at 88% 30%, #ffffffd4 45%, transparent 60%),
+    radial-gradient(ellipse 22rem 16rem at 4% 8%, #31825510, transparent 76%),
+    radial-gradient(ellipse 22rem 17rem at 100% 5%, #ae42400d, transparent 76%),
+    linear-gradient(140deg, #f4f8f2 0%, #fbfaf6 58%, #f7f6ee 100%);
+}
+
+.hero-holiday-tree {
+  position: absolute;
+  z-index: 2;
+  right: clamp(10px, 3%, 20px);
+  bottom: 17px;
+  width: 108px;
+  height: 155px;
+  pointer-events: none;
+  filter: drop-shadow(0 6px 8px #23462c24);
+}
+
+.hero-holiday-tree-star {
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  color: #c49435;
+  font-size: 21px;
+  font-style: normal;
+  line-height: 1;
+  transform: translateX(-50%);
+  text-shadow: 0 0 10px #f4d98b99;
+}
+
+.hero-holiday-tree-layer {
+  position: absolute;
+  left: 50%;
+  display: block;
+  height: 58px;
+  background: linear-gradient(145deg, #478765, #1d6246 72%);
+  clip-path: polygon(50% 0, 64% 29%, 57% 29%, 82% 58%, 70% 58%, 100% 100%, 0 100%, 30% 58%, 18% 58%, 43% 29%, 36% 29%);
+  transform: translateX(-50%);
+}
+
+.hero-holiday-tree-layer--top {
+  top: 20px;
+  width: 43px;
+  height: 48px;
+}
+
+.hero-holiday-tree-layer--middle {
+  top: 48px;
+  width: 73px;
+  height: 62px;
+  background: linear-gradient(145deg, #3c805d, #18583e 75%);
+}
+
+.hero-holiday-tree-layer--bottom {
+  top: 79px;
+  width: 103px;
+  height: 69px;
+  background: linear-gradient(145deg, #337653, #124a36 76%);
+}
+
+.hero-holiday-tree-trunk {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 15px;
+  height: 20px;
+  border-radius: 2px 2px 4px 4px;
+  background: linear-gradient(90deg, #805735, #a47447 55%, #6d482e);
+  transform: translateX(-50%);
+}
+
+.hero-holiday-tree-light {
+  position: absolute;
+  z-index: 1;
+  width: 9px;
+  height: 9px;
+  border: 1px solid #fff9e5;
+  border-radius: 50%;
+  background: #d9ad4d;
+  box-shadow: 0 0 8px #f1d58c99;
+}
+
+.hero-holiday-tree-light--one { top: 69px; left: 34px; }
+.hero-holiday-tree-light--two { top: 94px; right: 26px; background: #ad4444; }
+.hero-holiday-tree-light--three { top: 119px; left: 52px; background: #ad4444; }
+
+.andergo-modern .hero-tutor-art figcaption { z-index: 3; }
+
+@media (max-width: 760px) {
+  .hero-holiday-tree {
+    right: 8px;
+    bottom: 13px;
+    transform: scale(0.82);
+    transform-origin: bottom right;
+  }
 }
