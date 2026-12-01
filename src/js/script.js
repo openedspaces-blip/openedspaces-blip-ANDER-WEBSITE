@@ -1170,19 +1170,6 @@ function updatePathPairPreview() {
   syncLanguagePairSelectOptions();
   refreshLanguagePairChrome();
   updateStartLearningButton();
-  const categoryContext = document.getElementById('learningCategoryContext');
-  if (categoryContext) {
-    const language =
-      languageDisplayNames[learningPathState.language] || learningPathState.language;
-    const level =
-      document.getElementById('pathLevelSelect')?.value || learningPathState.level || 'A1';
-    categoryContext.textContent = `${language} · ${level}`;
-  }
-  document
-    .querySelectorAll('.learning-category-explorer [data-course-language]')
-    .forEach((link) => {
-      link.hidden = link.dataset.courseLanguage !== learningPathState.language;
-    });
   const preview = document.getElementById('pathPairPreview');
   if (preview) {
     preview.textContent = LanguagePair

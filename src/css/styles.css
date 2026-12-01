@@ -41050,3 +41050,58 @@ body.tutor-robot-speaking #tutor .tutor-mentor-lips {
 .andergo-modern .hero-buttons .primary-btn:hover { background: #11573a; }
 .andergo-modern .navbar { border-bottom-color: #e2ece5; }
 .andergo-modern .hero-title-accent { color: #176b49; }
+
+/* Winter holiday theme: evergreen surfaces, cranberry actions, warm gold details. */
+.andergo-holiday {
+  --blue: #1d704b;
+  --cyan: #c8a24b;
+  --green: #2f8054;
+  --navy-2: #1d3428;
+  --bg: #f5f7f2;
+  --line: #dbe6d9;
+  --gradient-primary: linear-gradient(135deg, #1d704b, #2f8054);
+  --gradient-success: linear-gradient(135deg, #2f8054, #c8a24b);
+  background:
+    radial-gradient(circle at 5% 4%, #2f80540d, transparent 25rem),
+    radial-gradient(circle at 95% 10%, #a8334309, transparent 24rem),
+    linear-gradient(180deg, #f8faf6, #f3f6f1);
+}
+.andergo-holiday .navbar {
+  border-bottom: 1px solid #dfe8dd;
+  box-shadow: inset 0 -3px 0 transparent;
+  border-image: linear-gradient(90deg, #1d704b 0 42%, #c8a24b 42% 58%, #a83343 58% 100%) 1;
+}
+.andergo-holiday .menu > .nav-group > a.active,
+.andergo-holiday .menu .nav-more[open] > summary,
+.andergo-holiday .menu .nav-learn-cta {
+  border-color: #cbded0;
+  background: #edf5ee;
+  color: #1d704b;
+}
+.andergo-holiday .menu a:hover,
+.andergo-holiday .nav-more summary:hover { color: #a83343; }
+.andergo-holiday .section,
+.andergo-holiday .learning-path-section,
+.andergo-holiday .skill-view-section {
+  border-color: #e2e9df;
+  box-shadow: 0 12px 32px #253b2a0a;
+}
+.andergo-holiday .section-heading > span,
+.andergo-holiday .learning-path-section > .section-heading span { color: #1d704b; }
+.andergo-holiday .primary-btn,
+.andergo-holiday button.primary-btn {
+  background: linear-gradient(135deg, #1d704b, #2f8054);
+  box-shadow: 0 7px 16px #1d704b24;
+}
+.andergo-holiday .primary-btn:hover,
+.andergo-holiday button.primary-btn:hover { background: #185b3e; }
+.andergo-holiday :is(input, select, textarea):focus {
+  border-color: #b9984f;
+  box-shadow: 0 0 0 3px #c8a24b24;
+}
+.andergo-holiday .level-tab.active,
+.andergo-holiday .level-tab[aria-selected='true'] {
+  border-color: #cbded0;
+  background: #edf5ee;
+  color: #1d704b;
+}
